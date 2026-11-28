@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "CR-Jl28TMrY",
-    "AVFat0yHW48",
     "1Yv4XjmpcmE",
     "JGHEF3Zg8Vw",
     "Tgt3J1Z5fSE",
@@ -799,7 +797,9 @@
     "_J5aIAz_xK4",
     "rIe4kTAHV6c",
     "7EeXShDowmA",
-    "8osfH4KnS-w"
+    "8osfH4KnS-w",
+    "ueEqvslR-CE",
+    "1nsHQRPBpyw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-20T21:15:34.269154+00:00",
-      "n": "perceptum gameplay trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-20T21:30:45.394762+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-11-28T18:35:22.336543+00:00",
       "n": "cards n varmints official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-11-28T20:40:29.655878+00:00",
+      "n": "fortnite official out of time end event teaser trailer"
     }
   ]
 }

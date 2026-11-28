@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "arYcA2x6u7k",
     "CR-Jl28TMrY",
     "AVFat0yHW48",
     "1Yv4XjmpcmE",
@@ -799,7 +798,8 @@
     "fVz2o2jcQNg",
     "_J5aIAz_xK4",
     "rIe4kTAHV6c",
-    "7EeXShDowmA"
+    "7EeXShDowmA",
+    "8osfH4KnS-w"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-20T21:15:34.269154+00:00",
-      "n": "mr magpie s harmless card game launch date reveal trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-20T21:15:34.269154+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-11-28T18:10:29.510992+00:00",
       "n": "winx club official moonlight quest release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-11-28T18:35:22.336543+00:00",
+      "n": "cards n varmints official announcement trailer"
     }
   ]
 }

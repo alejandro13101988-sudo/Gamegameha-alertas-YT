@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Tgt3J1Z5fSE",
     "TCnotc9j67E",
     "CRQjp7Sngiw",
     "rajcLdt-kvk",
@@ -799,7 +798,8 @@
     "ueEqvslR-CE",
     "1nsHQRPBpyw",
     "TnXTLhRSQqc",
-    "c382qxTstkU"
+    "c382qxTstkU",
+    "BQ9OOEZmcbM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-20T21:45:33.724879+00:00",
-      "n": "psycho dead release date announcement trailer ps5 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-20T22:05:35.287068+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-11-29T14:20:41.692040+00:00",
       "n": "scrapsody official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-11-29T16:15:38.529787+00:00",
+      "n": "dadi kingdom official early access release date trailer"
     }
   ]
 }

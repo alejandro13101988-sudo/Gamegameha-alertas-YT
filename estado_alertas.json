@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "1Yv4XjmpcmE",
     "JGHEF3Zg8Vw",
     "Tgt3J1Z5fSE",
     "TCnotc9j67E",
@@ -799,7 +798,8 @@
     "7EeXShDowmA",
     "8osfH4KnS-w",
     "ueEqvslR-CE",
-    "1nsHQRPBpyw"
+    "1nsHQRPBpyw",
+    "TnXTLhRSQqc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-20T21:30:45.394762+00:00",
-      "n": "stupid never dies final trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-20T21:35:23.812604+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-11-28T20:40:29.655878+00:00",
       "n": "fortnite official out of time end event teaser trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-11-29T12:00:57.384320+00:00",
+      "n": "skyhauler official announcement trailer"
     }
   ]
 }

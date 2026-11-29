@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "CRQjp7Sngiw",
     "rajcLdt-kvk",
     "ItCLj-l-SQQ",
     "3KcdckXsJW8",
@@ -799,7 +798,8 @@
     "TnXTLhRSQqc",
     "c382qxTstkU",
     "BQ9OOEZmcbM",
-    "zMRXy1fWGRY"
+    "zMRXy1fWGRY",
+    "MrzWkb-IHAk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-20T22:05:35.287068+00:00",
-      "n": "ugly within official announcement trailer horror game awards fall 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-20T22:05:35.287068+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-11-29T16:15:38.529787+00:00",
       "n": "dadi kingdom official early access release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-11-29T16:50:30.015770+00:00",
+      "n": "muri wildwoods official release date trailer"
     }
   ]
 }

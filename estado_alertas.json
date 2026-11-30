@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "aUnMyZMcXis",
     "2eFm1vyEV_I",
     "k4gZD9HVzDQ",
     "_sWzWHZ0_ig",
@@ -799,7 +798,8 @@
     "YnagwDBHVVI",
     "GqDzHGD4oxo",
     "kI9IT2QJX7A",
-    "EPHycXY4KkY"
+    "EPHycXY4KkY",
+    "Q7xcf0hVpRg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-21T03:10:42.779369+00:00",
-      "n": "wuthering waves embers of the everbright official gameplay reveal"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-21T12:05:22.753999+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-11-30T15:10:33.996849+00:00",
       "n": "wpca world phasebound control authority official combat gameplay reveal"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-11-30T16:30:50.517211+00:00",
+      "n": "aniimo official season 2 echoes of the singing sea release date trailer"
     }
   ]
 }

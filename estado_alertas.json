@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "7kHC7AkdYmA",
     "fC9gWNyA9aE",
     "VRG20NZ3sKU",
     "aUnMyZMcXis",
@@ -799,7 +798,8 @@
     "lfBeRAlNAL4",
     "bPPapAmMjwk",
     "oMENcXBg9-4",
-    "YnagwDBHVVI"
+    "YnagwDBHVVI",
+    "GqDzHGD4oxo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-20T22:05:35.287068+00:00",
-      "n": "dead by daylight official terrifier release date trailer horror game awards fall 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-20T22:05:35.287068+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-11-30T10:20:33.612050+00:00",
       "n": "freestyle football 2 launch trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-11-30T12:35:28.231758+00:00",
+      "n": "oceanbait official announcement trailer"
     }
   ]
 }

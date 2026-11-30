@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "2eFm1vyEV_I",
     "k4gZD9HVzDQ",
     "_sWzWHZ0_ig",
     "Ho1Fl-v4uUs",
@@ -799,7 +798,8 @@
     "GqDzHGD4oxo",
     "kI9IT2QJX7A",
     "EPHycXY4KkY",
-    "Q7xcf0hVpRg"
+    "Q7xcf0hVpRg",
+    "WtdLpIB02Xc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-21T12:05:22.753999+00:00",
-      "n": "arknights endfield meeting you in the world o shrooms version trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-21T15:45:28.647177+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-11-30T16:30:50.517211+00:00",
       "n": "aniimo official season 2 echoes of the singing sea release date trailer"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-11-30T16:40:36.406666+00:00",
+      "n": "the division resurgence winter showcase 2026"
     }
   ]
 }

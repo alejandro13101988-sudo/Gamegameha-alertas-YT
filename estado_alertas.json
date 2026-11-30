@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "uX0JflIAzDw",
     "YnItN7pyQ5k",
     "Z7NRuPOCaHE",
     "Fi09GI3j-o8",
@@ -799,7 +798,8 @@
     "DSRanlkH38Y",
     "Wru4y9sMvuY",
     "0WyL5nwqwBA",
-    "C3ryf8Rj6sU"
+    "C3ryf8Rj6sU",
+    "Iw93ulPnPyY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-22T23:25:20.200693+00:00",
-      "n": "meowsical nights cat music puzzles official announcement trailer"
-    },
     {
       "canal": "BANDAI NAMCO Europe",
       "fecha": "2026-11-23T09:15:30.068271+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-11-30T19:30:45.673440+00:00",
       "n": "world of warcraft midnight official talebound release date trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-11-30T21:10:30.489683+00:00",
+      "n": "radio rain official announcement trailer"
     }
   ]
 }

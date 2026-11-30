@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "gMLHXm-DWWA",
-    "Cov6z8YzAHE",
     "7kHC7AkdYmA",
     "fC9gWNyA9aE",
     "VRG20NZ3sKU",
@@ -799,7 +797,9 @@
     "MrzWkb-IHAk",
     "1Q5_RvonEho",
     "lfBeRAlNAL4",
-    "bPPapAmMjwk"
+    "bPPapAmMjwk",
+    "oMENcXBg9-4",
+    "YnagwDBHVVI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-20T22:05:35.287068+00:00",
-      "n": "baptiste official release date trailer horror game awards fall 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-20T22:05:35.287068+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-11-29T18:55:21.537330+00:00",
       "n": "fatal fury city of the wolves official season 4 announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-11-30T10:20:33.612050+00:00",
+      "n": "freestyle football 2 launch trailer ps5 games"
     }
   ]
 }

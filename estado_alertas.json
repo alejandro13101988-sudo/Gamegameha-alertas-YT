@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "_sWzWHZ0_ig",
     "Ho1Fl-v4uUs",
     "F2CR_2dv9hc",
     "fHmLyZdcqUw",
@@ -799,7 +798,8 @@
     "EPHycXY4KkY",
     "Q7xcf0hVpRg",
     "WtdLpIB02Xc",
-    "uUJKumxRFE4"
+    "uUJKumxRFE4",
+    "JBfwHgGESNg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-21T15:45:28.647177+00:00",
-      "n": "paradice run club official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-21T16:10:30.023920+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Ubisoft",
       "fecha": "2026-11-30T16:40:36.406666+00:00",
       "n": "the division resurgence winter showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-11-30T16:50:32.851715+00:00",
+      "n": "jurassic world evolution 3 sanctuary expansion official announce trailer"
     }
   ]
 }

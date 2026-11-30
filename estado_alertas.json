@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "gVfMytmB2Gc",
     "DU5j_oH9Urc",
     "crNcVl-RpHM",
     "urAmT6tcic8",
@@ -799,7 +798,8 @@
     "JBfwHgGESNg",
     "e8Q2d5Mq7XU",
     "TbcpkX9ljxU",
-    "TnWO6HJwpK4"
+    "TnWO6HJwpK4",
+    "DSRanlkH38Y"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-22T00:10:30.471552+00:00",
-      "n": "hell let loose official lake balaton update 22 teaser trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-22T14:05:25.428615+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Ubisoft",
       "fecha": "2026-11-30T17:05:28.775902+00:00",
       "n": "rayman legends retold one more time musical map trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-11-30T17:30:46.451744+00:00",
+      "n": "mx vs atv legends clubmx pack trailer ps5 ps4 games"
     }
   ]
 }

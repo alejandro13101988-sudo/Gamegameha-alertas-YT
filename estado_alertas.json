@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "jDe9pklNYWg",
-    "GxZuVaWjIdQ",
     "cAQdK9thiG8",
     "ztOKVRxg9GQ",
     "7-1lQh551UY",
@@ -799,7 +797,9 @@
     "_U4reKPnwdc",
     "MGW7E5HbXmA",
     "72VUxwQZKc4",
-    "RYoEk21DgBY"
+    "RYoEk21DgBY",
+    "1FJPxlBjuRc",
+    "dvolNhsvjiA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "KOEI TECMO AMERICA",
-      "fecha": "2026-11-24T14:00:54.363956+00:00",
-      "n": "nioh 3 bloody insurrection dlc vol 2 first look trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-24T14:10:35.555347+00:00",
-      "n": "gothic 3 classic release trailer ps5 games"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-11-24T14:15:30.991298+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "PlayStation",
       "fecha": "2026-12-01T15:25:27.967197+00:00",
       "n": "second stone announcement trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-01T15:45:33.592689+00:00",
+      "n": "runescape dragonwilds timeless treasures collector s pack trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T15:45:33.592689+00:00",
+      "n": "voivod the nuclear warrior official release date trailer"
     }
   ]
 }

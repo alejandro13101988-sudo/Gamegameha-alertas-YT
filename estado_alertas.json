@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "Bzwq29CSQkA",
-    "FsD41lDm8Ik",
     "TEppZl8O9es",
     "BxXAzaK47Go",
     "8nH_1ZfEuAI",
@@ -799,7 +797,9 @@
     "DutlMItHaoM",
     "WOCA2A8C854",
     "HYKuWVzcNL8",
-    "LaBssGW6kXY"
+    "LaBssGW6kXY",
+    "nP7ED9j3z6U",
+    "F5ihhYdVuzc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-11-24T17:20:32.618939+00:00",
-      "n": "dead by daylight terrifier official trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-11-24T17:20:32.618939+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Bethesda Softworks",
       "fecha": "2026-12-01T17:50:31.010306+00:00",
       "n": "fallout 76 world pets launch trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T18:05:26.791646+00:00",
+      "n": "voxtopolis official announcement trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "kRnf0yPaQGM",
     "ruIT6Xez6tw",
     "MfkjsMgY41Y",
     "VX8M7WwdYp4",
@@ -799,7 +798,8 @@
     "HoEKQfZiYY0",
     "VO7LQFbnfG4",
     "oGk4Dcn6neI",
-    "X1m1fXfx77w"
+    "X1m1fXfx77w",
+    "v6AAhk2qghQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-23T17:55:22.882446+00:00",
-      "n": "sovereign tower official nintendo switch release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-23T18:00:56.486888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T11:15:34.159324+00:00",
       "n": "lumora mistbreakers official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T11:40:30.817054+00:00",
+      "n": "kodama slumber of the gods official release date trailer"
     }
   ]
 }

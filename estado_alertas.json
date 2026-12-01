@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "Gqrg5MFw2UQ",
-    "zrbJEyVFx1Q",
-    "mgaZYFAimfs",
     "WNjdF0Fc2mk",
     "qGbRasvjhhU",
     "mNGbLTMSj_s",
@@ -799,7 +796,10 @@
     "AvFrN5-alXU",
     "lC55dvQM_24",
     "GKc4gKBiFVI",
-    "iC5lxpj5w_E"
+    "iC5lxpj5w_E",
+    "mTICu3F55-4",
+    "AiWkCJMvTwY",
+    "wVaSFYLMjU0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-24T15:15:32.809092+00:00",
-      "n": "to kill a god official early access release date trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-24T15:20:31.842182+00:00",
-      "n": "tuesday morning official trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-24T15:35:25.213040+00:00",
-      "n": "attack on titan 3 explorations within the walls gameplay video ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-24T16:05:23.037268+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "PlayStation",
       "fecha": "2026-12-01T17:05:26.038527+00:00",
       "n": "warhounds announcement trailer ps5 games"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-01T17:10:36.986242+00:00",
+      "n": "skull and bones trials of the abyss story trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-01T17:10:36.986242+00:00",
+      "n": "agent spider gameplay trailer invincible vs"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-01T17:10:36.986242+00:00",
+      "n": "the division resurgence winter blossom launch trailer"
     }
   ]
 }

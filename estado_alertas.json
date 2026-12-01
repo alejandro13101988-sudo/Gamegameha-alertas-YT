@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "uOMeSa1FZZc",
-    "KH4rw0yYDqg",
-    "XuSp8A7RO0U",
     "4wtssM9KLpI",
     "8UPnJqKPG_A",
     "adm8SP0joNk",
@@ -799,7 +796,10 @@
     "Sjt-XGIfK1o",
     "4k67XYOuzPw",
     "ON9DHoFEDqw",
-    "NTv3SR1VTDk"
+    "NTv3SR1VTDk",
+    "YaaoIqGgQHU",
+    "luuLrd-soNA",
+    "1WLUWZ2jGcA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-23T19:30:48.163333+00:00",
-      "n": "farmer s dynasty 2 official version 1 0 release date trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-23T20:05:24.137266+00:00",
-      "n": "farever official the obral ascent release date trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-24T00:15:30.711710+00:00",
-      "n": "ghost justice official atmospheric teaser trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-11-24T02:15:31.700843+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "BANDAI NAMCO Europe",
       "fecha": "2026-12-01T13:20:39.355937+00:00",
       "n": "dune awakening blood and ice free expansion launch trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-01T13:30:48.630110+00:00",
+      "n": "hela of mice magic launch trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-01T13:30:48.630110+00:00",
+      "n": "city transport simulator 2026 flexity graz release trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T13:30:48.630110+00:00",
+      "n": "jubutsu chan cursed desktop pets official announcement trailer"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "I7VNYT4wLyA",
-    "rMB4X3sA3UA",
     "Fxjqe23xctA",
     "tRagnFobW5w",
     "6AsZFrfaxr8",
@@ -799,7 +797,9 @@
     "L1xtxXf9HGE",
     "XjBoue-uCi0",
     "aMbJBdLeopw",
-    "o0PrjF7u8ow"
+    "o0PrjF7u8ow",
+    "CH_q0NyWChY",
+    "hrH9B7KWvWc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "BANDAI NAMCO Europe",
-      "fecha": "2026-11-24T11:05:29.734997+00:00",
-      "n": "ace combat 8 wings of theve ace combat online season 2 trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-24T12:20:41.380636+00:00",
-      "n": "dead or alive official 30th anniversary trailer ft dead or alive 7 teaser"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-24T12:40:34.591238+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-01T14:15:34.697169+00:00",
       "n": "kirby and the world beyond pre order trailer nintendo switch 2"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T14:45:37.184244+00:00",
+      "n": "seaside wash official release date trailer"
+    },
+    {
+      "canal": "Raw Fury",
+      "fecha": "2026-12-01T14:45:37.184244+00:00",
+      "n": "kingdom two crowns pharaoh lands dlc launch trailer available now"
     }
   ]
 }

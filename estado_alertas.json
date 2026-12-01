@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "YdNncFlfedw",
     "t2QACjV9Bc0",
     "w7eNz68twfw",
     "anispWx1Mjk",
@@ -799,7 +798,8 @@
     "pdfxAkUycco",
     "95CVCd0rD7o",
     "doPsFKKu63Q",
-    "_n7VMP7gzGM"
+    "_n7VMP7gzGM",
+    "e3wIMPAj-oM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-23T14:40:32.033107+00:00",
-      "n": "football tactics dare to dream official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-23T15:05:24.554675+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-01T01:15:36.512926+00:00",
       "n": "street fighter 6 outfit 4 showcase feat ed lily trailer ps5 ps4 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-01T01:20:32.457978+00:00",
+      "n": "the eminence in shadow lost echoes official teaser trailer 2027"
     }
   ]
 }

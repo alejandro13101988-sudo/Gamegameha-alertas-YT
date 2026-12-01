@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "zCFZbcO-1HU",
     "aTuFpyRAALY",
     "VoDaY_podcg",
     "ufsdgrXLAHY",
@@ -799,7 +798,8 @@
     "SlRc73Vz2yk",
     "gyjiqBF3gFE",
     "s27BdustriU",
-    "5KkxT3XFgTU"
+    "5KkxT3XFgTU",
+    "AvFrN5-alXU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-24T14:35:29.982990+00:00",
-      "n": "helldivers 2 official dune collaboration secrets beneath the sands teaser trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-11-24T14:45:31.888174+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Ubisoft",
       "fecha": "2026-12-01T16:05:26.818036+00:00",
       "n": "the crew motorfest gordon murray t 33 t 33 spider trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T16:20:31.557240+00:00",
+      "n": "ballistic exe official release date trailer"
     }
   ]
 }

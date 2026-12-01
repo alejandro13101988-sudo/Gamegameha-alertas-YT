@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "cAQdK9thiG8",
     "ztOKVRxg9GQ",
     "7-1lQh551UY",
     "TQGVAvugaUY",
@@ -799,7 +798,8 @@
     "72VUxwQZKc4",
     "RYoEk21DgBY",
     "1FJPxlBjuRc",
-    "dvolNhsvjiA"
+    "dvolNhsvjiA",
+    "SlRc73Vz2yk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-24T14:15:30.991298+00:00",
-      "n": "star trek voyager across the unknown official year of hell dlc release date trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-24T14:15:30.991298+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T15:45:33.592689+00:00",
       "n": "voivod the nuclear warrior official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T16:01:01.269415+00:00",
+      "n": "second stone official console announcement trailer"
     }
   ]
 }

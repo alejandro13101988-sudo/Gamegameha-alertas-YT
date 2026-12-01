@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "anispWx1Mjk",
     "rT-1Xx7bEeg",
     "D9Fci30mKpM",
     "YrHu039ecYY",
@@ -799,7 +798,8 @@
     "_n7VMP7gzGM",
     "e3wIMPAj-oM",
     "H6Lj23bimEw",
-    "6Z2QsWbzAeM"
+    "6Z2QsWbzAeM",
+    "HoEKQfZiYY0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-23T15:10:32.084939+00:00",
-      "n": "so ji why why japanese shinjuku official reveal trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-23T17:15:37.757202+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "KOEI TECMO AMERICA",
       "fecha": "2026-12-01T01:30:47.541251+00:00",
       "n": "attack on titan 3 story trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-01T09:15:34.349163+00:00",
+      "n": "cleansheet soccer 2 christmas trailer ps vr2 games"
     }
   ]
 }

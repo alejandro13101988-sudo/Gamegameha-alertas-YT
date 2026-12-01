@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "t2QACjV9Bc0",
     "w7eNz68twfw",
     "anispWx1Mjk",
     "rT-1Xx7bEeg",
@@ -799,7 +798,8 @@
     "95CVCd0rD7o",
     "doPsFKKu63Q",
     "_n7VMP7gzGM",
-    "e3wIMPAj-oM"
+    "e3wIMPAj-oM",
+    "H6Lj23bimEw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-23T15:05:24.554675+00:00",
-      "n": "keycapy official reveal trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-23T15:10:32.084939+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-01T01:20:32.457978+00:00",
       "n": "the eminence in shadow lost echoes official teaser trailer 2027"
+    },
+    {
+      "canal": "KOEI TECMO AMERICA",
+      "fecha": "2026-12-01T01:30:47.541251+00:00",
+      "n": "attack on titan 3 story trailer"
     }
   ]
 }

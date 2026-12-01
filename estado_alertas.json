@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "o-IWSt8oMZs",
     "rJvxYqaF5_8",
     "55c7lzEUbGE",
     "uOMeSa1FZZc",
@@ -799,7 +798,8 @@
     "v6AAhk2qghQ",
     "A3T7KInyP58",
     "KK8OaCDAdtY",
-    "Sjt-XGIfK1o"
+    "Sjt-XGIfK1o",
+    "4k67XYOuzPw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Steam",
-      "fecha": "2026-11-23T18:25:37.579330+00:00",
-      "n": "the steam awards 2026 10th anniversary"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-11-23T19:00:53.803683+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T12:35:23.935803+00:00",
       "n": "tako no himitsu ocean of secrets official opening song teaser"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T12:40:34.474165+00:00",
+      "n": "d1al ogue hardwire official announcement trailer"
     }
   ]
 }

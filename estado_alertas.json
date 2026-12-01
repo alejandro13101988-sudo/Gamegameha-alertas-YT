@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Uymjnpaa0tA",
     "tDgBoajNuXE",
     "lOwdtZooI9o",
     "dHroe8OvOMs",
@@ -799,7 +798,8 @@
     "ywZ4gHOa9dE",
     "6EVFES58Ua8",
     "BTvjel6YGvg",
-    "L49Qzau8A5g"
+    "L49Qzau8A5g",
+    "ryRx7Z-BrI0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-24T22:00:51.569912+00:00",
-      "n": "tuesday morning official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-25T09:15:33.505562+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-01T20:05:26.842344+00:00",
       "n": "the cube official archive file 3 teaser trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-01T20:20:33.283861+00:00",
+      "n": "minecraft dungeons ii the humblers awaken launch trailer nintendo switch 2"
     }
   ]
 }

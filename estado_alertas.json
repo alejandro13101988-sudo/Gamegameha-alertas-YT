@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "55c7lzEUbGE",
     "uOMeSa1FZZc",
     "KH4rw0yYDqg",
     "XuSp8A7RO0U",
@@ -799,7 +798,8 @@
     "KK8OaCDAdtY",
     "Sjt-XGIfK1o",
     "4k67XYOuzPw",
-    "ON9DHoFEDqw"
+    "ON9DHoFEDqw",
+    "NTv3SR1VTDk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-23T19:30:48.163333+00:00",
-      "n": "bloodrush undying wish official version 1 0 release date trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-23T19:30:48.163333+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T12:55:22.222509+00:00",
       "n": "killuminate official announcement trailer"
+    },
+    {
+      "canal": "BANDAI NAMCO Europe",
+      "fecha": "2026-12-01T13:20:39.355937+00:00",
+      "n": "dune awakening blood and ice free expansion launch trailer"
     }
   ]
 }

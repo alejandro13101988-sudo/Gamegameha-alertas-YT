@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "adm8SP0joNk",
-    "70jXn91qjdI",
     "GUHUk3F3oW4",
     "-wwx3psuApI",
     "I7VNYT4wLyA",
@@ -799,7 +797,9 @@
     "luuLrd-soNA",
     "1WLUWZ2jGcA",
     "QfFibnvTt2c",
-    "DJPpH4NQzBM"
+    "DJPpH4NQzBM",
+    "L1xtxXf9HGE",
+    "XjBoue-uCi0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-24T08:00:55.060851+00:00",
-      "n": "nocte eternal official teaser trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-24T08:15:32.017357+00:00",
-      "n": "a fold apart recrafted launch trailer ps5 games"
-    },
     {
       "canal": "KOEI TECMO AMERICA",
       "fecha": "2026-11-24T08:50:30.868715+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T13:50:33.426626+00:00",
       "n": "junkers official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-01T14:05:23.707904+00:00",
+      "n": "the dark queen of mortholme announcement trailer ps5 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-01T14:05:23.707904+00:00",
+      "n": "kingdom two crowns pharaoh lands release trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "VoDaY_podcg",
     "ufsdgrXLAHY",
     "Gqrg5MFw2UQ",
     "zrbJEyVFx1Q",
@@ -799,7 +798,8 @@
     "s27BdustriU",
     "5KkxT3XFgTU",
     "AvFrN5-alXU",
-    "lC55dvQM_24"
+    "lC55dvQM_24",
+    "GKc4gKBiFVI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "BANDAI NAMCO Europe",
-      "fecha": "2026-11-24T15:05:39.633257+00:00",
-      "n": "the blood of dawnwalker accolades trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-24T15:05:39.633257+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T16:35:23.550566+00:00",
       "n": "golden retriever simple life official release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-01T16:45:33.355424+00:00",
+      "n": "the eminence in shadow phantom echoes official release date trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "MfkjsMgY41Y",
     "VX8M7WwdYp4",
     "o-IWSt8oMZs",
     "rJvxYqaF5_8",
@@ -799,7 +798,8 @@
     "oGk4Dcn6neI",
     "X1m1fXfx77w",
     "v6AAhk2qghQ",
-    "A3T7KInyP58"
+    "A3T7KInyP58",
+    "KK8OaCDAdtY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-23T18:05:30.354667+00:00",
-      "n": "bus simulator 27 official karsan bus pack teaser trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-23T18:15:35.766778+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "SEGA",
       "fecha": "2026-12-01T11:45:33.460773+00:00",
       "n": "shin megami tensei liberation dx2 x onimusha way of the sword trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-01T12:01:01.573319+00:00",
+      "n": "astercord official announcement trailer"
     }
   ]
 }

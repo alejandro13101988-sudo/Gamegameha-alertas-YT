@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "ruIT6Xez6tw",
     "MfkjsMgY41Y",
     "VX8M7WwdYp4",
     "o-IWSt8oMZs",
@@ -799,7 +798,8 @@
     "VO7LQFbnfG4",
     "oGk4Dcn6neI",
     "X1m1fXfx77w",
-    "v6AAhk2qghQ"
+    "v6AAhk2qghQ",
+    "A3T7KInyP58"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-23T18:00:56.486888+00:00",
-      "n": "mirror official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-23T18:05:30.354667+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T11:40:30.817054+00:00",
       "n": "kodama slumber of the gods official release date trailer"
+    },
+    {
+      "canal": "SEGA",
+      "fecha": "2026-12-01T11:45:33.460773+00:00",
+      "n": "shin megami tensei liberation dx2 x onimusha way of the sword trailer"
     }
   ]
 }

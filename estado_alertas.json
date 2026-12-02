@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "L_8XJUrBe0I",
     "_Y2X2OdZIaM",
     "zkkUvH63nvw",
     "hGM6Watoar0",
@@ -799,7 +798,8 @@
     "e1k20_MFlrE",
     "ID3ZZXlpHE4",
     "QDgcAP5toas",
-    "L2vaMdl02r4"
+    "L2vaMdl02r4",
+    "7GaEozv8BA4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-25T17:35:30.421530+00:00",
-      "n": "phantom gear official release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-11-25T17:40:32.736824+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T14:35:22.968938+00:00",
       "n": "arclore official demo announcement trailer"
+    },
+    {
+      "canal": "Bethesda Softworks",
+      "fecha": "2026-12-02T14:45:33.778960+00:00",
+      "n": "fallout 76 world pets launch trailer"
     }
   ]
 }

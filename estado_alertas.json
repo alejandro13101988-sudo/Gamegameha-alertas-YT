@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "_Y2X2OdZIaM",
-    "zkkUvH63nvw",
     "hGM6Watoar0",
     "mR5g1DkByRw",
     "FxFxTAg1i18",
@@ -799,7 +797,9 @@
     "ID3ZZXlpHE4",
     "QDgcAP5toas",
     "L2vaMdl02r4",
-    "7GaEozv8BA4"
+    "7GaEozv8BA4",
+    "waG8nnJCO3U",
+    "h0Jv6-dVWpU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-11-25T17:40:32.736824+00:00",
-      "n": "arctic drive xbox release trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-25T18:05:24.944400+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Bethesda Softworks",
       "fecha": "2026-12-02T14:45:33.778960+00:00",
       "n": "fallout 76 world pets launch trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-02T15:01:02.183519+00:00",
+      "n": "cronos lazarus official dlc launch teaser trailer"
     }
   ]
 }

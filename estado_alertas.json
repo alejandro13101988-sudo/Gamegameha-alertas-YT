@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "bWohQKWdkDY",
     "HUvCHVZhtjY",
     "3FCoRyrTjzM",
     "tbI3nFWkaC0",
@@ -799,7 +798,8 @@
     "xG8AOhaPNBc",
     "sUSTvtIm3Tk",
     "_eqwM7_Eyi4",
-    "3G-x1oGUK0s"
+    "3G-x1oGUK0s",
+    "Bn8SltJwYFk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "gravitee wars official gameplay trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T17:35:23.056123+00:00",
       "n": "keepguard official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-02T17:50:31.946335+00:00",
+      "n": "red skies at dawn official gameplay teaser trailer"
     }
   ]
 }

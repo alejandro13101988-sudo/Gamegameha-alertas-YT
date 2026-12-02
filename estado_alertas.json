@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "umSrCQt579Y",
     "oVL9B9744VQ",
     "0ZWdQi78Rg4",
     "pPNP6eQtpjs",
@@ -799,7 +798,8 @@
     "IMbZU3Xiixw",
     "tfhsNxqzBZE",
     "22MRCA9fVCk",
-    "0Od-n3sYSj8"
+    "0Od-n3sYSj8",
+    "L8kR8MR0t-4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Official ATLUS West",
-      "fecha": "2026-11-25T18:15:34.379384+00:00",
-      "n": "metaphor refantazio junah trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T18:30:46.464297+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-02T15:10:34.006154+00:00",
       "n": "state of decay 3 official early access release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T15:35:27.094285+00:00",
+      "n": "revery realm official announcement trailer"
     }
   ]
 }

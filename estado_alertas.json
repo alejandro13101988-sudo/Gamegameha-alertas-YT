@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "ptNoAr2loh0",
-    "wSvJBPYuQX4",
     "bWohQKWdkDY",
     "HUvCHVZhtjY",
     "3FCoRyrTjzM",
@@ -799,7 +797,9 @@
     "SENZ3fN73xY",
     "JcusxsGMxA0",
     "xG8AOhaPNBc",
-    "sUSTvtIm3Tk"
+    "sUSTvtIm3Tk",
+    "_eqwM7_Eyi4",
+    "3G-x1oGUK0s"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "hips n noses official release window trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-02T17:30:49.723476+00:00",
       "n": "marvel s iron man official reveal teaser trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T17:35:23.056123+00:00",
+      "n": "keepguard official announcement trailer"
     }
   ]
 }

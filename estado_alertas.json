@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "y84_WlsgGJA",
     "RfXE0DOrirU",
     "gBHkYY45FMM",
     "dtaj5EA_9CM",
@@ -799,7 +798,8 @@
     "cDqKYo8_Lj4",
     "EvEz0uffSYE",
     "_5j9BcCcgsw",
-    "RHsjXH-GbU4"
+    "RHsjXH-GbU4",
+    "o-kJYQMwKKA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T15:20:31.729714+00:00",
-      "n": "surviving mars relaunched official machine utopia dlc release date trailer"
-    },
     {
       "canal": "Ubisoft",
       "fecha": "2026-11-25T16:20:37.418666+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Paradox Interactive",
       "fecha": "2026-12-02T13:01:03.459068+00:00",
       "n": "ato trailer final"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T13:05:27.704803+00:00",
+      "n": "the first seal official announcement trailer"
     }
   ]
 }

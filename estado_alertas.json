@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "RfXE0DOrirU",
     "gBHkYY45FMM",
     "dtaj5EA_9CM",
     "t12JWbKV9Og",
@@ -799,7 +798,8 @@
     "EvEz0uffSYE",
     "_5j9BcCcgsw",
     "RHsjXH-GbU4",
-    "o-kJYQMwKKA"
+    "o-kJYQMwKKA",
+    "rFhYLd_fWM8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-11-25T16:20:37.418666+00:00",
-      "n": "the division 2 spearfall official launch trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-25T16:30:47.123390+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T13:05:27.704803+00:00",
       "n": "the first seal official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-02T13:10:35.150098+00:00",
+      "n": "luma island launch trailer ps5 games"
     }
   ]
 }

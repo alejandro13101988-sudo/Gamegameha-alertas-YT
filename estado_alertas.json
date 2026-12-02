@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "cDxGOSSpROE",
     "5ghsd0z1n8A",
     "eFej555TXPw",
     "scZ1FJ5gIfo",
@@ -799,7 +798,8 @@
     "Bn8SltJwYFk",
     "dyW0LpNjJco",
     "KfU7Wb0UopQ",
-    "QErEvP3Fh_8"
+    "QErEvP3Fh_8",
+    "FUCBnG3kVnc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "barely breathing official demo launch trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-02T19:05:26.221503+00:00",
       "n": "go slimey go gameplay trailer ps5 ps4 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T20:25:25.477606+00:00",
+      "n": "hawthorn official early access release date trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "-E4I20UWRHw",
     "i5u5lb3J3Do",
     "y84_WlsgGJA",
     "RfXE0DOrirU",
@@ -799,7 +798,8 @@
     "3A3tqIuRjKo",
     "eifr9DVQKnc",
     "cDqKYo8_Lj4",
-    "EvEz0uffSYE"
+    "EvEz0uffSYE",
+    "_5j9BcCcgsw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Raw Fury",
-      "fecha": "2026-11-25T14:15:32.172383+00:00",
-      "n": "kuloniku bowl up nintendo switch and switch 2 launch trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-25T15:10:33.612006+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T11:05:25.147133+00:00",
       "n": "mirth island official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T12:40:33.273590+00:00",
+      "n": "replik official announcement teaser trailer"
     }
   ]
 }

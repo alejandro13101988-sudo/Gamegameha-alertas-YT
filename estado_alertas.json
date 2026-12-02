@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "gBHkYY45FMM",
     "dtaj5EA_9CM",
     "t12JWbKV9Og",
     "Mwa_090fvWE",
@@ -799,7 +798,8 @@
     "_5j9BcCcgsw",
     "RHsjXH-GbU4",
     "o-kJYQMwKKA",
-    "rFhYLd_fWM8"
+    "rFhYLd_fWM8",
+    "-FNDMUFHKnc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-25T16:30:47.123390+00:00",
-      "n": "nba 2k27 season 3 trailer ps5 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T16:40:33.033753+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-02T13:10:35.150098+00:00",
       "n": "luma island launch trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T13:50:33.675788+00:00",
+      "n": "defilade official early access release date trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "oVL9B9744VQ",
     "0ZWdQi78Rg4",
     "pPNP6eQtpjs",
     "Fm3NTRLq4Fk",
@@ -799,7 +798,8 @@
     "tfhsNxqzBZE",
     "22MRCA9fVCk",
     "0Od-n3sYSj8",
-    "L8kR8MR0t-4"
+    "L8kR8MR0t-4",
+    "SENZ3fN73xY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T18:30:46.464297+00:00",
-      "n": "yooka laylee and the impossible lair official definitive edition release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-11-25T19:15:33.979863+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T15:35:27.094285+00:00",
       "n": "revery realm official announcement trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-02T16:10:47.151938+00:00",
+      "n": "luma island launch trailer xbox"
     }
   ]
 }

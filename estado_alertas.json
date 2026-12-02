@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "0ZWdQi78Rg4",
     "pPNP6eQtpjs",
     "Fm3NTRLq4Fk",
     "ptNoAr2loh0",
@@ -799,7 +798,8 @@
     "22MRCA9fVCk",
     "0Od-n3sYSj8",
     "L8kR8MR0t-4",
-    "SENZ3fN73xY"
+    "SENZ3fN73xY",
+    "JcusxsGMxA0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-11-25T19:15:33.979863+00:00",
-      "n": "nba 2k27 season 3 trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-11-25T20:00:54.818983+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-02T16:10:47.151938+00:00",
       "n": "luma island launch trailer xbox"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-02T17:01:03.791097+00:00",
+      "n": "the cube official archive file 4 teaser trailer"
     }
   ]
 }

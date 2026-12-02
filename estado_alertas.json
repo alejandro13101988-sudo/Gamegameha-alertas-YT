@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Tw8TUnadmS8",
     "-E4I20UWRHw",
     "i5u5lb3J3Do",
     "y84_WlsgGJA",
@@ -799,7 +798,8 @@
     "3tqLS6Xu1UQ",
     "3A3tqIuRjKo",
     "eifr9DVQKnc",
-    "cDqKYo8_Lj4"
+    "cDqKYo8_Lj4",
+    "EvEz0uffSYE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-25T14:10:31.682870+00:00",
-      "n": "the spell brigade brotato brigado and the sinking murk launch trailer ps5 games"
-    },
     {
       "canal": "Raw Fury",
       "fecha": "2026-11-25T14:15:32.172383+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-02T10:20:31.544944+00:00",
       "n": "granblue fantasy relink endless ragnarok character outfit showcase seofon ps5 ps4 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T11:05:25.147133+00:00",
+      "n": "mirth island official release date trailer"
     }
   ]
 }

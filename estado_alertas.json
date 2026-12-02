@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "eeqqNl4H1PI",
     "L_8XJUrBe0I",
     "_Y2X2OdZIaM",
     "zkkUvH63nvw",
@@ -799,7 +798,8 @@
     "-FNDMUFHKnc",
     "e1k20_MFlrE",
     "ID3ZZXlpHE4",
-    "QDgcAP5toas"
+    "QDgcAP5toas",
+    "L2vaMdl02r4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T17:25:23.232460+00:00",
-      "n": "the reason behind official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-25T17:35:30.421530+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T14:25:23.981123+00:00",
       "n": "death steel official teaser trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T14:35:22.968938+00:00",
+      "n": "arclore official demo announcement trailer"
     }
   ]
 }

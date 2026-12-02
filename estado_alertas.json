@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "lOwdtZooI9o",
-    "dHroe8OvOMs",
     "RVhpttBSevI",
     "cVp1KcOUmJ4",
     "ZfYf6ouZ33c",
@@ -799,7 +797,9 @@
     "BTvjel6YGvg",
     "L49Qzau8A5g",
     "ryRx7Z-BrI0",
-    "A8x9jLl0RjE"
+    "A8x9jLl0RjE",
+    "nn0w_PSoEe4",
+    "VoE_YytiVyQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-25T09:15:33.505562+00:00",
-      "n": "raider kid and the ruby chest official console release date trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-25T09:40:32.759410+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-01T20:20:33.283861+00:00",
       "n": "minecraft dungeons ii the humblers awaken launch trailer nintendo switch 2"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-02T01:15:33.229316+00:00",
+      "n": "wholesome snack the game awards edition 2026 indie game showcase"
     }
   ]
 }

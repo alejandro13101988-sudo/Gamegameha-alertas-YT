@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Mwa_090fvWE",
     "eeqqNl4H1PI",
     "L_8XJUrBe0I",
     "_Y2X2OdZIaM",
@@ -799,7 +798,8 @@
     "rFhYLd_fWM8",
     "-FNDMUFHKnc",
     "e1k20_MFlrE",
-    "ID3ZZXlpHE4"
+    "ID3ZZXlpHE4",
+    "QDgcAP5toas"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-25T17:10:31.995968+00:00",
-      "n": "rayman legends retold story trailer ps5 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T17:25:23.232460+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-02T14:10:33.480896+00:00",
       "n": "the falconeer revolution remaster launch trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-02T14:25:23.981123+00:00",
+      "n": "death steel official teaser trailer"
     }
   ]
 }

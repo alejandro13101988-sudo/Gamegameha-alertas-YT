@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "ZfYf6ouZ33c",
-    "acU7YQry8_E",
     "SIeeW0ZqE6w",
     "Tw8TUnadmS8",
     "-E4I20UWRHw",
@@ -799,7 +797,9 @@
     "nn0w_PSoEe4",
     "VoE_YytiVyQ",
     "M84S7KAIuDI",
-    "3tqLS6Xu1UQ"
+    "3tqLS6Xu1UQ",
+    "3A3tqIuRjKo",
+    "eifr9DVQKnc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-25T13:15:32.140473+00:00",
-      "n": "demon tides official console announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-25T13:25:22.464558+00:00",
-      "n": "sunstone of time launch trailer ps vr2 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-25T13:40:34.607830+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "BANDAI NAMCO Europe",
       "fecha": "2026-12-02T10:05:24.626623+00:00",
       "n": "dragon ball sparking zero tower of power free update trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-02T10:15:35.954414+00:00",
+      "n": "heat season 3 cinematic trailer railgun protocol"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-02T10:15:35.954414+00:00",
+      "n": "world of tanks heat railgun protocol season 3 trailer ps5 games"
     }
   ]
 }

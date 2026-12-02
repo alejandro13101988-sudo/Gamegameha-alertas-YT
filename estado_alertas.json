@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Fm3NTRLq4Fk",
     "ptNoAr2loh0",
     "wSvJBPYuQX4",
     "bWohQKWdkDY",
@@ -799,7 +798,8 @@
     "L8kR8MR0t-4",
     "SENZ3fN73xY",
     "JcusxsGMxA0",
-    "xG8AOhaPNBc"
+    "xG8AOhaPNBc",
+    "sUSTvtIm3Tk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "balance umbilical wake official trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-02T17:15:34.122880+00:00",
       "n": "state of decay 3 community is survival trailer ps5 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-02T17:30:49.723476+00:00",
+      "n": "marvel s iron man official reveal teaser trailer"
     }
   ]
 }

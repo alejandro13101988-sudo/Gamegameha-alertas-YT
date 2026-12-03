@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "_eCdCbvIygE",
-    "YSFN05_3d-s",
     "wXyzTImDcD8",
     "SB7SddCKOTw",
     "43qBZAgktoE",
@@ -799,7 +797,9 @@
     "vdYjaBro_M8",
     "e6g_uxM8Tz8",
     "OWIAKq00XZw",
-    "r8XODkXtCso"
+    "r8XODkXtCso",
+    "uMkYNkSr2Xs",
+    "NY58OBiBdEY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-28T15:15:33.479169+00:00",
-      "n": "foxhole official engines of war release date trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-28T18:10:29.510992+00:00",
-      "n": "winx club official moonlight quest release date trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-28T18:35:22.336543+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T21:05:26.379488+00:00",
       "n": "perfect hosts official announcement trailer"
+    },
+    {
+      "canal": "DevolverDigital",
+      "fecha": "2026-12-03T21:15:34.010829+00:00",
+      "n": "pull up and clash with rival robots in robobash coming 2027"
+    },
+    {
+      "canal": "DevolverDigital",
+      "fecha": "2026-12-03T21:15:34.010829+00:00",
+      "n": "the talos principle 3 release date trailer coming march 11 2027 pc ps5 xbox series x s"
     }
   ]
 }

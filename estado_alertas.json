@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "E-gX2jOeqPY",
     "OuVLSKI0xdQ",
     "ytMRzWuJM4Y",
     "4_DUxJOktxY",
@@ -799,7 +798,8 @@
     "B02HG0m8AzM",
     "10qoEZkquoY",
     "vXX0kjyFecU",
-    "X0k1z453nSU"
+    "X0k1z453nSU",
+    "Xz9n6TBQNb8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-11-25T20:10:36.440123+00:00",
-      "n": "kuloniku bowl up launch trailer nintendo switch 2"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T23:00:58.720152+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T13:20:33.209271+00:00",
       "n": "baptiste release date announcement trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T13:45:31.772919+00:00",
+      "n": "they came for earth official announcement trailer"
     }
   ]
 }

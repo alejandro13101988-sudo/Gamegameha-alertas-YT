@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "dboyxxn32wA",
-    "TGScOnzfQN0",
     "RtAWgW_XxiY",
     "PFZFU9ImI5k",
     "_eCdCbvIygE",
@@ -799,7 +797,9 @@
     "tXHPtwzAxG4",
     "8-Nl5If_2tI",
     "FYA8RSWs_yI",
-    "5I3DTesJWbk"
+    "5I3DTesJWbk",
+    "vdYjaBro_M8",
+    "e6g_uxM8Tz8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-27T16:50:32.987124+00:00",
-      "n": "radio rain official announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-27T17:20:31.940089+00:00",
-      "n": "fountains launch trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-28T09:10:28.876167+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T20:40:35.509493+00:00",
       "n": "memoria wake official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T21:01:00.701383+00:00",
+      "n": "corporeal fulfilment official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T21:01:00.701383+00:00",
+      "n": "reboop official announcement trailer"
     }
   ]
 }

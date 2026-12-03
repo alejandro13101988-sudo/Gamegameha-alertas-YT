@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "8RsG5v5teYA",
-    "zCY0C8tTddM",
-    "IJCcHs78iBw",
-    "fA_WSjVBI1I",
     "-KRKxU8ONWY",
     "S5Jd4yxCzH4",
     "XgGoy6UhlyM",
@@ -799,7 +795,11 @@
     "kcVFp7xIuXQ",
     "Hv1-wDoeF84",
     "KhzdJ5ygvYM",
-    "BMMjk0lLbKs"
+    "BMMjk0lLbKs",
+    "_SgI95vXWag",
+    "rH7E2u1DYbI",
+    "DRDdzlNU2Zs",
+    "FnFQovnqSHM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "meander official release date trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Ubisoft",
       "fecha": "2026-12-03T09:05:28.090948+00:00",
       "n": "rayman legends retold launch trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-03T09:15:34.819571+00:00",
+      "n": "edge of memories launch trailer"
     }
   ]
 }

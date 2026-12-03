@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "RToTdYcDBhY",
     "6kYiw-Bz1oI",
     "YShUltY0Wcw",
     "xDf--fyLriA",
@@ -799,7 +798,8 @@
     "UGVeM8xyXas",
     "-2PVaDDowVc",
     "AOSQNrV64s4",
-    "LvycPiS1S7k"
+    "LvycPiS1S7k",
+    "_-fbXJMeo0M"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-29T16:50:30.015770+00:00",
-      "n": "muri wildwoods official release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-11-29T17:05:26.129154+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T21:35:23.005740+00:00",
       "n": "acornia mirror worlds offciail release date trailer coming march 4 2027 1080p60"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T21:40:36.533194+00:00",
+      "n": "cassette beasts 2002 official release date trailer"
     }
   ]
 }

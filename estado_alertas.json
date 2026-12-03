@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "lMXl_UzxpGw",
     "c5GADDHEEro",
     "9kYTVBWU2TY",
     "MdylaeDkKJE",
@@ -799,7 +798,8 @@
     "d1USTDdVeco",
     "d56XRm4DciM",
     "AQOyY6RqlEQ",
-    "9IkpvhIuBQU"
+    "9IkpvhIuBQU",
+    "jKPF4i9pyDg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-30T23:25:31.141411+00:00",
-      "n": "the cube official archive file 2 teaser trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-30T23:30:47.877509+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "DevolverDigital",
       "fecha": "2026-12-03T22:35:26.838158+00:00",
       "n": "choose the right color huedini reveal trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:45:38.045924+00:00",
+      "n": "acornia mirror worlds release date trailer ps5 games"
     }
   ]
 }

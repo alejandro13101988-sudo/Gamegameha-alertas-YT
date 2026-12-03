@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "niveu1cp4U0",
     "muiwomsOsfQ",
     "a36QZgLOfoU",
     "0x4g7J8toD4",
@@ -799,7 +798,8 @@
     "P0h8vCZikG8",
     "n47KzTYzshE",
     "k2RSYaKYMHU",
-    "T1eTDMbg7Os"
+    "T1eTDMbg7Os",
+    "iDUx9eUS1ps"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-27T11:35:31.415078+00:00",
-      "n": "iron sirocco official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-27T13:05:30.280912+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T17:10:32.650794+00:00",
       "n": "sea of solitude the directors cut announcement trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T17:30:49.541864+00:00",
+      "n": "overwatch shot in the dark hudson hero trailer ps5 ps4 games"
     }
   ]
 }

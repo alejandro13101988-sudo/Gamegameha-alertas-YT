@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "S5Jd4yxCzH4",
     "XgGoy6UhlyM",
     "QjzOpJ7oBog",
     "E-gX2jOeqPY",
@@ -799,7 +798,8 @@
     "rH7E2u1DYbI",
     "DRDdzlNU2Zs",
     "FnFQovnqSHM",
-    "B02HG0m8AzM"
+    "B02HG0m8AzM",
+    "10qoEZkquoY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "starcult night twisted age official gameplay trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-03T09:15:34.819571+00:00",
       "n": "edge of memories launch trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T11:10:38.537798+00:00",
+      "n": "iman official release date trailer"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "RtAWgW_XxiY",
-    "PFZFU9ImI5k",
     "_eCdCbvIygE",
     "YSFN05_3d-s",
     "wXyzTImDcD8",
@@ -799,7 +797,9 @@
     "FYA8RSWs_yI",
     "5I3DTesJWbk",
     "vdYjaBro_M8",
-    "e6g_uxM8Tz8"
+    "e6g_uxM8Tz8",
+    "OWIAKq00XZw",
+    "r8XODkXtCso"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-28T09:10:28.876167+00:00",
-      "n": "the eminence in shadow phantom echoes release date announcement trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-28T13:05:29.639632+00:00",
-      "n": "i am monkey launch trailer ps vr2 games"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-11-28T15:15:33.479169+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T21:01:00.701383+00:00",
       "n": "reboop official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-03T21:05:26.379488+00:00",
+      "n": "highland gods official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T21:05:26.379488+00:00",
+      "n": "perfect hosts official announcement trailer"
     }
   ]
 }

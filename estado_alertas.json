@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "GMIK6EFv92k",
-    "JJLZLg_I08A",
-    "joytmyqOXdQ",
     "bw9TGIS0Qq8",
     "lMXl_UzxpGw",
     "c5GADDHEEro",
@@ -799,7 +796,10 @@
     "DdZGx1XN1qI",
     "s_OX1M-6iLE",
     "w9ykXXzf3XY",
-    "i4GWhQDUMlY"
+    "i4GWhQDUMlY",
+    "d1USTDdVeco",
+    "d56XRm4DciM",
+    "AQOyY6RqlEQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-30T22:00:56.179163+00:00",
-      "n": "gt world series 2026 world finals manufacturers cup grand final english"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-30T22:20:35.187462+00:00",
-      "n": "the botanist and the translator official announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-30T22:30:45.430702+00:00",
-      "n": "gt world series 2026 world finals nations cup grand final english"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-30T23:25:31.141411+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T22:15:38.973442+00:00",
       "n": "maximum thunderness official release date trailer"
+    },
+    {
+      "canal": "DevolverDigital",
+      "fecha": "2026-12-03T22:20:30.231486+00:00",
+      "n": "devolver direct 2026 volvy s game factory full showcase"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T22:20:30.231486+00:00",
+      "n": "trollheim gnomes official early access release date trailer"
+    },
+    {
+      "canal": "DevolverDigital",
+      "fecha": "2026-12-03T22:20:30.231486+00:00",
+      "n": "match 3 your way through spooky mines basalt the cursed vein announcement trailer"
     }
   ]
 }

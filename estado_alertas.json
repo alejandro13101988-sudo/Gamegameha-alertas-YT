@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "bu_h2AzscOM",
     "42C9-SRvDYY",
     "NDjCWfKtelA",
     "niveu1cp4U0",
@@ -799,7 +798,8 @@
     "deRSjAu9Ouw",
     "J3WgBkU6_Eo",
     "ckToCS4GwLk",
-    "P0h8vCZikG8"
+    "P0h8vCZikG8",
+    "n47KzTYzshE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-27T11:05:24.650146+00:00",
-      "n": "world of tanks modern armor winter fest 2026 ps5 ps4 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-27T11:35:31.415078+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Ubisoft",
       "fecha": "2026-12-03T17:05:26.593008+00:00",
       "n": "prince of persia the lost crown apple arcade launch trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T17:10:32.650794+00:00",
+      "n": "sea of solitude the directors cut announcement trailer ps5 games"
     }
   ]
 }

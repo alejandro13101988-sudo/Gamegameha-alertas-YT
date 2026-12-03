@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "L0i9IN0j0Fg",
     "Uwcexl6EVlY",
     "WV9gFykfFDM",
     "IHn0ZsqxnLo",
@@ -799,7 +798,8 @@
     "fYDvOcGvv9I",
     "i9QjnhqGIpM",
     "7GNipF42Y78",
-    "T4fP7WjByzY"
+    "T4fP7WjByzY",
+    "pmfrYSqRf6s"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-26T14:15:36.017761+00:00",
-      "n": "station to station launch trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-26T14:30:46.720275+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-03T15:10:33.635346+00:00",
       "n": "helldivers 2 official premonition dune teaser trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T15:25:30.430820+00:00",
+      "n": "dragon quest monsters the withered world launch trailer ps5 games"
     }
   ]
 }

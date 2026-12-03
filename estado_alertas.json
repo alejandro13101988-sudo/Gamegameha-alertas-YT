@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "bhlsPFHC6hs",
-    "3dp60rUp5T4",
     "dboyxxn32wA",
     "TGScOnzfQN0",
     "RtAWgW_XxiY",
@@ -799,7 +797,9 @@
     "CUp25kDa02w",
     "NmCEfmrNsB8",
     "tXHPtwzAxG4",
-    "8-Nl5If_2tI"
+    "8-Nl5If_2tI",
+    "FYA8RSWs_yI",
+    "5I3DTesJWbk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-27T16:15:31.631086+00:00",
-      "n": "corner cutters official release date trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-27T16:20:31.360400+00:00",
-      "n": "the botanist and the translator official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-27T16:50:32.987124+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-03T20:05:44.634639+00:00",
       "n": "eriksholm the stolen dream launch trailer nintendo switch 2"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T20:40:35.509493+00:00",
+      "n": "frostrail official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T20:40:35.509493+00:00",
+      "n": "memoria wake official release date trailer"
     }
   ]
 }

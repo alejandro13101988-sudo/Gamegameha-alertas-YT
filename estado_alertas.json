@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "IHn0ZsqxnLo",
     "fEskXorkqgY",
     "5CGn6hGJmzY",
     "FLMGNKxJrDk",
@@ -799,7 +798,8 @@
     "T4fP7WjByzY",
     "pmfrYSqRf6s",
     "aFaxW1-bnnA",
-    "4IHbkYa7jfE"
+    "4IHbkYa7jfE",
+    "su-RTb1GGlY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-26T14:50:30.656860+00:00",
-      "n": "hitman world of assassination bawma elusive target launch trailer ps5 ps vr2 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-26T15:20:40.347042+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T15:50:45.835728+00:00",
       "n": "superiot official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T16:01:02.848608+00:00",
+      "n": "powerwash simulator 2 barbie pack launch trailer ps5 games"
     }
   ]
 }

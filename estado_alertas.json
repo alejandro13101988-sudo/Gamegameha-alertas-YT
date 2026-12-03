@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "9IzTNB0Gh3s",
     "YhWdDnuXVyw",
     "XXt94OJSa7M",
     "B6ozYL_W1MU",
@@ -799,7 +798,8 @@
     "jE9CgJ2X4w0",
     "G-bGLHo3BGE",
     "0nn93fwJt_c",
-    "x9ehaQHmLWc"
+    "x9ehaQHmLWc",
+    "r2e3CtBcQIk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-01T12:01:01.573319+00:00",
-      "n": "astercord official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T12:35:23.935803+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-03T23:40:39.353335+00:00",
       "n": "god save birmingham official early access release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-03T23:45:33.564783+00:00",
+      "n": "frostrail reveal date trailer"
     }
   ]
 }

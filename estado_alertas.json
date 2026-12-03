@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "fEskXorkqgY",
     "5CGn6hGJmzY",
     "FLMGNKxJrDk",
     "MNoKUYouJQU",
@@ -799,7 +798,8 @@
     "pmfrYSqRf6s",
     "aFaxW1-bnnA",
     "4IHbkYa7jfE",
-    "su-RTb1GGlY"
+    "su-RTb1GGlY",
+    "LuGwyoEdRt0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-26T15:20:40.347042+00:00",
-      "n": "cross country case official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-26T16:05:25.769086+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T16:01:02.848608+00:00",
       "n": "powerwash simulator 2 barbie pack launch trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T16:05:26.099774+00:00",
+      "n": "headkeeper official announcement trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "MNoKUYouJQU",
     "-bsbNkiWlmw",
     "Eoixebk-DAo",
     "bu_h2AzscOM",
@@ -799,7 +798,8 @@
     "su-RTb1GGlY",
     "LuGwyoEdRt0",
     "2e2B1vMmgtU",
-    "deRSjAu9Ouw"
+    "deRSjAu9Ouw",
+    "J3WgBkU6_Eo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-11-26T18:35:24.921818+00:00",
-      "n": "hitman world of assassination bawma ft lenny kravitz elusive target launch trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-11-27T02:20:36.428935+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameSpot",
       "fecha": "2026-12-03T16:15:52.307882+00:00",
       "n": "marvels iron man official gameplay reveal trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T16:25:27.198680+00:00",
+      "n": "sombras negative frames launch trailer ps5 games"
     }
   ]
 }

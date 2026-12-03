@@ -1,17 +1,5 @@
 {
   "alertados": [
-    "sgZ_xSdoBJo",
-    "uqDXiKjqC3k",
-    "wuuTIc-EFPE",
-    "Ufg8QHwfjgQ",
-    "l9d8Hm4CUDQ",
-    "2lcxjHG0FP8",
-    "weRp9ly0bPA",
-    "8k5jR3JJLzA",
-    "A1madHvB15k",
-    "oElX65KmbVo",
-    "8AbFC6DjNys",
-    "tWXJF2LWlXo",
     "GMIK6EFv92k",
     "JJLZLg_I08A",
     "joytmyqOXdQ",
@@ -799,7 +787,19 @@
     "Laa5XRb4e8I",
     "nAXPCr66dno",
     "B2NMURNU61k",
-    "vi1nQId1gH8"
+    "vi1nQId1gH8",
+    "MzZtE7FB-EQ",
+    "el9IbC3BYaM",
+    "AovNgZ1GCj0",
+    "vnhtFvDHznY",
+    "tv-8z7j1EeM",
+    "3ispvI1Cxjs",
+    "m9tF8rB-vFU",
+    "APK17iKsrbY",
+    "DdZGx1XN1qI",
+    "s_OX1M-6iLE",
+    "w9ykXXzf3XY",
+    "i4GWhQDUMlY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,56 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-30T16:30:50.517211+00:00",
-      "n": "aniimo official season 2 echoes of the singing sea release date trailer"
-    },
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-11-30T16:40:36.406666+00:00",
-      "n": "the division resurgence winter showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-30T16:50:32.851715+00:00",
-      "n": "jurassic world evolution 3 sanctuary expansion official announce trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-30T17:05:28.775902+00:00",
-      "n": "where winds meet beyond official jiangnan expansion reveal trailer"
-    },
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-11-30T17:05:28.775902+00:00",
-      "n": "rayman legends retold one more time musical map trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-30T17:30:46.451744+00:00",
-      "n": "mx vs atv legends clubmx pack trailer ps5 ps4 games"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-30T17:40:31.926110+00:00",
-      "n": "star wars starfighter official teaser trailer 2 2027 ryan gosling matt smith mia goth"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-11-30T18:30:51.029980+00:00",
-      "n": "mx vs atv legends clubmx pack trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-30T19:30:45.673440+00:00",
-      "n": "world of warcraft midnight official talebound release date trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-30T21:10:30.489683+00:00",
-      "n": "radio rain official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-30T22:00:56.179163+00:00",
@@ -1606,6 +1556,56 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T22:10:39.646559+00:00",
       "n": "gladiatoria official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "prison architect 2 re announcement trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "holstin release window trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "slashzero new character stellar gameplay showcase ps5 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "mouse p i for hire the invincible trio official reveal trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "cronos lazarus launch trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "elta defy all gods companion gameplay trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "ready or not the fifth gate launch trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "the talos principle 3 release date trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "warhammer age of sigmar deathmaster kill slays trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T22:15:38.973442+00:00",
+      "n": "maximum thunderness official release date trailer"
     }
   ]
 }

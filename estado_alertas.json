@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "PweezyLmMmw",
     "XgNoqxINWzw",
     "QzMIhMeNpN4",
     "TKqvdLYEXsA",
@@ -799,7 +798,8 @@
     "Xz9n6TBQNb8",
     "KuNNdvmGcEY",
     "S81lAk-PB1M",
-    "NGPADHbhPTE"
+    "NGPADHbhPTE",
+    "qdM0yePS4GI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-26T02:05:23.318095+00:00",
-      "n": "tin coffins official release date trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-26T10:20:30.911918+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T14:30:53.594449+00:00",
       "n": "broken sword the smoking mirror reforged release date reveal trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T14:35:27.638566+00:00",
+      "n": "dwarven king official release date trailer"
     }
   ]
 }

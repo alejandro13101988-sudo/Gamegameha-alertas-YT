@@ -1,11 +1,5 @@
 {
   "alertados": [
-    "c5GADDHEEro",
-    "9kYTVBWU2TY",
-    "MdylaeDkKJE",
-    "jwDYCmVM2z8",
-    "1oryBjH9iiQ",
-    "z4gd2-aOZgk",
     "C0VlkpWt1RY",
     "-XaLN3f6kJo",
     "xk9_hZum16Q",
@@ -799,7 +793,13 @@
     "d56XRm4DciM",
     "AQOyY6RqlEQ",
     "9IkpvhIuBQU",
-    "jKPF4i9pyDg"
+    "jKPF4i9pyDg",
+    "1yS044YbIys",
+    "jnB95EI3NcA",
+    "VS2_uGi0k08",
+    "S7A1ESwuIxQ",
+    "AcCn28zt6q8",
+    "Da8rL8bLkN0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-30T23:30:47.877509+00:00",
-      "n": "skyward masters official closed alpha teaser trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T01:15:36.512926+00:00",
-      "n": "street fighter 6 outfit 4 showcase feat ed lily trailer ps5 ps4 games"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-01T01:20:32.457978+00:00",
-      "n": "the eminence in shadow lost echoes official teaser trailer 2027"
-    },
     {
       "canal": "KOEI TECMO AMERICA",
       "fecha": "2026-12-01T01:30:47.541251+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T22:45:38.045924+00:00",
       "n": "acornia mirror worlds release date trailer ps5 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-03T22:50:29.189076+00:00",
+      "n": "mouse p i for hire official the invincible trio dlc release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-03T22:50:29.189076+00:00",
+      "n": "acornia mirror worlds release date trailer march 4 2027"
+    },
+    {
+      "canal": "DevolverDigital",
+      "fecha": "2026-12-03T22:50:29.189076+00:00",
+      "n": "a hauntingly beautiful ice skating adventure north shore announcement trailer"
     }
   ]
 }

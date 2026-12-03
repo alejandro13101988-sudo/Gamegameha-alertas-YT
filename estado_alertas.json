@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "cUeQ0dbbvLo",
     "Gr2rj-PLp-4",
     "Ry_oojzeBGs",
     "mFu8t9735IY",
@@ -799,7 +798,8 @@
     "UbRvooQYnKU",
     "f0eA9zfwrRA",
     "_GN8y0nW6t0",
-    "608NQ0hHv4I"
+    "608NQ0hHv4I",
+    "kcVFp7xIuXQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "cloudsphere official gameplay trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T21:25:37.291746+00:00",
       "n": "standard procedures official release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-03T02:10:37.424573+00:00",
+      "n": "colosseum a gameplay trailer the first descendant"
     }
   ]
 }

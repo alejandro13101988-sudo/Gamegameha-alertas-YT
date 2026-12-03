@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "sZA4qjKl8sI",
     "LiSPmjkDR04",
     "rhOdJUv1z-A",
     "bhlsPFHC6hs",
@@ -799,7 +798,8 @@
     "n4cNsNKF23I",
     "Qpd4vgTIxn8",
     "khTy4HHdH7A",
-    "CUp25kDa02w"
+    "CUp25kDa02w",
+    "NmCEfmrNsB8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-11-27T15:20:30.128537+00:00",
-      "n": "symphony of war 2 dominion official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-27T16:05:23.332593+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-03T18:15:34.001102+00:00",
       "n": "rayman legends retold launch trailer nintendo switch 2"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-03T18:45:34.783312+00:00",
+      "n": "neptune melters official announcement trailer"
     }
   ]
 }

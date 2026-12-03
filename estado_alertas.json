@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "6kYiw-Bz1oI",
     "YShUltY0Wcw",
     "xDf--fyLriA",
     "NuxQ_rbst58",
@@ -799,7 +798,8 @@
     "-2PVaDDowVc",
     "AOSQNrV64s4",
     "LvycPiS1S7k",
-    "_-fbXJMeo0M"
+    "_-fbXJMeo0M",
+    "SCv3yHAwdHo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-11-29T17:05:26.129154+00:00",
-      "n": "subnautica 2 tar trek update trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-29T18:55:21.537330+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T21:40:36.533194+00:00",
       "n": "cassette beasts 2002 official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T21:50:37.097325+00:00",
+      "n": "wardens of avalon official release date trailer"
     }
   ]
 }

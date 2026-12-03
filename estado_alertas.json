@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "a36QZgLOfoU",
-    "0x4g7J8toD4",
-    "LdpC9jYAL-w",
     "sZA4qjKl8sI",
     "LiSPmjkDR04",
     "rhOdJUv1z-A",
@@ -799,7 +796,10 @@
     "k2RSYaKYMHU",
     "T1eTDMbg7Os",
     "iDUx9eUS1ps",
-    "n4cNsNKF23I"
+    "n4cNsNKF23I",
+    "Qpd4vgTIxn8",
+    "khTy4HHdH7A",
+    "CUp25kDa02w"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-27T13:35:25.130466+00:00",
-      "n": "li l red ii official announcement trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-11-27T15:05:23.545213+00:00",
-      "n": "arkheron launch trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-11-27T15:20:30.128537+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T17:40:38.390785+00:00",
       "n": "aeterna lucis launch trailer ps5 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-03T18:15:34.001102+00:00",
+      "n": "stranger than heaven act 3 minami story trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-03T18:15:34.001102+00:00",
+      "n": "rayman legends retold launch trailer nintendo switch 2"
     }
   ]
 }

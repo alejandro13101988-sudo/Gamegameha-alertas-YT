@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "FLMGNKxJrDk",
     "MNoKUYouJQU",
     "-bsbNkiWlmw",
     "Eoixebk-DAo",
@@ -799,7 +798,8 @@
     "4IHbkYa7jfE",
     "su-RTb1GGlY",
     "LuGwyoEdRt0",
-    "2e2B1vMmgtU"
+    "2e2B1vMmgtU",
+    "deRSjAu9Ouw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-26T17:40:30.457042+00:00",
-      "n": "mello omega official announcement trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-11-26T18:35:24.921818+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T16:10:35.304805+00:00",
       "n": "zero hour launch trailer ps5 games"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-03T16:15:52.307882+00:00",
+      "n": "marvels iron man official gameplay reveal trailer"
     }
   ]
 }

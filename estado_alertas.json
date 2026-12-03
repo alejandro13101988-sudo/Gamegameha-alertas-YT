@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "xk9_hZum16Q",
-    "D316m6mc_-w",
-    "LdfG0Luvv08",
-    "-JczTfI_Ptk",
-    "lWn4u0C6Ato",
     "d_JHkBixfO0",
     "TBn800XVsdg",
     "17vtGeGLq6E",
@@ -799,7 +794,12 @@
     "AcCn28zt6q8",
     "Da8rL8bLkN0",
     "Cwu2jEnD4E0",
-    "sXsE3ZoMEqg"
+    "sXsE3ZoMEqg",
+    "vncwYYjE4Y0",
+    "HLtqLNVU5_g",
+    "CWv0Fk0nV3o",
+    "JxywkSF33TQ",
+    "y9_t-RP2kGQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T09:15:34.349163+00:00",
-      "n": "cleansheet soccer 2 christmas trailer ps vr2 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T10:10:31.741547+00:00",
-      "n": "granblue fantasy relink endless ragnarok character outfit showcase narmaya ps5 ps4 games"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-01T10:20:38.455729+00:00",
-      "n": "hela of mice magic official launch trailer xbox"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T11:15:34.159324+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T23:01:00.538891+00:00",
       "n": "north shore official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-03T23:15:32.932395+00:00",
+      "n": "echoranch official reveal trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-03T23:15:32.932395+00:00",
+      "n": "pictonico game pack vol 3 trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-03T23:15:32.932395+00:00",
+      "n": "darkshaper caesar official announcement trailer"
     }
   ]
 }

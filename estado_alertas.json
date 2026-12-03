@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "QjzOpJ7oBog",
     "E-gX2jOeqPY",
     "OuVLSKI0xdQ",
     "ytMRzWuJM4Y",
@@ -799,7 +798,8 @@
     "FnFQovnqSHM",
     "B02HG0m8AzM",
     "10qoEZkquoY",
-    "vXX0kjyFecU"
+    "vXX0kjyFecU",
+    "X0k1z453nSU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "crimson furnace official overview trailer games without ai showcase 2026"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-11-25T20:10:36.440123+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-03T13:15:35.417573+00:00",
       "n": "gallipoli hanna trailer xbox"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T13:20:33.209271+00:00",
+      "n": "baptiste release date announcement trailer ps5 games"
     }
   ]
 }

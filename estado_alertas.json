@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "mFu8t9735IY",
     "8RsG5v5teYA",
     "zCY0C8tTddM",
     "IJCcHs78iBw",
@@ -799,7 +798,8 @@
     "608NQ0hHv4I",
     "kcVFp7xIuXQ",
     "Hv1-wDoeF84",
-    "KhzdJ5ygvYM"
+    "KhzdJ5ygvYM",
+    "BMMjk0lLbKs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "american cooking simulator multiplayer official gameplay trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T05:20:33.280187+00:00",
       "n": "my hero academia all s justice nezu dlc character free update character trailer ps5 games"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-03T09:05:28.090948+00:00",
+      "n": "rayman legends retold launch trailer"
     }
   ]
 }

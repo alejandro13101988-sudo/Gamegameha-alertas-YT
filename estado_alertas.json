@@ -1,13 +1,5 @@
 {
   "alertados": [
-    "XgNoqxINWzw",
-    "QzMIhMeNpN4",
-    "TKqvdLYEXsA",
-    "G2-ClOu9ssg",
-    "VXiVTWtABCw",
-    "auO8tsg2SOw",
-    "t6dM9AwNNWs",
-    "HMTqriSZqoI",
     "EIrFcHsV-Gw",
     "BKgEZ1J6i5w",
     "L0i9IN0j0Fg",
@@ -799,7 +791,15 @@
     "KuNNdvmGcEY",
     "S81lAk-PB1M",
     "NGPADHbhPTE",
-    "qdM0yePS4GI"
+    "qdM0yePS4GI",
+    "9vW168SJzgw",
+    "hGTZkDUdARk",
+    "T3QzZTH4udU",
+    "dPFHba9bz5Q",
+    "tXuIF4e9-aw",
+    "i1uib94fhxs",
+    "fYDvOcGvv9I",
+    "i9QjnhqGIpM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,36 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-26T10:20:30.911918+00:00",
-      "n": "crossout remastered track to the future update trailer ps5 ps4 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-26T11:15:35.374378+00:00",
-      "n": "memoria rhapsody official reveal trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-26T12:15:32.698823+00:00",
-      "n": "orpheus to hell and back official nintendo switch announcement trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-26T13:45:33.851639+00:00",
-      "n": "saints of swagger official announcement trailer"
-    },
-    {
-      "canal": "Raw Fury",
-      "fecha": "2026-11-26T14:00:58.141679+00:00",
-      "n": "appulse launch trailer available now on steam"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-26T14:10:30.907204+00:00",
-      "n": "dungoku official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-26T14:15:36.017761+00:00",
@@ -1606,6 +1576,36 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T14:35:27.638566+00:00",
       "n": "dwarven king official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T15:10:33.635346+00:00",
+      "n": "pry into the void official release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-03T15:10:33.635346+00:00",
+      "n": "shutter story official release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-03T15:10:33.635346+00:00",
+      "n": "battlefield rats official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-03T15:10:33.635346+00:00",
+      "n": "slashzero official stellar character gameplay showcase"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-03T15:10:33.635346+00:00",
+      "n": "bus simulator 27 karsan bus pack trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-03T15:10:33.635346+00:00",
+      "n": "helldivers 2 official premonition dune teaser trailer"
     }
   ]
 }

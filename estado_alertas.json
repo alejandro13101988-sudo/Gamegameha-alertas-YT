@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "17vtGeGLq6E",
-    "himXifzkQmc",
     "9IzTNB0Gh3s",
     "YhWdDnuXVyw",
     "XXt94OJSa7M",
@@ -799,7 +797,9 @@
     "JxywkSF33TQ",
     "y9_t-RP2kGQ",
     "jE9CgJ2X4w0",
-    "G-bGLHo3BGE"
+    "G-bGLHo3BGE",
+    "0nn93fwJt_c",
+    "x9ehaQHmLWc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "SEGA",
-      "fecha": "2026-12-01T11:45:33.460773+00:00",
-      "n": "shin megami tensei liberation dx2 x onimusha way of the sword trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T12:01:01.573319+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T23:25:24.060556+00:00",
       "n": "guns of eschaton pre launch trailer ps5 games"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-03T23:40:39.353335+00:00",
+      "n": "god save birmingham official early access release date trailer"
     }
   ]
 }

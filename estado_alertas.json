@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "muiwomsOsfQ",
     "a36QZgLOfoU",
     "0x4g7J8toD4",
     "LdpC9jYAL-w",
@@ -799,7 +798,8 @@
     "n47KzTYzshE",
     "k2RSYaKYMHU",
     "T1eTDMbg7Os",
-    "iDUx9eUS1ps"
+    "iDUx9eUS1ps",
+    "n4cNsNKF23I"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-27T13:05:30.280912+00:00",
-      "n": "renal spring focus as a kidney official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-11-27T13:35:25.130466+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T17:30:49.541864+00:00",
       "n": "overwatch shot in the dark hudson hero trailer ps5 ps4 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T17:40:38.390785+00:00",
+      "n": "aeterna lucis launch trailer ps5 games"
     }
   ]
 }

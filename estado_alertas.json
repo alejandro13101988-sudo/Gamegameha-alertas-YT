@@ -1,14 +1,5 @@
 {
   "alertados": [
-    "xDf--fyLriA",
-    "NuxQ_rbst58",
-    "uefT1hmywG0",
-    "GcxK-8uyD10",
-    "1cL5KzHbxVE",
-    "ZTH87aGqlqk",
-    "1Nn96KFh9LI",
-    "T4Eh0M-Sh_g",
-    "Ux8IBRGqd4Q",
     "sgZ_xSdoBJo",
     "uqDXiKjqC3k",
     "wuuTIc-EFPE",
@@ -799,7 +790,16 @@
     "LvycPiS1S7k",
     "_-fbXJMeo0M",
     "SCv3yHAwdHo",
-    "BRIgPBSCTdo"
+    "BRIgPBSCTdo",
+    "jIsv7qlFzgE",
+    "ebjvqzaKZEo",
+    "OQkQfv7nqQw",
+    "8YTyGMKsjJM",
+    "ucvUq80W8vk",
+    "Laa5XRb4e8I",
+    "nAXPCr66dno",
+    "B2NMURNU61k",
+    "vi1nQId1gH8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-30T10:20:33.612050+00:00",
-      "n": "freestyle football 2 launch trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-30T12:35:28.231758+00:00",
-      "n": "oceanbait official announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-30T15:10:33.996849+00:00",
-      "n": "where winds meet beyond jiangnan expansion announcement trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-11-30T15:10:33.996849+00:00",
-      "n": "wpca world phasebound control authority official combat gameplay reveal"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-30T16:30:50.517211+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T22:01:08.221302+00:00",
       "n": "roadless officia announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-03T22:10:39.646559+00:00",
+      "n": "thief reign of ash official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-03T22:10:39.646559+00:00",
+      "n": "perfect hosts official reveal trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-03T22:10:39.646559+00:00",
+      "n": "tales of war official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T22:10:39.646559+00:00",
+      "n": "gladiatoria official announcement trailer"
     }
   ]
 }

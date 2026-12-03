@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "4_DUxJOktxY",
     "PweezyLmMmw",
     "XgNoqxINWzw",
     "QzMIhMeNpN4",
@@ -799,7 +798,8 @@
     "X0k1z453nSU",
     "Xz9n6TBQNb8",
     "KuNNdvmGcEY",
-    "S81lAk-PB1M"
+    "S81lAk-PB1M",
+    "NGPADHbhPTE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-11-26T01:15:31.298056+00:00",
-      "n": "xenoblade chronicles 3 nintendo switch 2 edition overview trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-11-26T02:05:23.318095+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T14:05:27.355877+00:00",
       "n": "ramen protocol official release date trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-03T14:30:53.594449+00:00",
+      "n": "broken sword the smoking mirror reforged release date reveal trailer ps5 games"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "XgGoy6UhlyM",
     "QjzOpJ7oBog",
     "E-gX2jOeqPY",
     "OuVLSKI0xdQ",
@@ -799,7 +798,8 @@
     "DRDdzlNU2Zs",
     "FnFQovnqSHM",
     "B02HG0m8AzM",
-    "10qoEZkquoY"
+    "10qoEZkquoY",
+    "vXX0kjyFecU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-11-25T20:05:26.130888+00:00",
-      "n": "project blue files classified official gameplay trailer games without ai showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-11-25T20:05:26.130888+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T11:10:38.537798+00:00",
       "n": "iman official release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-03T13:15:35.417573+00:00",
+      "n": "gallipoli hanna trailer xbox"
     }
   ]
 }

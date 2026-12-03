@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "-bsbNkiWlmw",
-    "Eoixebk-DAo",
     "bu_h2AzscOM",
     "42C9-SRvDYY",
     "NDjCWfKtelA",
@@ -799,7 +797,9 @@
     "LuGwyoEdRt0",
     "2e2B1vMmgtU",
     "deRSjAu9Ouw",
-    "J3WgBkU6_Eo"
+    "J3WgBkU6_Eo",
+    "ckToCS4GwLk",
+    "P0h8vCZikG8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-11-27T02:20:36.428935+00:00",
-      "n": "delta force metal gear solid snake eater naked snake legendary collab appearance trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-11-27T04:15:30.754875+00:00",
-      "n": "bad inmate release date announcement trailer ps vr games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-11-27T11:05:24.650146+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "PlayStation",
       "fecha": "2026-12-03T16:25:27.198680+00:00",
       "n": "sombras negative frames launch trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T17:05:26.593008+00:00",
+      "n": "shuttered the lost tape official announcement trailer"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-03T17:05:26.593008+00:00",
+      "n": "prince of persia the lost crown apple arcade launch trailer"
     }
   ]
 }

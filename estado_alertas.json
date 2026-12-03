@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "C0VlkpWt1RY",
     "-XaLN3f6kJo",
     "xk9_hZum16Q",
     "D316m6mc_-w",
@@ -799,7 +798,8 @@
     "VS2_uGi0k08",
     "S7A1ESwuIxQ",
     "AcCn28zt6q8",
-    "Da8rL8bLkN0"
+    "Da8rL8bLkN0",
+    "Cwu2jEnD4E0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "KOEI TECMO AMERICA",
-      "fecha": "2026-12-01T01:30:47.541251+00:00",
-      "n": "attack on titan 3 story trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-01T09:15:34.349163+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "DevolverDigital",
       "fecha": "2026-12-03T22:50:29.189076+00:00",
       "n": "a hauntingly beautiful ice skating adventure north shore announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-03T23:01:00.538891+00:00",
+      "n": "north shore official announcement trailer"
     }
   ]
 }

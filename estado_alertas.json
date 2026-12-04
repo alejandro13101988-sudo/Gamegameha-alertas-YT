@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "BFYX7V0WyGE",
     "hyzD1YvTfVA",
     "RQ1i6lJdfbw",
     "Nt1chrrozV8",
@@ -799,7 +798,8 @@
     "zyII79BMlvs",
     "asJIcMTA7fo",
     "aUf8TIpyoN0",
-    "KvvBXiOnzts"
+    "KvvBXiOnzts",
+    "jHyhsnjXM08"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T15:45:33.592689+00:00",
-      "n": "runescape dragonwilds timeless treasures collector s pack trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T15:45:33.592689+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-04T16:15:37.144786+00:00",
       "n": "marvel s wolverine game update dec 2026 trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-04T16:25:24.326189+00:00",
+      "n": "marvel s iron man reveal trailer ps5 games"
     }
   ]
 }

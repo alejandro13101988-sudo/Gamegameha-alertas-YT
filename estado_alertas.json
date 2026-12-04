@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "x9m9fOB3ZNQ",
-    "_3YuHAvYaz4",
     "TqgjMfhwEDg",
     "FzDTyMjpsuM",
     "MXPN5ICAUvk",
@@ -799,7 +797,9 @@
     "aWJT4OG7qc0",
     "GAm0A_azBkU",
     "SEZq10dwuAQ",
-    "UtJt2Xo1rss"
+    "UtJt2Xo1rss",
+    "F91398sEg1I",
+    "3yKWNi423g4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-01T16:20:31.557240+00:00",
-      "n": "ballistic exe official release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-01T16:35:23.550566+00:00",
-      "n": "golden retriever simple life official release date trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-01T16:45:33.355424+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "XBOX",
       "fecha": "2026-12-04T17:10:31.841470+00:00",
       "n": "guns of eschaton most wanted trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-04T17:15:35.544681+00:00",
+      "n": "prison architect 2 official announcement trailer"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-04T17:15:35.544681+00:00",
+      "n": "heroes of might and magic iii remake castle faction trailer"
     }
   ]
 }

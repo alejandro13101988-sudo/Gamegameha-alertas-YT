@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "OuklilOy5hk",
     "n2xIOVbrzuM",
     "Jsu0JlHGACg",
     "CC4UYBpF4Ns",
@@ -799,7 +798,8 @@
     "FTIKL3O_zX8",
     "uU7Q6uuSBjU",
     "KZEg5gIj9Ts",
-    "v_mAqt3l27o"
+    "v_mAqt3l27o",
+    "g4l3q3yDXSc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-01T20:20:33.283861+00:00",
-      "n": "minecraft dungeons ii the humblers awaken launch trailer nintendo switch 2"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-02T01:15:33.229316+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-04T20:05:22.993041+00:00",
       "n": "all light is gone official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-04T21:50:33.778560+00:00",
+      "n": "timothy wasteland janitor official reveal trailer"
     }
   ]
 }

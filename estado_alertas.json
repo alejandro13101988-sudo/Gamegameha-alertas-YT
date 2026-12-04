@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "ADdtv66GcX8",
     "cPiY5ma1teE",
     "IQh7MYBRVSQ",
     "qOxyLmDUsFY",
@@ -799,7 +798,8 @@
     "_oSjTVvvjCQ",
     "rzE8TtnnKqU",
     "s4d3IXgd_Ec",
-    "eYetq1jOwu0"
+    "eYetq1jOwu0",
+    "aBK_NkZIm9k"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T13:50:33.426626+00:00",
-      "n": "dune awakening blood and ice launch trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T13:50:33.426626+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-04T13:55:26.721732+00:00",
       "n": "dispatch official season 2 announcement teaser"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-04T14:05:28.100444+00:00",
+      "n": "a million orcs official announcement trailer"
     }
   ]
 }

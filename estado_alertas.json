@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "RQ1i6lJdfbw",
     "Nt1chrrozV8",
     "FTF7lMQemL8",
     "x9m9fOB3ZNQ",
@@ -799,7 +798,8 @@
     "aUf8TIpyoN0",
     "KvvBXiOnzts",
     "jHyhsnjXM08",
-    "aWJT4OG7qc0"
+    "aWJT4OG7qc0",
+    "GAm0A_azBkU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-01T16:01:01.269415+00:00",
-      "n": "second stone official console announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-01T16:05:26.818036+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-04T16:45:35.836372+00:00",
       "n": "panic carefully official teaser trailer 2027 julia roberts brian tyree henry elizabeth olsen"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-04T17:01:04.309141+00:00",
+      "n": "skull and bones trials of the abyss gameplay trailer"
     }
   ]
 }

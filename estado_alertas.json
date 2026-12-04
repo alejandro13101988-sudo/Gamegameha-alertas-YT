@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "0cC6yoOk2ZA",
-    "YlAm1Zvfin8",
-    "aXl2Lbzp6SQ",
-    "UwRcePRxAZg",
     "1_ZrPLCMMF8",
     "JqtQk3Rt4CM",
     "OuklilOy5hk",
@@ -799,7 +795,11 @@
     "hWa9mPkpCuA",
     "SL23YI_Vw-Q",
     "YRatVt3wrw8",
-    "AR82mVoj2io"
+    "AR82mVoj2io",
+    "Osme9w2FHnI",
+    "Vaflxq2kGqE",
+    "FTIKL3O_zX8",
+    "uU7Q6uuSBjU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-01T18:15:33.876342+00:00",
-      "n": "bluey s happy snaps christmas update trailer nintendo switch 2"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-01T20:05:26.842344+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-04T19:30:45.821924+00:00",
       "n": "women led games showcase the game awards edition 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-04T19:35:24.468054+00:00",
+      "n": "the uploadvr showcase winter 2026"
     }
   ]
 }

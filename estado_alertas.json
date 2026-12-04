@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "O-7XktV16H8",
     "BFYX7V0WyGE",
     "hyzD1YvTfVA",
     "RQ1i6lJdfbw",
@@ -799,7 +798,8 @@
     "XifqoWg9SKA",
     "zyII79BMlvs",
     "asJIcMTA7fo",
-    "aUf8TIpyoN0"
+    "aUf8TIpyoN0",
+    "KvvBXiOnzts"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T15:25:27.967197+00:00",
-      "n": "second stone announcement trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-01T15:45:33.592689+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-04T15:15:34.024565+00:00",
       "n": "alien trilogy definitive edition official reveal trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-04T16:15:37.144786+00:00",
+      "n": "marvel s wolverine game update dec 2026 trailer ps5 games"
     }
   ]
 }

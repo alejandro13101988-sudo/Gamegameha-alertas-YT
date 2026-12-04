@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "PvhY3m1CRFo",
     "JsF5Ch2-cRU",
     "YENFr0UMVjA",
     "Zsq-wFmOUWE",
@@ -799,7 +798,8 @@
     "2RYd5kwwx8A",
     "ywAlGo2_7Hw",
     "4qV8XPmf4g4",
-    "Y03PeQ6gCPE"
+    "Y03PeQ6gCPE",
+    "_oSjTVvvjCQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T13:30:48.630110+00:00",
-      "n": "hela of mice magic launch trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-01T13:30:48.630110+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-04T06:35:34.200971+00:00",
       "n": "dispatch season 2 teaser"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-04T13:15:35.964819+00:00",
+      "n": "five more minutes official release date trailer"
     }
   ]
 }

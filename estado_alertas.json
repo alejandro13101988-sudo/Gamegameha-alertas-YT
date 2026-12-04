@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "hyzD1YvTfVA",
     "RQ1i6lJdfbw",
     "Nt1chrrozV8",
     "FTF7lMQemL8",
@@ -799,7 +798,8 @@
     "asJIcMTA7fo",
     "aUf8TIpyoN0",
     "KvvBXiOnzts",
-    "jHyhsnjXM08"
+    "jHyhsnjXM08",
+    "aWJT4OG7qc0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-01T15:45:33.592689+00:00",
-      "n": "voivod the nuclear warrior official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T16:01:01.269415+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-04T16:25:24.326189+00:00",
       "n": "marvel s iron man reveal trailer ps5 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-04T16:45:35.836372+00:00",
+      "n": "panic carefully official teaser trailer 2027 julia roberts brian tyree henry elizabeth olsen"
     }
   ]
 }

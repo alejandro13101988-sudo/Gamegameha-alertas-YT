@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "JsF5Ch2-cRU",
     "YENFr0UMVjA",
     "Zsq-wFmOUWE",
     "ADdtv66GcX8",
@@ -799,7 +798,8 @@
     "ywAlGo2_7Hw",
     "4qV8XPmf4g4",
     "Y03PeQ6gCPE",
-    "_oSjTVvvjCQ"
+    "_oSjTVvvjCQ",
+    "rzE8TtnnKqU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T13:30:48.630110+00:00",
-      "n": "city transport simulator 2026 flexity graz release trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T13:30:48.630110+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-04T13:15:35.964819+00:00",
       "n": "five more minutes official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-04T13:45:34.927005+00:00",
+      "n": "strategos officia 1 0 release date announcement trailer"
     }
   ]
 }

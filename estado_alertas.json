@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "YhWdDnuXVyw",
-    "XXt94OJSa7M",
-    "B6ozYL_W1MU",
-    "QsIDIiED5kc",
     "EO2amFGJLvI",
     "Qs_zNtDkbFI",
     "9-h7xDi5Xm0",
@@ -799,7 +795,11 @@
     "G-bGLHo3BGE",
     "0nn93fwJt_c",
     "x9ehaQHmLWc",
-    "r2e3CtBcQIk"
+    "r2e3CtBcQIk",
+    "aGTpcYQbXJA",
+    "_ao4i45AgO8",
+    "ngzaa6u_8UI",
+    "chXa-dv9Z7k"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-01T12:35:23.935803+00:00",
-      "n": "tako no himitsu ocean of secrets official opening song teaser"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T12:40:34.474165+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-03T23:45:33.564783+00:00",
       "n": "frostrail reveal date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-04T00:10:42.441234+00:00",
+      "n": "fourteen years of flames official reveal trailer"
     }
   ]
 }

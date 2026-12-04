@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "dnaz8qRVqzc",
     "GsOpR0h0qUo",
     "PvhY3m1CRFo",
     "JsF5Ch2-cRU",
@@ -799,7 +798,8 @@
     "chXa-dv9Z7k",
     "7w9-M6GAC5Y",
     "2RYd5kwwx8A",
-    "ywAlGo2_7Hw"
+    "ywAlGo2_7Hw",
+    "4qV8XPmf4g4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "BANDAI NAMCO Europe",
-      "fecha": "2026-12-01T13:20:39.355937+00:00",
-      "n": "dune awakening blood and ice free expansion launch trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-01T13:30:48.630110+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "SEGA",
       "fecha": "2026-12-04T05:10:31.893173+00:00",
       "n": "2026 128 20 00"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-04T06:35:34.200971+00:00",
+      "n": "dispatch season 2 teaser"
     }
   ]
 }

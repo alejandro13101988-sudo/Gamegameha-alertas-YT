@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "xSKPdDglhmA",
-    "MyxfxKllmoM",
     "gTMpOhXNqm4",
     "j9zeok7DQjI",
     "HD75JDFaYvg",
@@ -799,7 +797,9 @@
     "6o4xwUlEGS8",
     "gIiT8A2j4gA",
     "XGWSgDU9n3k",
-    "lrUHKSEje2I"
+    "lrUHKSEje2I",
+    "mNvdbinvZ1M",
+    "Fb1i4C6p0VY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T17:05:26.038527+00:00",
-      "n": "warhounds announcement trailer ps5 games"
-    },
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-01T17:10:36.986242+00:00",
-      "n": "skull and bones trials of the abyss story trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-01T17:10:36.986242+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameSpot",
       "fecha": "2026-12-04T17:30:51.098430+00:00",
       "n": "wholesome snack the game awards edition 2026 showcase"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-04T17:45:31.742823+00:00",
+      "n": "winter resort simulator 3 official gameplay trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-04T17:45:31.742823+00:00",
+      "n": "second stone console announcement trailer"
     }
   ]
 }

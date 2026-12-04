@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "1_ZrPLCMMF8",
     "JqtQk3Rt4CM",
     "OuklilOy5hk",
     "n2xIOVbrzuM",
@@ -799,7 +798,8 @@
     "Osme9w2FHnI",
     "Vaflxq2kGqE",
     "FTIKL3O_zX8",
-    "uU7Q6uuSBjU"
+    "uU7Q6uuSBjU",
+    "KZEg5gIj9Ts"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-01T20:05:26.842344+00:00",
-      "n": "the cube official archive file 3 teaser trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-01T20:20:33.283861+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-04T19:35:24.468054+00:00",
       "n": "the uploadvr showcase winter 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-04T20:05:22.993041+00:00",
+      "n": "all light is gone official announcement trailer"
     }
   ]
 }

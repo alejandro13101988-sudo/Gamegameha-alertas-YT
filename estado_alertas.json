@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "Nt1chrrozV8",
-    "FTF7lMQemL8",
     "x9m9fOB3ZNQ",
     "_3YuHAvYaz4",
     "TqgjMfhwEDg",
@@ -799,7 +797,9 @@
     "KvvBXiOnzts",
     "jHyhsnjXM08",
     "aWJT4OG7qc0",
-    "GAm0A_azBkU"
+    "GAm0A_azBkU",
+    "SEZq10dwuAQ",
+    "UtJt2Xo1rss"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-01T16:05:26.818036+00:00",
-      "n": "foxy dumplings official release date trailer"
-    },
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-01T16:05:26.818036+00:00",
-      "n": "the crew motorfest gordon murray t 33 t 33 spider trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-01T16:20:31.557240+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Ubisoft",
       "fecha": "2026-12-04T17:01:04.309141+00:00",
       "n": "skull and bones trials of the abyss gameplay trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-04T17:10:31.841470+00:00",
+      "n": "monster hunter wilds launch trailer nintendo switch 2"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-04T17:10:31.841470+00:00",
+      "n": "guns of eschaton most wanted trailer"
     }
   ]
 }

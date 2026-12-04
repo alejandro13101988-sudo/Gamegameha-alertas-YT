@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "cPiY5ma1teE",
     "IQh7MYBRVSQ",
     "qOxyLmDUsFY",
     "q1nLHHYKtlU",
@@ -799,7 +798,8 @@
     "rzE8TtnnKqU",
     "s4d3IXgd_Ec",
     "eYetq1jOwu0",
-    "aBK_NkZIm9k"
+    "aBK_NkZIm9k",
+    "FHVBUJn-Hns"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-01T13:50:33.426626+00:00",
-      "n": "junkers official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-01T14:05:23.707904+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-04T14:05:28.100444+00:00",
       "n": "a million orcs official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-04T14:10:33.356694+00:00",
+      "n": "we predict what will be revealed at the game awards 2026 next gen console watch"
     }
   ]
 }

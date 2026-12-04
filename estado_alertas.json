@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "AT-QjyRPdi0",
-    "cFkbNDligOs",
-    "bRqiEcU2JOE",
     "0cC6yoOk2ZA",
     "YlAm1Zvfin8",
     "aXl2Lbzp6SQ",
@@ -799,7 +796,10 @@
     "r2qf8oYC-3M",
     "ia7wpsimWgU",
     "eDmlvyNj_Is",
-    "hWa9mPkpCuA"
+    "hWa9mPkpCuA",
+    "SL23YI_Vw-Q",
+    "YRatVt3wrw8",
+    "AR82mVoj2io"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-01T17:45:33.857434+00:00",
-      "n": "bluey s happy snaps christmas update trailer ps5 ps4 games"
-    },
-    {
-      "canal": "Bethesda Softworks",
-      "fecha": "2026-12-01T17:50:31.010306+00:00",
-      "n": "fallout 76 world pets launch trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-01T18:05:26.791646+00:00",
-      "n": "voxtopolis official announcement trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-01T18:15:33.876342+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-04T19:05:25.116777+00:00",
       "n": "waltz and jam launch trailer nintendo switch 2"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-04T19:30:45.821924+00:00",
+      "n": "thomas friends wonders of sodor henry add on trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-04T19:30:45.821924+00:00",
+      "n": "latin american games showcase awards 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-04T19:30:45.821924+00:00",
+      "n": "women led games showcase the game awards edition 2026"
     }
   ]
 }

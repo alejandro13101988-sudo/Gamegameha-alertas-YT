@@ -1,16 +1,5 @@
 {
   "alertados": [
-    "9_d-BwOtiWg",
-    "jhnZSxoW_mM",
-    "is1iINNnzuw",
-    "iXG8wL03W00",
-    "fOJFlgLL6rY",
-    "YYfvGuq02CE",
-    "zjIXBESV0ew",
-    "WjlWK1Wl6dc",
-    "AFclxMTQ2hI",
-    "L7TRTA5nnw8",
-    "Ay7aUFfZ9os",
     "Vhi-1-XWUuA",
     "zyxriGmW3BI",
     "QRA_JmNiLnk",
@@ -799,7 +788,18 @@
     "3TbFfPsTm7U",
     "yUkHBpsckGE",
     "lrTANT_dzGM",
-    "biqBbQIMJhQ"
+    "biqBbQIMJhQ",
+    "TgN45rHZLYk",
+    "P_7hNLLPWmA",
+    "BrGiMW6KV7U",
+    "s4Ca6N0HFOo",
+    "C08csCCjyyU",
+    "RCVsg5WftEc",
+    "om_nDHN1cJs",
+    "iu3P0FkRLTw",
+    "gnIyWI5l2gU",
+    "oHc_8Pg3_2A",
+    "HOZaQoO8OeM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,56 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T14:10:33.480896+00:00",
-      "n": "blasphemous ii official mobile announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-02T14:10:33.480896+00:00",
-      "n": "the falconeer revolution remaster launch trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T14:25:23.981123+00:00",
-      "n": "death steel official teaser trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T14:35:22.968938+00:00",
-      "n": "arclore official demo announcement trailer"
-    },
-    {
-      "canal": "Bethesda Softworks",
-      "fecha": "2026-12-02T14:45:33.778960+00:00",
-      "n": "fallout 76 world pets launch trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-02T15:01:02.183519+00:00",
-      "n": "cronos lazarus official dlc launch teaser trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-02T15:10:34.006154+00:00",
-      "n": "state of decay 3 official early access release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T15:35:27.094285+00:00",
-      "n": "revery realm official announcement trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-02T16:10:47.151938+00:00",
-      "n": "luma island launch trailer xbox"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-02T17:01:03.791097+00:00",
-      "n": "the cube official archive file 4 teaser trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-02T17:15:34.122880+00:00",
@@ -1606,6 +1556,56 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T17:45:34.228635+00:00",
       "n": "kitaria fables 2 official release date trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "sandcastle official release date trailer wholesome snack 2026"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "everbloom wholesome snack trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "kitaria fables 2 release date announcement trailer ps5 games"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "kitaria fables 2 official release date trailer wholesome snack 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "forager kingdoms official announcement trailer wholesome snack 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "everbloom official new platforms announcement trailer wholesome snack 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "merky bay official announcement trailer wholesome snack 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "the granny detective society official release date trailer wholesome snack 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "mononoke inn official announcement trailer wholesome snack 2026"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-05T18:15:29.846564+00:00",
+      "n": "tiny bookshop arts crafts expansion launch trailer ps5 ps4 games"
     }
   ]
 }

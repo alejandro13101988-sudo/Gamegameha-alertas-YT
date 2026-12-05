@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "nKD9U6BVbxY",
     "3B-4_-HIMx4",
     "b7V5nckjJyM",
     "SJZVw88uASc",
@@ -799,7 +798,8 @@
     "fA5BYh1lHOU",
     "m0hT9j_tJO8",
     "AkY3E5DWfTM",
-    "b9-uTrgl6Fc"
+    "b9-uTrgl6Fc",
+    "VQFSbScZ5Nw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T11:05:25.147133+00:00",
-      "n": "mirth island official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T12:40:33.273590+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T12:40:30.320025+00:00",
       "n": "breathless official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-05T14:05:22.511472+00:00",
+      "n": "who s aller official announcement trailer"
     }
   ]
 }

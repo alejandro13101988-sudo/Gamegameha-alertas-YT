@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "n0BRuZI6OJE",
-    "n0eYRkaw8sc",
     "9_d-BwOtiWg",
     "jhnZSxoW_mM",
     "is1iINNnzuw",
@@ -799,7 +797,9 @@
     "J-e-THbNG9Q",
     "9WXvlSIMNdU",
     "3TbFfPsTm7U",
-    "yUkHBpsckGE"
+    "yUkHBpsckGE",
+    "lrTANT_dzGM",
+    "biqBbQIMJhQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-02T13:10:35.150098+00:00",
-      "n": "luma island launch trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T13:50:33.675788+00:00",
-      "n": "defilade official early access release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T14:10:33.480896+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T17:05:24.290614+00:00",
       "n": "the steam guardian official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-05T17:45:34.228635+00:00",
+      "n": "forager kingdoms official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-05T17:45:34.228635+00:00",
+      "n": "kitaria fables 2 official release date trailer"
     }
   ]
 }

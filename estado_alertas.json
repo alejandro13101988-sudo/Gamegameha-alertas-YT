@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "SJZVw88uASc",
     "8L0CzL2V72c",
     "n0BRuZI6OJE",
     "n0eYRkaw8sc",
@@ -799,7 +798,8 @@
     "b9-uTrgl6Fc",
     "VQFSbScZ5Nw",
     "J-e-THbNG9Q",
-    "9WXvlSIMNdU"
+    "9WXvlSIMNdU",
+    "3TbFfPsTm7U"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T13:05:27.704803+00:00",
-      "n": "the first seal official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-02T13:10:35.150098+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T16:20:30.649479+00:00",
       "n": "alien archeologist official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-05T17:05:24.290614+00:00",
+      "n": "the steam guardian official announcement trailer"
     }
   ]
 }

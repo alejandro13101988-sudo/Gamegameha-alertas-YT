@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "b7V5nckjJyM",
     "SJZVw88uASc",
     "8L0CzL2V72c",
     "n0BRuZI6OJE",
@@ -799,7 +798,8 @@
     "AkY3E5DWfTM",
     "b9-uTrgl6Fc",
     "VQFSbScZ5Nw",
-    "J-e-THbNG9Q"
+    "J-e-THbNG9Q",
+    "9WXvlSIMNdU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Paradox Interactive",
-      "fecha": "2026-12-02T13:01:03.459068+00:00",
-      "n": "ato trailer final"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T13:05:27.704803+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T14:50:30.586418+00:00",
       "n": "vampire the masquerade eternal whispers official gameplay teaser"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-05T16:20:30.649479+00:00",
+      "n": "alien archeologist official release date trailer"
     }
   ]
 }

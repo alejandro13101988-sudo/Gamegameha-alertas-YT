@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "Vhi-1-XWUuA",
-    "zyxriGmW3BI",
     "QRA_JmNiLnk",
     "WLNkP3q9ufU",
     "dyRAx1d03UQ",
@@ -799,7 +797,9 @@
     "iu3P0FkRLTw",
     "gnIyWI5l2gU",
     "oHc_8Pg3_2A",
-    "HOZaQoO8OeM"
+    "HOZaQoO8OeM",
+    "c095gB39UKk",
+    "YxQDSJz94OA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-02T17:15:34.122880+00:00",
-      "n": "state of decay 3 community is survival trailer ps5 games"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-02T17:30:49.723476+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-05T18:15:29.846564+00:00",
       "n": "tiny bookshop arts crafts expansion launch trailer ps5 ps4 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-05T18:25:29.783365+00:00",
+      "n": "everbloom wholesome snack 2026 trailer"
     }
   ]
 }

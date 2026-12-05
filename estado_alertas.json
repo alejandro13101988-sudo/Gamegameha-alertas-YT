@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "h78a3MUvXsw",
     "nKD9U6BVbxY",
     "3B-4_-HIMx4",
     "b7V5nckjJyM",
@@ -799,7 +798,8 @@
     "jvnKh_znwuE",
     "fA5BYh1lHOU",
     "m0hT9j_tJO8",
-    "AkY3E5DWfTM"
+    "AkY3E5DWfTM",
+    "b9-uTrgl6Fc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-02T10:20:31.544944+00:00",
-      "n": "granblue fantasy relink endless ragnarok character outfit showcase seofon ps5 ps4 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T11:05:25.147133+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Hazelight Studios",
       "fecha": "2026-12-05T00:40:30.203147+00:00",
       "n": "hazelight x bokmassan 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-05T12:40:30.320025+00:00",
+      "n": "breathless official announcement trailer"
     }
   ]
 }

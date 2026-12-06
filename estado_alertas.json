@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "dyRAx1d03UQ",
     "AWRKXgWsNsA",
     "G134xXmisyo",
     "e6K_4TiAWr0",
@@ -799,7 +798,8 @@
     "c095gB39UKk",
     "YxQDSJz94OA",
     "_c3ZKL0NGJE",
-    "ZvdwqtNPx14"
+    "ZvdwqtNPx14",
+    "sIqVNeYvJuE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T17:35:23.056123+00:00",
-      "n": "keepguard official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-02T17:50:31.946335+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-06T05:00:55.528859+00:00",
       "n": "overwatch hudson new hero gameplay trailer ps5 ps4 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-06T05:25:26.806115+00:00",
+      "n": "hudson hero gameplay trailer overwatch"
     }
   ]
 }

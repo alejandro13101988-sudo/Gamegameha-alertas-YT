@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "4SKILzNDUaE",
     "59MfIAGy-4M",
     "2zeiNMYayGM",
     "KbTOgPbJQNE",
@@ -799,7 +798,8 @@
     "sIqVNeYvJuE",
     "QvVE-K8YIRA",
     "woRL4hBYGS8",
-    "t_km8554GPk"
+    "t_km8554GPk",
+    "Cm3o48LUHYk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-02T20:50:32.299366+00:00",
-      "n": "ufc 6 pride fc reveal trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T21:25:37.291746+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-06T14:50:29.843008+00:00",
       "n": "merky bay official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-06T15:10:31.392993+00:00",
+      "n": "darkside detective backside of the moon official case 3 reveal trailer"
     }
   ]
 }

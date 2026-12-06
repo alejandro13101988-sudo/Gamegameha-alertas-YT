@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "WLNkP3q9ufU",
     "dyRAx1d03UQ",
     "AWRKXgWsNsA",
     "G134xXmisyo",
@@ -799,7 +798,8 @@
     "HOZaQoO8OeM",
     "c095gB39UKk",
     "YxQDSJz94OA",
-    "_c3ZKL0NGJE"
+    "_c3ZKL0NGJE",
+    "ZvdwqtNPx14"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-02T17:30:49.723476+00:00",
-      "n": "marvel s iron man official reveal teaser trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-02T17:35:23.056123+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-05T18:25:29.783365+00:00",
       "n": "everbloom wholesome snack 2026 trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-06T05:00:55.528859+00:00",
+      "n": "overwatch hudson new hero gameplay trailer ps5 ps4 games"
     }
   ]
 }

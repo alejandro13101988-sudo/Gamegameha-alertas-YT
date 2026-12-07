@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "XW820Jh4-Rk",
     "VEAjUTJ_fZo",
     "9qOjJaeKTAQ",
     "u81XGvb_OZw",
@@ -799,7 +798,8 @@
     "fR-GNpammZA",
     "DiEdKLM0sig",
     "SuyLANnCO8A",
-    "n5335l8E1mA"
+    "n5335l8E1mA",
+    "T7dTRXodXV0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T11:10:38.537798+00:00",
-      "n": "iman official release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-03T13:15:35.417573+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T14:20:30.751736+00:00",
       "n": "the park keeper first days official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-07T14:35:26.652248+00:00",
+      "n": "marathon symbiosis cinematic trailer ps5 pc games"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "58tSH9Xo6TA",
     "1cm9yoSrazA",
     "_8iacrAiAyM",
     "i8YnUuX8gOw",
@@ -799,7 +798,8 @@
     "1Sr1XPStU8I",
     "3iMqUt6Md8w",
     "ds80_yYTSWY",
-    "gfsh-wknD3Q"
+    "gfsh-wknD3Q",
+    "o7A8AiwLf1g"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-03T15:10:33.635346+00:00",
-      "n": "shutter story official release date trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-03T15:10:33.635346+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-07T17:40:33.514379+00:00",
       "n": "coral island kids grow up xbox launch trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-07T17:45:37.320414+00:00",
+      "n": "the granny detective society official release date trailer"
     }
   ]
 }

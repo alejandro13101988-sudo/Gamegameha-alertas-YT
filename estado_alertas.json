@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "B_bw2zq6nEU",
     "TpemC1C4i44",
     "enLchT36ens",
     "botP5VDOvr4",
@@ -799,7 +798,8 @@
     "BqYaOBks3Co",
     "fbqFWWvCkWM",
     "M7-POZguemM",
-    "WJF6y0yvz10"
+    "WJF6y0yvz10",
+    "6tk_yEGjXyU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-03T15:10:33.635346+00:00",
-      "n": "helldivers 2 official premonition dune teaser trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T15:25:30.430820+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-07T18:15:35.222916+00:00",
       "n": "where winds meet michelle yeoh official the way of xia teaser"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-07T18:45:31.640077+00:00",
+      "n": "stranger than heaven act 4 atami act 5 shinjuku story trailer ps5 games"
     }
   ]
 }

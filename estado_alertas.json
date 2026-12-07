@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "wvs2M144Y5g",
     "XW820Jh4-Rk",
     "VEAjUTJ_fZo",
     "9qOjJaeKTAQ",
@@ -799,7 +798,8 @@
     "tEUpfZVrzyw",
     "fR-GNpammZA",
     "DiEdKLM0sig",
-    "SuyLANnCO8A"
+    "SuyLANnCO8A",
+    "n5335l8E1mA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-03T09:15:34.819571+00:00",
-      "n": "edge of memories launch trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T11:10:38.537798+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T13:45:32.569640+00:00",
       "n": "cauldron haunted harvest official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-07T14:20:30.751736+00:00",
+      "n": "the park keeper first days official announcement trailer"
     }
   ]
 }

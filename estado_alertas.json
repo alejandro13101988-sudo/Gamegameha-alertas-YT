@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "2zeiNMYayGM",
     "KbTOgPbJQNE",
     "ldG-EdLPW28",
     "k_wGAfAKRSM",
@@ -799,7 +798,8 @@
     "woRL4hBYGS8",
     "t_km8554GPk",
     "Cm3o48LUHYk",
-    "886pE9z9rIM"
+    "886pE9z9rIM",
+    "7xYxKxKR_C0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-02T21:25:37.291746+00:00",
-      "n": "standard procedures official release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-03T02:10:37.424573+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-06T15:10:31.392993+00:00",
       "n": "darkside detective backside of the moon official case 3 reveal trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-07T08:25:27.244035+00:00",
+      "n": "spider man beyond the spider verse official trailer"
     }
   ]
 }

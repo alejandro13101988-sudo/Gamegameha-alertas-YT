@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "BUT-8qn-jtg",
     "bOpqPkOlCGA",
     "uRjiHf8OKb0",
     "wcZlgRQaJQA",
@@ -799,7 +798,8 @@
     "M45o9secviM",
     "TpnziL0i978",
     "LuppZ-420wc",
-    "zHLI4wTnMuk"
+    "zHLI4wTnMuk",
+    "9Jqjq6Dj2us"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T14:05:27.355877+00:00",
-      "n": "ramen protocol official release date trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T14:30:53.594449+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "KOEI TECMO AMERICA",
       "fecha": "2026-12-07T16:05:30.882626+00:00",
       "n": "atelier karia the night kingdom the guide of memories gameplay showcase"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-07T16:10:34.590871+00:00",
+      "n": "stratagem lost official release date trailer"
     }
   ]
 }

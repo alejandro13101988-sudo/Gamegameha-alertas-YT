@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "sDLjFDQpy_o",
-    "jp0cNm3xpcs",
     "619N217d480",
     "OXXO8L2h3wg",
     "GhT_Ytzf9JA",
@@ -799,7 +797,9 @@
     "6tk_yEGjXyU",
     "eIOD6mS83Ck",
     "ku97AgLimJQ",
-    "i3_UyiA-DOU"
+    "i3_UyiA-DOU",
+    "8LYY1jogA8g",
+    "E7gTJlS4UV0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T16:01:02.848608+00:00",
-      "n": "powerwash simulator 2 barbie pack launch trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T16:05:26.099774+00:00",
-      "n": "headkeeper official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T16:10:35.304805+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T23:00:58.874912+00:00",
       "n": "starfinder afterlight official early access release date trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-07T23:10:34.227503+00:00",
+      "n": "new halo studio revealed ign daily fix"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-07T23:10:34.227503+00:00",
+      "n": "street fighter 6 e honda outfit 4 showcase trailer ps5 ps4 games"
     }
   ]
 }

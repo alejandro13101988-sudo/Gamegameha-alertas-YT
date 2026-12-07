@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "k_wGAfAKRSM",
     "0atfhufyFsI",
     "wvs2M144Y5g",
     "XW820Jh4-Rk",
@@ -799,7 +798,8 @@
     "886pE9z9rIM",
     "7xYxKxKR_C0",
     "tEUpfZVrzyw",
-    "fR-GNpammZA"
+    "fR-GNpammZA",
+    "DiEdKLM0sig"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T05:20:33.280187+00:00",
-      "n": "my hero academia all s justice nezu dlc character free update character trailer ps5 games"
-    },
     {
       "canal": "Ubisoft",
       "fecha": "2026-12-03T09:05:28.090948+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-07T10:50:33.044615+00:00",
       "n": "star wars galactic racer official speed legends update trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-07T13:15:35.127122+00:00",
+      "n": "sports in motion official announcement trailer"
     }
   ]
 }

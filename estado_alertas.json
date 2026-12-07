@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "bOpqPkOlCGA",
     "uRjiHf8OKb0",
     "wcZlgRQaJQA",
     "3g39ieG_fls",
@@ -799,7 +798,8 @@
     "TpnziL0i978",
     "LuppZ-420wc",
     "zHLI4wTnMuk",
-    "9Jqjq6Dj2us"
+    "9Jqjq6Dj2us",
+    "1Sr1XPStU8I"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T14:30:53.594449+00:00",
-      "n": "broken sword the smoking mirror reforged release date reveal trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T14:35:27.638566+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T16:10:34.590871+00:00",
       "n": "stratagem lost official release date trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-07T16:35:23.755804+00:00",
+      "n": "road house 2 official teaser trailer 2027 jake gyllenhaal dave bautista leila george"
     }
   ]
 }

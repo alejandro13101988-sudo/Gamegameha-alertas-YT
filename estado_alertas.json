@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "VEAjUTJ_fZo",
     "9qOjJaeKTAQ",
     "u81XGvb_OZw",
     "qw3nr_KwZ6Q",
@@ -799,7 +798,8 @@
     "DiEdKLM0sig",
     "SuyLANnCO8A",
     "n5335l8E1mA",
-    "T7dTRXodXV0"
+    "T7dTRXodXV0",
+    "M45o9secviM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-03T13:15:35.417573+00:00",
-      "n": "gallipoli hanna trailer xbox"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T13:20:33.209271+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-07T14:35:26.652248+00:00",
       "n": "marathon symbiosis cinematic trailer ps5 pc games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-07T15:10:40.602465+00:00",
+      "n": "whispering nature official announcement trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "qw3nr_KwZ6Q",
     "BUT-8qn-jtg",
     "bOpqPkOlCGA",
     "uRjiHf8OKb0",
@@ -799,7 +798,8 @@
     "T7dTRXodXV0",
     "M45o9secviM",
     "TpnziL0i978",
-    "LuppZ-420wc"
+    "LuppZ-420wc",
+    "zHLI4wTnMuk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T14:05:27.355877+00:00",
-      "n": "killing floor 3 cold rage trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T14:05:27.355877+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T15:30:47.369253+00:00",
       "n": "swarmtide official announcement trailer"
+    },
+    {
+      "canal": "KOEI TECMO AMERICA",
+      "fecha": "2026-12-07T16:05:30.882626+00:00",
+      "n": "atelier karia the night kingdom the guide of memories gameplay showcase"
     }
   ]
 }

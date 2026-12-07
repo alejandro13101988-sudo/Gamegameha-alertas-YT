@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "TpemC1C4i44",
     "enLchT36ens",
     "botP5VDOvr4",
     "sDLjFDQpy_o",
@@ -799,7 +798,8 @@
     "fbqFWWvCkWM",
     "M7-POZguemM",
     "WJF6y0yvz10",
-    "6tk_yEGjXyU"
+    "6tk_yEGjXyU",
+    "eIOD6mS83Ck"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T15:25:30.430820+00:00",
-      "n": "dragon quest monsters the withered world launch trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T15:40:35.683151+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-07T18:45:31.640077+00:00",
       "n": "stranger than heaven act 4 atami act 5 shinjuku story trailer ps5 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-07T19:40:28.414013+00:00",
+      "n": "season 6 chasing shadows launch trailer overwatch"
     }
   ]
 }

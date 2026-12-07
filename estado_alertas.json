@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "9qOjJaeKTAQ",
     "u81XGvb_OZw",
     "qw3nr_KwZ6Q",
     "BUT-8qn-jtg",
@@ -799,7 +798,8 @@
     "SuyLANnCO8A",
     "n5335l8E1mA",
     "T7dTRXodXV0",
-    "M45o9secviM"
+    "M45o9secviM",
+    "TpnziL0i978"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T13:20:33.209271+00:00",
-      "n": "baptiste release date announcement trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T13:45:31.772919+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T15:10:40.602465+00:00",
       "n": "whispering nature official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-07T15:15:33.884263+00:00",
+      "n": "warhammer 40 000 darktide official sisters novitiate class teaser"
     }
   ]
 }

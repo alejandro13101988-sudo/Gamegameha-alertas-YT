@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "KoRJUC8h0SQ",
-    "5RUWvmy01rk",
     "sYWIPl_G3zc",
     "e2IY4_8WUuQ",
     "UOMbKkYdJoc",
@@ -799,7 +797,9 @@
     "Xx-8C_WPYDA",
     "5j-Y7GqziKM",
     "ehJPEJ1A7Ec",
-    "p5qLy5r5fY8"
+    "p5qLy5r5fY8",
+    "TdRk5GzrjmY",
+    "TEmAI5md_rE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-03T17:05:26.593008+00:00",
-      "n": "prince of persia the lost crown apple arcade launch trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T17:10:32.650794+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T01:45:39.600689+00:00",
       "n": "ananta gameplay trailer ps5 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-08T04:50:33.237700+00:00",
+      "n": "vr games showcase december 2026"
     }
   ]
 }

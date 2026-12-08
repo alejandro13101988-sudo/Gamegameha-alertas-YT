@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "gLWWlcFNRt0",
-    "v8P9KUgueA4",
-    "Ys5914f54mY",
-    "z7vA10g2j-k",
     "PonPueG6KLI",
     "xq-U4UqPAUI",
     "zsd9GaOIGRE",
@@ -799,7 +795,11 @@
     "Lol3sHF8nnE",
     "7oJBgHfW9JA",
     "4EvvZTojW2c",
-    "6B36qGEak2U"
+    "6B36qGEak2U",
+    "3PX0Hq_dbOo",
+    "-qNGhaD5svA",
+    "iVExYvRlyNs",
+    "mQjPchjF4nI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "DevolverDigital",
-      "fecha": "2026-12-03T22:20:30.231486+00:00",
-      "n": "match 3 your way through spooky mines basalt the cursed vein announcement trailer"
-    },
-    {
-      "canal": "DevolverDigital",
-      "fecha": "2026-12-03T22:35:26.838158+00:00",
-      "n": "choose the right color huedini reveal trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T22:45:38.045924+00:00",
-      "n": "acornia mirror worlds release date trailer ps5 games"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-03T22:50:29.189076+00:00",
-      "n": "mouse p i for hire official the invincible trio dlc release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-03T22:50:29.189076+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-08T20:35:25.207334+00:00",
       "n": "covr official trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-08T20:40:31.232546+00:00",
+      "n": "for honor warriors den y10s4 tu1 reveal livestream december 9 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:40:31.232546+00:00",
+      "n": "meteora official ps vr2 trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:40:31.232546+00:00",
+      "n": "exd extra dimensional official ps vr2 trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:40:31.232546+00:00",
+      "n": "already dead official release window trailer vr games showcase december 2026"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "bXplNRAj2pw",
     "6By9YxgS2h4",
     "vNp-CYtfKC4",
     "R4Ql9j5O858",
@@ -799,7 +798,8 @@
     "NJ1UBIsgRCw",
     "ud1Ly0eoJTE",
     "PTRrG-i_gSM",
-    "T0lF5d35X0k"
+    "T0lF5d35X0k",
+    "ZyjqzGDqy60"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-03T18:15:34.001102+00:00",
-      "n": "rayman legends retold launch trailer nintendo switch 2"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-03T18:45:34.783312+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "SEGA",
       "fecha": "2026-12-08T11:01:02.618540+00:00",
       "n": "2026 128 20 00"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-08T11:10:31.259648+00:00",
+      "n": "pestbound official announcement trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "R4Ql9j5O858",
     "qLUWYcbddJA",
     "_aHt0Hp316s",
     "m5Cr-Rzi4U8",
@@ -799,7 +798,8 @@
     "T0lF5d35X0k",
     "ZyjqzGDqy60",
     "1gjzoNlra34",
-    "KZkaVT1S0_c"
+    "KZkaVT1S0_c",
+    "m_3NKyC1CFc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-03T20:05:44.634639+00:00",
-      "n": "eriksholm the stolen dream launch trailer nintendo switch 2"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T20:40:35.509493+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T12:05:27.647398+00:00",
       "n": "a million orcs official playtest announcement trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-08T13:10:35.473696+00:00",
+      "n": "teardown rally launch trailer"
     }
   ]
 }

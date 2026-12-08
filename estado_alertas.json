@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "e2IY4_8WUuQ",
     "UOMbKkYdJoc",
     "F9tuTvmZfNs",
     "M3DyXK0YETc",
@@ -799,7 +798,8 @@
     "p5qLy5r5fY8",
     "TdRk5GzrjmY",
     "TEmAI5md_rE",
-    "eNfiF1KbytY"
+    "eNfiF1KbytY",
+    "NJ1UBIsgRCw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T17:30:49.541864+00:00",
-      "n": "overwatch shot in the dark hudson hero trailer ps5 ps4 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T17:40:38.390785+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T07:10:31.232326+00:00",
       "n": "let it die inferno infinity season trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-08T09:15:32.117859+00:00",
+      "n": "lenin street geek shop official release date trailer"
     }
   ]
 }

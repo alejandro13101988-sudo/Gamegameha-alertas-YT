@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "VQjDInADRMM",
     "-9ffzWW-jhg",
     "dhtQ7wG-cPY",
     "dbpSgE8jbWc",
@@ -799,7 +798,8 @@
     "m_3NKyC1CFc",
     "n4eWZn9A1o0",
     "-LmgAvNMh6g",
-    "6b78t_yCD-c"
+    "6b78t_yCD-c",
+    "JdCF2rW_4jk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T21:01:00.701383+00:00",
-      "n": "corporeal fulfilment official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T21:01:00.701383+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T13:35:31.398692+00:00",
       "n": "phasmophobia edgefield rework launch trailer ps5 ps vr2 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-08T13:45:35.996470+00:00",
+      "n": "teardown rally free update launch trailer ps5 games"
     }
   ]
 }

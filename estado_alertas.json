@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "vNp-CYtfKC4",
     "R4Ql9j5O858",
     "qLUWYcbddJA",
     "_aHt0Hp316s",
@@ -799,7 +798,8 @@
     "PTRrG-i_gSM",
     "T0lF5d35X0k",
     "ZyjqzGDqy60",
-    "1gjzoNlra34"
+    "1gjzoNlra34",
+    "KZkaVT1S0_c"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Bethesda Softworks",
-      "fecha": "2026-12-03T19:45:40.103693+00:00",
-      "n": "slayers club live doom the dark ages revelations w hugo martin ch 40 endgame osseus"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-03T20:05:44.634639+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T11:15:43.055671+00:00",
       "n": "jurassic world evolution 3 sanctuary expansion launch trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-08T12:05:27.647398+00:00",
+      "n": "a million orcs official playtest announcement trailer"
     }
   ]
 }

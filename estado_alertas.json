@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "OXXO8L2h3wg",
     "GhT_Ytzf9JA",
     "pBzUGSI03Xw",
     "LduxuM387hc",
@@ -799,7 +798,8 @@
     "i3_UyiA-DOU",
     "8LYY1jogA8g",
     "E7gTJlS4UV0",
-    "cPGWzqtETfc"
+    "cPGWzqtETfc",
+    "iVRU8tVoqZs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-03T16:15:52.307882+00:00",
-      "n": "marvels iron man official gameplay reveal trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T16:25:27.198680+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-07T23:15:31.964603+00:00",
       "n": "overwatch season 6 chasing shadows trailer nintendo switch 2"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-08T00:15:35.116955+00:00",
+      "n": "where winds meet michelle yeoh the way of xia teaser ps5 games"
     }
   ]
 }

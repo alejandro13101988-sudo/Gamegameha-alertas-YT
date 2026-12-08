@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "-9ffzWW-jhg",
-    "dhtQ7wG-cPY",
     "dbpSgE8jbWc",
     "FOqxuzEr4R4",
     "bMY8BwSMPVU",
@@ -799,7 +797,9 @@
     "n4eWZn9A1o0",
     "-LmgAvNMh6g",
     "6b78t_yCD-c",
-    "JdCF2rW_4jk"
+    "JdCF2rW_4jk",
+    "B811c5mcVX0",
+    "Dw0sWkiX0HE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T21:01:00.701383+00:00",
-      "n": "reboop official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-03T21:05:26.379488+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T13:45:35.996470+00:00",
       "n": "teardown rally free update launch trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-08T15:20:29.142060+00:00",
+      "n": "runescape dragonwilds luminance gameplay trailer ps5 games"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "enGnEY2-YTQ",
-    "fgIrRJCIPW4",
     "1H6YtQWFs-I",
     "xu1JrN6Naxg",
     "CCYud8qArL8",
@@ -799,7 +797,9 @@
     "xOAqZbSEy-k",
     "MdlB10UoyEw",
     "4_kpXJJolk4",
-    "uj92n-wUcLI"
+    "uj92n-wUcLI",
+    "8308R0_23K4",
+    "JJ7pSmnrKak"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T22:15:38.973442+00:00",
-      "n": "holstin release window trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T22:15:38.973442+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T18:35:24.051132+00:00",
       "n": "microsoft flight simulator 2024 embraer praetor 600 trailer ps5 ps vr2 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-08T18:45:34.171965+00:00",
+      "n": "magic the gathering x star wars official announcement trailer"
     }
   ]
 }

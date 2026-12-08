@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "aZm5U7pqUU0",
     "Gzk-oWaAgIw",
     "7_yKJnKfAeI",
     "sEQOI49VJlA",
@@ -799,7 +798,8 @@
     "rHbHAysIflg",
     "CDDEr4C_lbQ",
     "UPXLXUyNa3w",
-    "f_6H_6rvEqc"
+    "f_6H_6rvEqc",
+    "futsALZZDDQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-03T22:10:39.646559+00:00",
-      "n": "thief reign of ash official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-03T22:10:39.646559+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T17:15:35.070869+00:00",
       "n": "ardenfall official early access release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-08T17:40:31.240563+00:00",
+      "n": "welcome dear human official plant monster reveal trailer"
     }
   ]
 }

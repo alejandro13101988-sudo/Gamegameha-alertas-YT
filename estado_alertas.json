@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "9uPQI-ToZc8",
     "JtVn8e_acmY",
     "UlEnrLKq-eE",
     "YxpspeLYIO4",
@@ -799,7 +798,8 @@
     "xvcTY2k7KY8",
     "RZKVRVLAHeE",
     "JTAmpB2yvh0",
-    "ZPJQXqEncsc"
+    "ZPJQXqEncsc",
+    "SvdkZ2uJbpc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-03T23:15:32.932395+00:00",
-      "n": "pictonico game pack vol 3 trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-03T23:15:32.932395+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-08T21:45:46.327277+00:00",
       "n": "sonic the hedgehog 4 official imax announcement 2027 ben schwartz kristen bell"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-08T22:55:22.301952+00:00",
+      "n": "back 4 blood 2 leaked ahead of possible the game awards announcement ign daily fix"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "GQh5iMOkceU",
     "1LzmozoTEr0",
     "JETLcKZDWuE",
     "z1hvrJ8MdLg",
@@ -799,7 +798,8 @@
     "JJ7pSmnrKak",
     "TCAjHowOC-Q",
     "Y4OjZE0AbaA",
-    "uDYxnby5x5Q"
+    "uDYxnby5x5Q",
+    "sy-9Lz1q420"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T22:15:38.973442+00:00",
-      "n": "cronos lazarus launch trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T22:15:38.973442+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-08T20:05:29.583778+00:00",
       "n": "marvel rivals official dracula character reveal trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-08T20:10:35.298964+00:00",
+      "n": "supermarket tidy up launch trailer nintendo switch"
     }
   ]
 }

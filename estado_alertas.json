@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "LMq-Kog8hbo",
     "ehaN2Nc_3Sc",
     "GX-hxto7Q0A",
     "6XUCa7gy7oo",
@@ -799,7 +798,8 @@
     "Dw0sWkiX0HE",
     "p_pv-U9qMv4",
     "VwK0pH5-DLE",
-    "VttgNoUaPNY"
+    "VttgNoUaPNY",
+    "wBzU2krhFFY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T21:05:26.379488+00:00",
-      "n": "perfect hosts official announcement trailer"
-    },
     {
       "canal": "DevolverDigital",
       "fecha": "2026-12-03T21:15:34.010829+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T15:35:22.549520+00:00",
       "n": "warhammer 40 000 rogue trader final dlc launch trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-08T15:40:34.294148+00:00",
+      "n": "guns of eschaton launch trailer ps5 games"
     }
   ]
 }

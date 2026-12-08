@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "6By9YxgS2h4",
     "vNp-CYtfKC4",
     "R4Ql9j5O858",
     "qLUWYcbddJA",
@@ -799,7 +798,8 @@
     "ud1Ly0eoJTE",
     "PTRrG-i_gSM",
     "T0lF5d35X0k",
-    "ZyjqzGDqy60"
+    "ZyjqzGDqy60",
+    "1gjzoNlra34"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-03T18:45:34.783312+00:00",
-      "n": "neptune melters official announcement trailer"
-    },
     {
       "canal": "Bethesda Softworks",
       "fecha": "2026-12-03T19:45:40.103693+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T11:10:31.259648+00:00",
       "n": "pestbound official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-08T11:15:43.055671+00:00",
+      "n": "jurassic world evolution 3 sanctuary expansion launch trailer ps5 games"
     }
   ]
 }

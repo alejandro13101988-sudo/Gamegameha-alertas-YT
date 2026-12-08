@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "sYWIPl_G3zc",
     "e2IY4_8WUuQ",
     "UOMbKkYdJoc",
     "F9tuTvmZfNs",
@@ -799,7 +798,8 @@
     "ehJPEJ1A7Ec",
     "p5qLy5r5fY8",
     "TdRk5GzrjmY",
-    "TEmAI5md_rE"
+    "TEmAI5md_rE",
+    "eNfiF1KbytY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T17:10:32.650794+00:00",
-      "n": "sea of solitude the directors cut announcement trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T17:30:49.541864+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-08T04:50:33.237700+00:00",
       "n": "vr games showcase december 2026"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-08T07:10:31.232326+00:00",
+      "n": "let it die inferno infinity season trailer ps5 games"
     }
   ]
 }

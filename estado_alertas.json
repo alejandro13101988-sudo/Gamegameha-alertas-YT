@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "WyNRSyJBNIk",
     "9uPQI-ToZc8",
     "JtVn8e_acmY",
     "UlEnrLKq-eE",
@@ -799,7 +798,8 @@
     "mQjPchjF4nI",
     "xvcTY2k7KY8",
     "RZKVRVLAHeE",
-    "JTAmpB2yvh0"
+    "JTAmpB2yvh0",
+    "ZPJQXqEncsc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-03T23:15:32.932395+00:00",
-      "n": "echoranch official reveal trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-03T23:15:32.932395+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-08T21:31:00.914790+00:00",
       "n": "sonic the hedgehog 4 official trailer tomorrow teaser 2027 lee majdoub nick offerman"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-08T21:45:46.327277+00:00",
+      "n": "sonic the hedgehog 4 official imax announcement 2027 ben schwartz kristen bell"
     }
   ]
 }

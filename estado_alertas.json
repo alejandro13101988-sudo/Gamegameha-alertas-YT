@@ -1,11 +1,5 @@
 {
   "alertados": [
-    "JETLcKZDWuE",
-    "z1hvrJ8MdLg",
-    "z8PoteD3qHM",
-    "WzeSc7jxG1E",
-    "zxAmj3hIZTc",
-    "9DwsaUVxitg",
     "gLWWlcFNRt0",
     "v8P9KUgueA4",
     "Ys5914f54mY",
@@ -799,7 +793,13 @@
     "Y4OjZE0AbaA",
     "uDYxnby5x5Q",
     "sy-9Lz1q420",
-    "IidV85ewy38"
+    "IidV85ewy38",
+    "06MGicaqlOo",
+    "YO4F9ww1uUk",
+    "Lol3sHF8nnE",
+    "7oJBgHfW9JA",
+    "4EvvZTojW2c",
+    "6B36qGEak2U"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,36 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T22:15:38.973442+00:00",
-      "n": "ready or not the fifth gate launch trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T22:15:38.973442+00:00",
-      "n": "the talos principle 3 release date trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T22:15:38.973442+00:00",
-      "n": "warhammer age of sigmar deathmaster kill slays trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T22:15:38.973442+00:00",
-      "n": "maximum thunderness official release date trailer"
-    },
-    {
-      "canal": "DevolverDigital",
-      "fecha": "2026-12-03T22:20:30.231486+00:00",
-      "n": "devolver direct 2026 volvy s game factory full showcase"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T22:20:30.231486+00:00",
-      "n": "trollheim gnomes official early access release date trailer"
-    },
     {
       "canal": "DevolverDigital",
       "fecha": "2026-12-03T22:20:30.231486+00:00",
@@ -1606,6 +1576,36 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T20:15:31.580883+00:00",
       "n": "the hong kong massacre official the reaper dlc announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:35:25.207334+00:00",
+      "n": "hellsplit labyrinth official announcement trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:35:25.207334+00:00",
+      "n": "crisis brigade 3 revolutions official teaser trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:35:25.207334+00:00",
+      "n": "guardians planetfall official early access release date trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:35:25.207334+00:00",
+      "n": "lumines arise official meta quest 3 release date trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:35:25.207334+00:00",
+      "n": "drifters blackout crew official early access release date trailer vr games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T20:35:25.207334+00:00",
+      "n": "covr official trailer vr games showcase december 2026"
     }
   ]
 }

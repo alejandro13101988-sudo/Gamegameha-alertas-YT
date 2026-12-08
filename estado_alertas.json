@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "HIxghBXvTGA",
     "8XVmg6Yueno",
     "MDgQo960VoU",
     "aZm5U7pqUU0",
@@ -799,7 +798,8 @@
     "Au5zifzSTTY",
     "mexNAGKMWSY",
     "CnmosNYLipI",
-    "rHbHAysIflg"
+    "rHbHAysIflg",
+    "CDDEr4C_lbQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T21:40:36.533194+00:00",
-      "n": "cassette beasts 2002 official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T21:50:37.097325+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Ubisoft",
       "fecha": "2026-12-08T16:35:25.519418+00:00",
       "n": "the crew motorfest wrapped 2026"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-08T17:05:26.394918+00:00",
+      "n": "ancestors the humankind odyssey xbox series x s launch trailer"
     }
   ]
 }

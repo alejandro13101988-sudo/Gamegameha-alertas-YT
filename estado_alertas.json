@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "qLUWYcbddJA",
     "_aHt0Hp316s",
     "m5Cr-Rzi4U8",
     "VQjDInADRMM",
@@ -799,7 +798,8 @@
     "ZyjqzGDqy60",
     "1gjzoNlra34",
     "KZkaVT1S0_c",
-    "m_3NKyC1CFc"
+    "m_3NKyC1CFc",
+    "n4eWZn9A1o0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T20:40:35.509493+00:00",
-      "n": "frostrail official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T20:40:35.509493+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-08T13:10:35.473696+00:00",
       "n": "teardown rally launch trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T13:15:31.766801+00:00",
+      "n": "nickelodeon cozy adventures official announcement trailer"
     }
   ]
 }

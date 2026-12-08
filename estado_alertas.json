@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "pBzUGSI03Xw",
-    "LduxuM387hc",
     "tFRa1e712Jw",
     "KoRJUC8h0SQ",
     "5RUWvmy01rk",
@@ -799,7 +797,9 @@
     "E7gTJlS4UV0",
     "cPGWzqtETfc",
     "iVRU8tVoqZs",
-    "Xx-8C_WPYDA"
+    "Xx-8C_WPYDA",
+    "5j-Y7GqziKM",
+    "ehJPEJ1A7Ec"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T16:25:27.198680+00:00",
-      "n": "sombras negative frames launch trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T17:05:26.593008+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T00:15:35.116955+00:00",
       "n": "where winds meet michelle yeoh the way of xia teaser ps5 games"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-08T01:15:33.443546+00:00",
+      "n": "rewinding cadence official global reveal trailer"
     }
   ]
 }

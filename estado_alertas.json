@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "O5CPlL-1rYg",
-    "ywkw9LQSDqA",
-    "d7_f-VKvODI",
     "62_nWQgdBSE",
     "HIxghBXvTGA",
     "8XVmg6Yueno",
@@ -799,7 +796,10 @@
     "wBzU2krhFFY",
     "emDqyBz3GHs",
     "hYylNmX6Di8",
-    "xFmQlelcfL0"
+    "xFmQlelcfL0",
+    "Au5zifzSTTY",
+    "mexNAGKMWSY",
+    "CnmosNYLipI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T21:25:30.037699+00:00",
-      "n": "the talos principle 3 official release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T21:25:30.037699+00:00",
-      "n": "erosion official release date trailer"
-    },
-    {
-      "canal": "Raw Fury",
-      "fecha": "2026-12-03T21:35:23.005740+00:00",
-      "n": "cassette beasts 2002 launch date announcement trailer coming march 4"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-03T21:35:23.005740+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T16:05:25.127091+00:00",
       "n": "track record official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-08T16:10:32.503391+00:00",
+      "n": "hbos harry potter cast crew reveal how hogwarts legacy shaped the show"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-08T16:10:32.503391+00:00",
+      "n": "minecraft the deep freeze trailer ps5 ps4 games"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-08T16:10:32.503391+00:00",
+      "n": "riders republic season 21 launch trailer"
     }
   ]
 }

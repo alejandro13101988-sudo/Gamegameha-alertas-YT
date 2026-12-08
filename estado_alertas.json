@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "MDgQo960VoU",
     "aZm5U7pqUU0",
     "Gzk-oWaAgIw",
     "7_yKJnKfAeI",
@@ -799,7 +798,8 @@
     "CnmosNYLipI",
     "rHbHAysIflg",
     "CDDEr4C_lbQ",
-    "UPXLXUyNa3w"
+    "UPXLXUyNa3w",
+    "f_6H_6rvEqc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-03T22:01:08.221302+00:00",
-      "n": "roadless officia announcement trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-03T22:10:39.646559+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-08T17:10:33.549646+00:00",
       "n": "ancestors the humankind odyssey launch trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-08T17:15:35.070869+00:00",
+      "n": "ardenfall official early access release date trailer"
     }
   ]
 }

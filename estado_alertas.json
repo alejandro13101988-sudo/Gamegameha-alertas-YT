@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "JtVn8e_acmY",
     "UlEnrLKq-eE",
     "YxpspeLYIO4",
     "qJC8ZPh66_M",
@@ -799,7 +798,8 @@
     "RZKVRVLAHeE",
     "JTAmpB2yvh0",
     "ZPJQXqEncsc",
-    "SvdkZ2uJbpc"
+    "SvdkZ2uJbpc",
+    "98md893dVig"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-03T23:15:32.932395+00:00",
-      "n": "darkshaper caesar official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-03T23:20:33.406317+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-08T22:55:22.301952+00:00",
       "n": "back 4 blood 2 leaked ahead of possible the game awards announcement ign daily fix"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-08T23:10:30.827881+00:00",
+      "n": "minecraft the deep freeze drop trailer nintendo switch 2"
     }
   ]
 }

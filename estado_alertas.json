@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "yqBJR6jUlV4",
-    "5Pwb22KRRio",
     "iucEItnAeTQ",
     "M151QP7yjrk",
     "xqi59n_Swpk",
@@ -799,7 +797,9 @@
     "N0hFMqtwPYw",
     "rkKsaXTd_dA",
     "8M2inBsk_5k",
-    "aAXVCIVKNqo"
+    "aAXVCIVKNqo",
+    "BkFUzZSbJ2U",
+    "X6zgpHNkKrI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-07T13:45:32.569640+00:00",
-      "n": "cauldron haunted harvest official announcement trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-07T14:20:30.751736+00:00",
-      "n": "the park keeper first days official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-07T14:35:26.652248+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T19:55:25.770735+00:00",
       "n": "hoot official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-09T20:05:25.349597+00:00",
+      "n": "twin peaks the game announcement trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-09T20:05:25.349597+00:00",
+      "n": "salt and sacrilege announcement trailer ps5 games"
     }
   ]
 }

@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "UlEnrLKq-eE",
-    "YxpspeLYIO4",
-    "qJC8ZPh66_M",
-    "YTrvajsaohU",
     "gSMS9m0k_nI",
     "DQRGQ4lgpEc",
     "RwtRHiZ8zkE",
@@ -799,7 +795,11 @@
     "JTAmpB2yvh0",
     "ZPJQXqEncsc",
     "SvdkZ2uJbpc",
-    "98md893dVig"
+    "98md893dVig",
+    "1atzTO4QHGQ",
+    "Pj4Qo4PLcZs",
+    "wytB7Msksrk",
+    "rtYhu8rk9ZQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T23:20:33.406317+00:00",
-      "n": "erosion release date trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-03T23:25:24.060556+00:00",
-      "n": "guns of eschaton pre launch trailer ps5 games"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-03T23:40:39.353335+00:00",
-      "n": "god save birmingham official early access release date trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-03T23:45:33.564783+00:00",
-      "n": "frostrail reveal date trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-04T00:10:42.441234+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-08T23:10:30.827881+00:00",
       "n": "minecraft the deep freeze drop trailer nintendo switch 2"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:05:22.876683+00:00",
+      "n": "the rifted skies official early access release window trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:05:22.876683+00:00",
+      "n": "two point hospital mixed reality edition official trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:05:22.876683+00:00",
+      "n": "outlanders vr official launch trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:05:22.876683+00:00",
+      "n": "payday aces high official update trailer vr games showcase december 2026"
     }
   ]
 }

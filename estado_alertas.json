@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "2EfDc11broE",
     "74mjuJpOWjA",
     "wrkKZOwqIME",
     "6DOabHvnmRE",
@@ -799,7 +798,8 @@
     "ZuSxFRuHZCI",
     "KMquUFkSf8o",
     "4ioilpQwK68",
-    "2c8O79Y5nSA"
+    "2c8O79Y5nSA",
+    "4gMeIcHApfg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-05T18:15:29.846564+00:00",
-      "n": "forager kingdoms official announcement trailer wholesome snack 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-05T18:15:29.846564+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T16:10:31.046858+00:00",
       "n": "go slimey go official console announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-09T16:20:33.305085+00:00",
+      "n": "hot wheels infinite rush monthly rush trailer ps5 games"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "9kD-NM7l4JU",
     "pbKZ3IzvB4Q",
     "U-qtMshVMnQ",
     "Xp6JiBSxmsA",
@@ -799,7 +798,8 @@
     "0b-PyE6-eCA",
     "UgJVOis1dIs",
     "qcHgZdfqXD8",
-    "Wxp4qix5Kzc"
+    "Wxp4qix5Kzc",
+    "ltuvAQbhkHw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-04T17:01:04.309141+00:00",
-      "n": "skull and bones trials of the abyss gameplay trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-04T17:10:31.841470+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-09T01:01:00.540018+00:00",
       "n": "minami lane nintendo switch 2 edition launch trailer"
+    },
+    {
+      "canal": "Raw Fury",
+      "fecha": "2026-12-09T01:15:30.215920+00:00",
+      "n": "llamalandia partnership announcement trailer"
     }
   ]
 }

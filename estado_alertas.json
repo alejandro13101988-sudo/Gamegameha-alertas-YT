@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "u9wVHWAGpvk",
-    "Cx77TKOkHVk",
     "yqBJR6jUlV4",
     "5Pwb22KRRio",
     "iucEItnAeTQ",
@@ -799,7 +797,9 @@
     "bJIssLMt1LQ",
     "JV3ZjsUYzAA",
     "N0hFMqtwPYw",
-    "rkKsaXTd_dA"
+    "rkKsaXTd_dA",
+    "8M2inBsk_5k",
+    "aAXVCIVKNqo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-07T10:50:33.044615+00:00",
-      "n": "star wars galactic racer official speed legends update trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-07T13:15:35.127122+00:00",
-      "n": "sports in motion official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T13:45:32.569640+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T19:50:30.917497+00:00",
       "n": "midnight horde official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T19:55:25.770735+00:00",
+      "n": "chums official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T19:55:25.770735+00:00",
+      "n": "hoot official announcement trailer"
     }
   ]
 }

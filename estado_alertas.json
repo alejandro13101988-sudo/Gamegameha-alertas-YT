@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "TZYHXXjmWts",
-    "-WhVllJ5TZs",
-    "i1aw0dJiCZA",
     "ieNxJB87nzM",
     "0SaMcD0ra14",
     "aupPY-1Ir9Q",
@@ -799,7 +796,10 @@
     "gg23Cg5J_Cw",
     "yIItTcpH0Hc",
     "kQ7dLR5o1ms",
-    "6dXBV0h7OY0"
+    "6dXBV0h7OY0",
+    "fKHKwmcmD50",
+    "kLd9kBH1ReY",
+    "ICzxOnRj6Es"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-04T17:45:31.742823+00:00",
-      "n": "winter resort simulator 3 official gameplay trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-04T17:45:31.742823+00:00",
-      "n": "second stone console announcement trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-04T18:00:59.180548+00:00",
-      "n": "burn nor blaze official gameplay reveal trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-04T18:10:31.294936+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T02:05:24.188921+00:00",
       "n": "to every creature official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-09T02:10:35.245819+00:00",
+      "n": "hyperyuki snowboard syndicate gameplay trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-09T02:10:35.245819+00:00",
+      "n": "signal veil latin american games showcase trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T02:10:35.245819+00:00",
+      "n": "war time glory world war 2 official announcement trailer"
     }
   ]
 }

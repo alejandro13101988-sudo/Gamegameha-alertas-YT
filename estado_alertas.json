@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "ylRiI1FZzMI",
-    "gqeWSbL5Jug",
-    "14-SP4ig5Zc",
     "1Dt4pWLabbc",
     "Vuv1aC_1cyk",
     "43wsDcWHa3o",
@@ -799,7 +796,10 @@
     "wRLwlothXmA",
     "q5p_ddWnbnk",
     "l3mAWOzjhjQ",
-    "EM3RW9D72xc"
+    "EM3RW9D72xc",
+    "wWOw57bvaMk",
+    "yjA4fbBe-HI",
+    "lw8E5JrE5n4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-04T14:10:33.356694+00:00",
-      "n": "we predict what will be revealed at the game awards 2026 next gen console watch"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-04T14:15:47.321709+00:00",
-      "n": "a game about digging a hole together launch trailer ps5 games"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-04T14:20:30.864073+00:00",
-      "n": "way of the hunter 2 bergara pack trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-04T14:55:24.881322+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T00:30:46.927370+00:00",
       "n": "pass it official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:50:31.919795+00:00",
+      "n": "loony laps official launch trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:50:31.919795+00:00",
+      "n": "astral echelons official launch trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:50:31.919795+00:00",
+      "n": "stuffed two foot hero official winter update trailer vr games showcase december 2026"
     }
   ]
 }

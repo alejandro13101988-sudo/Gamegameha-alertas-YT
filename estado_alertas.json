@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "71ep0-aJJMQ",
-    "hW3nPrTliig",
     "u9wVHWAGpvk",
     "Cx77TKOkHVk",
     "yqBJR6jUlV4",
@@ -799,7 +797,9 @@
     "NJEstUwjG7Q",
     "0vrnQ-QZ1pY",
     "bJIssLMt1LQ",
-    "JV3ZjsUYzAA"
+    "JV3ZjsUYzAA",
+    "N0hFMqtwPYw",
+    "rkKsaXTd_dA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-07T10:40:31.960595+00:00",
-      "n": "star wars galactic racer speed legends update trailer ps5 games"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-07T10:50:33.044615+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-09T19:25:38.311831+00:00",
       "n": "mr records release date trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T19:50:30.917497+00:00",
+      "n": "midnight horde official release date trailer"
     }
   ]
 }

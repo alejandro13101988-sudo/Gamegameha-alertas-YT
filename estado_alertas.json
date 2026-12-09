@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "M151QP7yjrk",
-    "xqi59n_Swpk",
     "To0Fd4dcLRs",
     "NVCyiNJqO1U",
     "hQW6U0V40LI",
@@ -799,7 +797,9 @@
     "aAXVCIVKNqo",
     "BkFUzZSbJ2U",
     "X6zgpHNkKrI",
-    "Wl1Z1u3bfZQ"
+    "Wl1Z1u3bfZQ",
+    "mcvxYkNtsgg",
+    "R7iMEihoBtk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-07T15:10:40.602465+00:00",
-      "n": "whispering nature official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-07T15:15:33.884263+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T20:10:35.429958+00:00",
       "n": "twin peaks the game official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T20:20:34.197719+00:00",
+      "n": "dogs vs robots official announcement trailer"
     }
   ]
 }

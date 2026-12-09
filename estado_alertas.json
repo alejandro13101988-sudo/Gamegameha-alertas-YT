@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "61dDoxslai8",
     "Hz9lmh9NBp0",
     "olSRwthO43M",
     "z8CYpjP256Q",
@@ -799,7 +798,8 @@
     "1RKPbeLH0i0",
     "FDEcrWzfuBQ",
     "kBeOv6ZZJU8",
-    "k6bAjYY5iYg"
+    "k6bAjYY5iYg",
+    "IebosohgtDk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-05T14:50:30.586418+00:00",
-      "n": "vampire the masquerade eternal whispers official gameplay teaser"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T16:20:30.649479+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameSpot",
       "fecha": "2026-12-09T02:45:31.558322+00:00",
       "n": "day of the devs the game awards digital showcase"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-09T04:05:26.524467+00:00",
+      "n": "talaka release date trailer ps5 ps4 games"
     }
   ]
 }

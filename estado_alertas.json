@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "RwtRHiZ8zkE",
-    "46iBb-vTRGw",
-    "kjuUqsth5Qc",
-    "uAbu2NQFTRc",
-    "PdFACjYXauk",
     "xojINrJPWxE",
     "ylRiI1FZzMI",
     "gqeWSbL5Jug",
@@ -799,7 +794,12 @@
     "wytB7Msksrk",
     "rtYhu8rk9ZQ",
     "GakFe3NNiIA",
-    "exJAEfMG_Is"
+    "exJAEfMG_Is",
+    "G5kTphBv0eU",
+    "Kg1oukV8sC8",
+    "wRLwlothXmA",
+    "q5p_ddWnbnk",
+    "l3mAWOzjhjQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,31 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "SEGA",
-      "fecha": "2026-12-04T05:10:31.893173+00:00",
-      "n": "2026 128 20 00"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-04T06:35:34.200971+00:00",
-      "n": "dispatch season 2 teaser"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-04T13:15:35.964819+00:00",
-      "n": "five more minutes official release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-04T13:45:34.927005+00:00",
-      "n": "strategos officia 1 0 release date announcement trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-04T13:55:26.721732+00:00",
-      "n": "dispatch official season 2 announcement teaser"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-04T14:05:28.100444+00:00",
@@ -1606,6 +1581,31 @@
       "canal": "XBOX",
       "fecha": "2026-12-09T00:15:31.323299+00:00",
       "n": "cairn coming to xbox trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:20:31.162934+00:00",
+      "n": "dream hackers vr official release window trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:20:31.162934+00:00",
+      "n": "flatout 4 total insanity vr official ps vr2 release date trailer vr games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:20:31.162934+00:00",
+      "n": "postal 2 vr official teaser trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:20:31.162934+00:00",
+      "n": "into the dead crimson heights official featurette vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T00:20:31.162934+00:00",
+      "n": "ghosts of tabor fury official release date trailer vr games showcase december 2026"
     }
   ]
 }

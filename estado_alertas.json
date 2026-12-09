@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Hz9lmh9NBp0",
     "olSRwthO43M",
     "z8CYpjP256Q",
     "oEUFtYrmMi4",
@@ -799,7 +798,8 @@
     "FDEcrWzfuBQ",
     "kBeOv6ZZJU8",
     "k6bAjYY5iYg",
-    "IebosohgtDk"
+    "IebosohgtDk",
+    "mZeqZcKA-A8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-05T16:20:30.649479+00:00",
-      "n": "alien archeologist official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T17:05:24.290614+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-09T04:05:26.524467+00:00",
       "n": "talaka release date trailer ps5 ps4 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-09T09:45:31.430673+00:00",
+      "n": "surviving mars relaunched machine utopia release trailer ps5 games"
     }
   ]
 }

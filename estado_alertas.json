@@ -1,13 +1,5 @@
 {
   "alertados": [
-    "1Dt4pWLabbc",
-    "Vuv1aC_1cyk",
-    "43wsDcWHa3o",
-    "GCehmwCXurI",
-    "ANljgCRnrKA",
-    "25X9nalEXg0",
-    "nw9u7JX4Ylo",
-    "IxprwvgO0EY",
     "TAj9IDwBm84",
     "9kD-NM7l4JU",
     "pbKZ3IzvB4Q",
@@ -799,7 +791,15 @@
     "EM3RW9D72xc",
     "wWOw57bvaMk",
     "yjA4fbBe-HI",
-    "lw8E5JrE5n4"
+    "lw8E5JrE5n4",
+    "PajMVB2_ls8",
+    "i48JVb35n6I",
+    "f4Ycgz_GErQ",
+    "1VGvwskgHNE",
+    "1LXi8oYa_Io",
+    "0b-PyE6-eCA",
+    "UgJVOis1dIs",
+    "qcHgZdfqXD8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,46 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-04T14:55:24.881322+00:00",
-      "n": "palworld official side by side update announcement trailer"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-04T15:05:23.913014+00:00",
-      "n": "final fantasy xiv evercold official benchmark reveal trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-04T15:05:23.913014+00:00",
-      "n": "cronos lazarus official launch trailer out now"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-04T15:15:34.024565+00:00",
-      "n": "tuesday morning launch trailer ps5 games"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-04T15:15:34.024565+00:00",
-      "n": "alien trilogy definitive edition official reveal trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-04T16:15:37.144786+00:00",
-      "n": "marvel s wolverine game update dec 2026 trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-04T16:25:24.326189+00:00",
-      "n": "marvel s iron man reveal trailer ps5 games"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-04T16:45:35.836372+00:00",
-      "n": "panic carefully official teaser trailer 2027 julia roberts brian tyree henry elizabeth olsen"
-    },
     {
       "canal": "Ubisoft",
       "fecha": "2026-12-04T17:01:04.309141+00:00",
@@ -1606,6 +1566,46 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-09T00:50:31.919795+00:00",
       "n": "stuffed two foot hero official winter update trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T01:01:00.540018+00:00",
+      "n": "night creatures official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T01:01:00.540018+00:00",
+      "n": "vertigo rush official version 1 0 launch trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T01:01:00.540018+00:00",
+      "n": "fool s gold official announcement trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T01:01:00.540018+00:00",
+      "n": "sol protocol official crew combat update trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T01:01:00.540018+00:00",
+      "n": "orbital code 2044 official early access release window trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T01:01:00.540018+00:00",
+      "n": "loop one done official launch trailer vr games showcase december 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T01:01:00.540018+00:00",
+      "n": "unrivaled under the sun official announcement trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-09T01:01:00.540018+00:00",
+      "n": "minami lane nintendo switch 2 edition launch trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "fUJ4nPi5L2Q",
     "jTbZmTO4auk",
     "Q747LpUuLTA",
     "pAnnHLZdYrY",
@@ -799,7 +798,8 @@
     "mZeqZcKA-A8",
     "_nDUXe5eRjo",
     "CKAMHVwWICo",
-    "1vlPNax4hHA"
+    "1vlPNax4hHA",
+    "ZuSxFRuHZCI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-05T18:15:29.846564+00:00",
-      "n": "sandcastle official release date trailer wholesome snack 2026"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-05T18:15:29.846564+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-09T14:20:33.834486+00:00",
       "n": "pokemon pokopia dazzling decorations launch trailer nintendo switch 2"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T14:40:34.936190+00:00",
+      "n": "nacidos del caos genesis official announcement trailer"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "Q747LpUuLTA",
-    "pAnnHLZdYrY",
     "2EfDc11broE",
     "74mjuJpOWjA",
     "wrkKZOwqIME",
@@ -799,7 +797,9 @@
     "CKAMHVwWICo",
     "1vlPNax4hHA",
     "ZuSxFRuHZCI",
-    "KMquUFkSf8o"
+    "KMquUFkSf8o",
+    "4ioilpQwK68",
+    "2c8O79Y5nSA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-05T18:15:29.846564+00:00",
-      "n": "kitaria fables 2 release date announcement trailer ps5 games"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-05T18:15:29.846564+00:00",
-      "n": "kitaria fables 2 official release date trailer wholesome snack 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-05T18:15:29.846564+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T15:35:31.821548+00:00",
       "n": "eternal versus official gameplay teaser"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-09T16:10:31.046858+00:00",
+      "n": "i am cat vacation launch trailer ps vr2 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T16:10:31.046858+00:00",
+      "n": "go slimey go official console announcement trailer"
     }
   ]
 }

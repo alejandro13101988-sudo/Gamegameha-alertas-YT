@@ -1,27 +1,5 @@
 {
   "alertados": [
-    "ieNxJB87nzM",
-    "0SaMcD0ra14",
-    "aupPY-1Ir9Q",
-    "t8oc45AzG3A",
-    "6PfsfL50gvg",
-    "us8DyMtn6jA",
-    "nGcdyCwA894",
-    "fzRshjBCWyU",
-    "eL8FtjEmylI",
-    "PX1Q6Ld5beY",
-    "2yYa8h_79kg",
-    "b1-fogapZYA",
-    "3gNaAp_KPV0",
-    "WbXYxF1g-OU",
-    "BHSk25eRHRQ",
-    "MKfbARuChM0",
-    "MnW00Oo7Gs8",
-    "3ShCCyHTu1A",
-    "W5APLyZ_cuw",
-    "rBjj76QHvgA",
-    "q_1GZGdFzm4",
-    "LFBNujtKgRg",
     "WYiX5o6gv9M",
     "Xfu9xPzhwn4",
     "Jsu0oGRx1Xg",
@@ -799,7 +777,29 @@
     "6dXBV0h7OY0",
     "fKHKwmcmD50",
     "kLd9kBH1ReY",
-    "ICzxOnRj6Es"
+    "ICzxOnRj6Es",
+    "5B1BcDda_lU",
+    "psbwZWfVrHs",
+    "TgA5y6k82z0",
+    "sVk9FI-Q8A4",
+    "iajAOyFfljM",
+    "SgcjOLX7D9k",
+    "HHYs04DSgvM",
+    "V56F5wE4KN8",
+    "bo4oCG-GOs8",
+    "CKi8UGr-mQ0",
+    "IWucFBVaEL4",
+    "NfFWJvDwjaI",
+    "N753_L5YJCI",
+    "bf_k8Z_nVbY",
+    "9EvvV5jLZI0",
+    "LK8aBsiGNT4",
+    "ug7gfJPpfeo",
+    "pKBZJ72Tcik",
+    "6E_piXcN4-o",
+    "SHt1B39uZ70",
+    "4XeG7RR804s",
+    "1RKPbeLH0i0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,71 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-04T18:10:31.294936+00:00",
-      "n": "nightholme official closed beta announcement trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-04T18:30:47.906451+00:00",
-      "n": "s t a l k e r 2 heart of chornobyl 2 years of the zone trailer"
-    },
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-04T19:05:25.116777+00:00",
-      "n": "waltz and jam launch trailer nintendo switch 2"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-04T19:30:45.821924+00:00",
-      "n": "thomas friends wonders of sodor henry add on trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-04T19:30:45.821924+00:00",
-      "n": "latin american games showcase awards 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-04T19:30:45.821924+00:00",
-      "n": "women led games showcase the game awards edition 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-04T19:35:24.468054+00:00",
-      "n": "the uploadvr showcase winter 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-04T20:05:22.993041+00:00",
-      "n": "all light is gone official announcement trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-04T21:50:33.778560+00:00",
-      "n": "timothy wasteland janitor official reveal trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-04T22:30:47.236560+00:00",
-      "n": "gunny ascend official collaboration characters reveal trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-05T00:05:24.119571+00:00",
-      "n": "spider man beyond the spider verse official location found teaser trailer 2027"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-05T00:10:30.376542+00:00",
-      "n": "phantom blade zero ps5 pro features trailer ps5 games"
-    },
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-05T00:20:30.193762+00:00",
-      "n": "dragon quest monsters the withered world launch trailer nintendo switch 2"
-    },
     {
       "canal": "Hazelight Studios",
       "fecha": "2026-12-05T00:40:30.203147+00:00",
@@ -1606,6 +1541,71 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T02:10:35.245819+00:00",
       "n": "war time glory world war 2 official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "under the frozen fate official reveal trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "hyperyuki snowboard syndicate official demo launch trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "tempus vitae official demo launch trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "llamalandia official gameplay trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "codex eternal eclipse official kickstarter gameplay trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "oh my doug official kickstarter trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "reg mortus official reveal trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "caterva outsider dreams official demo launch trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "wartime glory world war 2 official reveal trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "hayaku island of darkness official demo launch trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "cat distribution system purrfect match official reveal trailer latin american games showcase 20"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "storyteller special edition official console release date trailer latin american games showcase"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T02:15:34.609053+00:00",
+      "n": "something meaningful official demo launch trailer latin american games showcase 2026"
     }
   ]
 }

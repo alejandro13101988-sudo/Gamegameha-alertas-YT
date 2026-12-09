@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "iucEItnAeTQ",
     "M151QP7yjrk",
     "xqi59n_Swpk",
     "To0Fd4dcLRs",
@@ -799,7 +798,8 @@
     "8M2inBsk_5k",
     "aAXVCIVKNqo",
     "BkFUzZSbJ2U",
-    "X6zgpHNkKrI"
+    "X6zgpHNkKrI",
+    "Wl1Z1u3bfZQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-07T14:35:26.652248+00:00",
-      "n": "marathon symbiosis cinematic trailer ps5 pc games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T15:10:40.602465+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-09T20:05:25.349597+00:00",
       "n": "salt and sacrilege announcement trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T20:10:35.429958+00:00",
+      "n": "twin peaks the game official announcement trailer"
     }
   ]
 }

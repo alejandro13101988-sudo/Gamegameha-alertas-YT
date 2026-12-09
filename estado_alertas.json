@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Jsu0oGRx1Xg",
     "61dDoxslai8",
     "Hz9lmh9NBp0",
     "olSRwthO43M",
@@ -799,7 +798,8 @@
     "4XeG7RR804s",
     "1RKPbeLH0i0",
     "FDEcrWzfuBQ",
-    "kBeOv6ZZJU8"
+    "kBeOv6ZZJU8",
+    "k6bAjYY5iYg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-05T14:05:22.511472+00:00",
-      "n": "who s aller official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T14:50:30.586418+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T02:35:22.765075+00:00",
       "n": "reg mortus official announcement trailer"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-09T02:45:31.558322+00:00",
+      "n": "day of the devs the game awards digital showcase"
     }
   ]
 }

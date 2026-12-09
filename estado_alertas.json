@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "jTbZmTO4auk",
     "Q747LpUuLTA",
     "pAnnHLZdYrY",
     "2EfDc11broE",
@@ -799,7 +798,8 @@
     "_nDUXe5eRjo",
     "CKAMHVwWICo",
     "1vlPNax4hHA",
-    "ZuSxFRuHZCI"
+    "ZuSxFRuHZCI",
+    "KMquUFkSf8o"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-05T18:15:29.846564+00:00",
-      "n": "everbloom wholesome snack trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-05T18:15:29.846564+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T14:40:34.936190+00:00",
       "n": "nacidos del caos genesis official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T15:35:31.821548+00:00",
+      "n": "eternal versus official gameplay teaser"
     }
   ]
 }

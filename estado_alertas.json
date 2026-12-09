@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "XR69wrkHymw",
     "012X9c9ViDw",
     "2txu1300_dg",
     "BYkAPWzeDrI",
@@ -799,7 +798,8 @@
     "UgXINxVjUQk",
     "1JQt9_AQVso",
     "9K-mjQa6cWA",
-    "3o6F8MXL_k8"
+    "3o6F8MXL_k8",
+    "FnWKqK_o9-g"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-06T13:25:22.655380+00:00",
-      "n": "mononoke inn official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-06T14:10:40.382370+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-09T19:10:31.271230+00:00",
       "n": "mr records release date trailer nintendo switch 2"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-09T19:15:33.023455+00:00",
+      "n": "spaceballs the new one official teaser trailer 2027 rick moranis keke palmer mel brooks"
     }
   ]
 }

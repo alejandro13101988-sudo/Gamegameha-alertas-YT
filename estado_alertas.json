@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "012X9c9ViDw",
-    "2txu1300_dg",
-    "BYkAPWzeDrI",
-    "5ZBH_sVLHZk",
     "Dt84K58uqds",
     "5IHdA9xCgzM",
     "-U3O0r-fhNM",
@@ -799,7 +795,11 @@
     "1JQt9_AQVso",
     "9K-mjQa6cWA",
     "3o6F8MXL_k8",
-    "FnWKqK_o9-g"
+    "FnWKqK_o9-g",
+    "k8STj9COUho",
+    "Fe039fXIueY",
+    "7lKKQPMHpWQ",
+    "NJEstUwjG7Q"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-06T14:10:40.382370+00:00",
-      "n": "sandcastle official release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-06T14:50:29.843008+00:00",
-      "n": "merky bay official announcement trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-06T15:10:31.392993+00:00",
-      "n": "darkside detective backside of the moon official case 3 reveal trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-07T08:25:27.244035+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "IGN",
       "fecha": "2026-12-09T19:15:33.023455+00:00",
       "n": "spaceballs the new one official teaser trailer 2027 rick moranis keke palmer mel brooks"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-09T19:20:36.728338+00:00",
+      "n": "demi and the fractured dream release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-09T19:20:36.728338+00:00",
+      "n": "twin peaks the game reveal trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-09T19:20:36.728338+00:00",
+      "n": "victory banner official early access release date trailer"
     }
   ]
 }

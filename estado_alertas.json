@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "JCVjj2WGrbo",
-    "xx9-dFQ3WqQ",
     "TZYHXXjmWts",
     "-WhVllJ5TZs",
     "i1aw0dJiCZA",
@@ -799,7 +797,9 @@
     "ltuvAQbhkHw",
     "MqeuVNZ73MU",
     "gg23Cg5J_Cw",
-    "yIItTcpH0Hc"
+    "yIItTcpH0Hc",
+    "kQ7dLR5o1ms",
+    "6dXBV0h7OY0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-04T17:15:35.544681+00:00",
-      "n": "heroes of might and magic iii remake castle faction trailer"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-04T17:30:51.098430+00:00",
-      "n": "wholesome snack the game awards edition 2026 showcase"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-04T17:45:31.742823+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameSpot",
       "fecha": "2026-12-09T01:55:30.313018+00:00",
       "n": "lags awards by the latin american games showcase livestream"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-09T02:05:24.188921+00:00",
+      "n": "hyperyuki snowboard syndicate release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T02:05:24.188921+00:00",
+      "n": "to every creature official announcement trailer"
     }
   ]
 }

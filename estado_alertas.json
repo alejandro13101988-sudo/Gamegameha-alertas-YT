@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "WYiX5o6gv9M",
-    "Xfu9xPzhwn4",
     "Jsu0oGRx1Xg",
     "61dDoxslai8",
     "Hz9lmh9NBp0",
@@ -799,7 +797,9 @@
     "6E_piXcN4-o",
     "SHt1B39uZ70",
     "4XeG7RR804s",
-    "1RKPbeLH0i0"
+    "1RKPbeLH0i0",
+    "FDEcrWzfuBQ",
+    "kBeOv6ZZJU8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Hazelight Studios",
-      "fecha": "2026-12-05T00:40:30.203147+00:00",
-      "n": "hazelight x bokmassan 2026"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-05T12:40:30.320025+00:00",
-      "n": "breathless official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T14:05:22.511472+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-09T02:15:34.609053+00:00",
       "n": "something meaningful official demo launch trailer latin american games showcase 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T02:35:22.765075+00:00",
+      "n": "talaka official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T02:35:22.765075+00:00",
+      "n": "reg mortus official announcement trailer"
     }
   ]
 }

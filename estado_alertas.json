@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "z8CYpjP256Q",
     "oEUFtYrmMi4",
     "fUJ4nPi5L2Q",
     "jTbZmTO4auk",
@@ -799,7 +798,8 @@
     "k6bAjYY5iYg",
     "IebosohgtDk",
     "mZeqZcKA-A8",
-    "_nDUXe5eRjo"
+    "_nDUXe5eRjo",
+    "CKAMHVwWICo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-05T17:45:34.228635+00:00",
-      "n": "forager kingdoms official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-05T17:45:34.228635+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T12:10:33.495378+00:00",
       "n": "xplorite official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-09T13:40:34.365360+00:00",
+      "n": "sticker tale heat or cold official announcement trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "2sfo1RW706w",
     "v6TOZK1bAyM",
     "gKEiM6-biGc",
     "M1iX4AY53n4",
@@ -799,7 +798,8 @@
     "yD0oIwDNbwc",
     "WZh-kMwOJOc",
     "vhE8XDBrRI8",
-    "PSZCY1F8sTQ"
+    "PSZCY1F8sTQ",
+    "KPuVKFqOIkg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-08T07:10:31.232326+00:00",
-      "n": "let it die inferno infinity season trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T09:15:32.117859+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-10T01:35:28.094032+00:00",
       "n": "tiny tree talk official demo launch trailer women led games showcase 2026"
+    },
+    {
+      "canal": "KOEI TECMO AMERICA",
+      "fecha": "2026-12-10T01:40:32.480047+00:00",
+      "n": "attack on titan 3 launch trailer"
     }
   ]
 }

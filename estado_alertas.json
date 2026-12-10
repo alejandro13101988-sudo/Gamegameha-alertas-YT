@@ -1,20 +1,5 @@
 {
   "alertados": [
-    "ZrXl8W4ehyM",
-    "6pjhFD-r2SI",
-    "vWxbMWR7pSw",
-    "yeS7aAxxSDM",
-    "GFGafKTv4-8",
-    "p-o2GXKNk2g",
-    "7iqN14-tkcw",
-    "0iBTHiVi9RA",
-    "-O-GxjiARLU",
-    "YCtM1qCNE_I",
-    "qE_Mo_g1ckw",
-    "_e0oJSfmIFU",
-    "nKRxwgwSEqI",
-    "bi-dJT7SrbY",
-    "-WjQ5gg8lo0",
     "2sfo1RW706w",
     "v6TOZK1bAyM",
     "gKEiM6-biGc",
@@ -799,7 +784,22 @@
     "hmVyKLa-MrI",
     "sEPEkwNmBGY",
     "mN0glp6jdk4",
-    "xvdpS7_07Oc"
+    "xvdpS7_07Oc",
+    "0mIRqbGaRQw",
+    "oq_QfLKdXTM",
+    "D-LHeUEP-7I",
+    "IT2a_Zf6rZc",
+    "sCXrlSdkn60",
+    "h0Yny_x-Uc0",
+    "kIgAH0Ia4TA",
+    "npONFqwjACs",
+    "PDfweYGoXs0",
+    "yxu0c7fP3is",
+    "qo9XnH4MPlg",
+    "yD0oIwDNbwc",
+    "WZh-kMwOJOc",
+    "vhE8XDBrRI8",
+    "PSZCY1F8sTQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,81 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-07T17:45:37.320414+00:00",
-      "n": "the granny detective society official release date trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-07T17:55:25.549244+00:00",
-      "n": "the simpsons vs the future the movie official teaser trailer 2027"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-07T18:05:25.052821+00:00",
-      "n": "hazard suits official release date trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-07T18:15:35.222916+00:00",
-      "n": "where winds meet michelle yeoh official the way of xia teaser"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-07T18:45:31.640077+00:00",
-      "n": "stranger than heaven act 4 atami act 5 shinjuku story trailer ps5 games"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-07T19:40:28.414013+00:00",
-      "n": "season 6 chasing shadows launch trailer overwatch"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-07T19:50:31.040882+00:00",
-      "n": "overwatch season 6 chasing shadows launch trailer ps5 ps4 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-07T23:00:58.874912+00:00",
-      "n": "starfinder afterlight official early access release date trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-07T23:10:34.227503+00:00",
-      "n": "new halo studio revealed ign daily fix"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-07T23:10:34.227503+00:00",
-      "n": "street fighter 6 e honda outfit 4 showcase trailer ps5 ps4 games"
-    },
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-07T23:15:31.964603+00:00",
-      "n": "overwatch season 6 chasing shadows trailer nintendo switch 2"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-08T00:15:35.116955+00:00",
-      "n": "where winds meet michelle yeoh the way of xia teaser ps5 games"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-08T01:15:33.443546+00:00",
-      "n": "rewinding cadence official global reveal trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-08T01:45:39.600689+00:00",
-      "n": "ananta gameplay trailer ps5 games"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-08T04:50:33.237700+00:00",
-      "n": "vr games showcase december 2026"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-08T07:10:31.232326+00:00",
@@ -1606,6 +1531,81 @@
       "canal": "XBOX",
       "fecha": "2026-12-10T01:30:53.240364+00:00",
       "n": "guns of eschaton most wanted trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "the duke wilhausen official reveal trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "we need more nails official launch trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "ledgerbound console release window trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "winter whiskers official launch trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "splash divers official demo launch trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "cat cafe manager 2 big city bliss official early access launch trailer women led games showcase"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "zero hope official reveal trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "rizz dungeon skeleton key to my heart official release date trailer women led games showcase 20"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "shared custody official release window trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "koshmar the last reverie official playtest launch trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "courtyard official reveal trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "whimpact official early access launch trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "kohana the northern cry official reveal trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "shrimperman official reveal trailer women led games showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T01:35:28.094032+00:00",
+      "n": "tiny tree talk official demo launch trailer women led games showcase 2026"
     }
   ]
 }

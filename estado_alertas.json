@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "NqBobU5LYvc",
     "3YWZLyhduDY",
     "_gCMmnPMa2M",
     "bBAYVJKLm9g",
@@ -799,7 +798,8 @@
     "otEZnp3toMU",
     "vpal2plNfeU",
     "dPUg3daIaP4",
-    "Q1xJalWT3iM"
+    "Q1xJalWT3iM",
+    "8maZzIaEhlg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-08T13:35:31.398692+00:00",
-      "n": "phasmophobia edgefield rework launch trailer ps5 ps vr2 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-08T13:45:35.996470+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-10T08:05:24.184700+00:00",
       "n": "schedule i xbox trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-10T10:45:31.029150+00:00",
+      "n": "ufl 26 supreme team pass trailer ps5 games"
     }
   ]
 }

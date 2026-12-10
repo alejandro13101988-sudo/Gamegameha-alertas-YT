@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "bBAYVJKLm9g",
     "wFVJMstN3OA",
     "4x6Si6-dfcM",
     "O8X4VeIgsTw",
@@ -799,7 +798,8 @@
     "Q1xJalWT3iM",
     "8maZzIaEhlg",
     "e1PrJeNz0Y8",
-    "iydfigqTwyI"
+    "iydfigqTwyI",
+    "grYhzst1j-k"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-08T15:35:22.549520+00:00",
-      "n": "warhammer 40 000 rogue trader final dlc launch trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-08T15:40:34.294148+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-10T12:20:35.878114+00:00",
       "n": "control resonant update 1 5 trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-10T12:40:34.466950+00:00",
+      "n": "courtyard official announcement trailer"
     }
   ]
 }

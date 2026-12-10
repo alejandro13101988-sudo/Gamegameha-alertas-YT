@@ -1,11 +1,5 @@
 {
   "alertados": [
-    "v6TOZK1bAyM",
-    "gKEiM6-biGc",
-    "M1iX4AY53n4",
-    "pc9T9nOEmaQ",
-    "wU5jQZEFW6g",
-    "VGuu7veNU8I",
     "h0rHYcHrtac",
     "s-P09UGp4eE",
     "IrpS1G5tB7w",
@@ -799,7 +793,13 @@
     "WZh-kMwOJOc",
     "vhE8XDBrRI8",
     "PSZCY1F8sTQ",
-    "KPuVKFqOIkg"
+    "KPuVKFqOIkg",
+    "AE8vLpmzP-k",
+    "0OqgB8Lnu7I",
+    "xTJL3IzdyVM",
+    "bVe04nRlT9M",
+    "1FWECFMLNWc",
+    "z_Ji9uuJqpY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-08T09:15:32.117859+00:00",
-      "n": "lenin street geek shop official release date trailer"
-    },
-    {
-      "canal": "TechlandGames",
-      "fecha": "2026-12-08T10:01:00.955069+00:00",
-      "n": "techland winter party 35th anniversary celebration 2026"
-    },
-    {
-      "canal": "SEGA",
-      "fecha": "2026-12-08T11:01:02.618540+00:00",
-      "n": "2026 128 20 00"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T11:10:31.259648+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "KOEI TECMO AMERICA",
       "fecha": "2026-12-10T01:40:32.480047+00:00",
       "n": "attack on titan 3 launch trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-10T01:50:42.371808+00:00",
+      "n": "woodo official update launch trailer women led games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-10T01:50:42.371808+00:00",
+      "n": "wish upon a llama official launch trailer women led games showcase 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-10T01:50:42.371808+00:00",
+      "n": "static hour official gameplay trailer women led games showcase 2026"
     }
   ]
 }

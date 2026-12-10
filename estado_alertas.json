@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "IrpS1G5tB7w",
     "rg7pmctTOyg",
     "oMmr0c6bQME",
     "NqBobU5LYvc",
@@ -799,7 +798,8 @@
     "1FWECFMLNWc",
     "z_Ji9uuJqpY",
     "neXh4EXFrUQ",
-    "otEZnp3toMU"
+    "otEZnp3toMU",
+    "vpal2plNfeU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-08T12:05:27.647398+00:00",
-      "n": "a million orcs official playtest announcement trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-08T13:10:35.473696+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-10T03:10:33.093261+00:00",
       "n": "mr records release day trailer xbox"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-10T05:10:33.920727+00:00",
+      "n": "stage tour next big thing trailer xbox series x s xbox on pc"
     }
   ]
 }

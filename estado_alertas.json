@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "KBTsgjC79Gg",
     "tNf8kZJeqQo",
     "mvfEHW66GyM",
     "QXkpP9fmTZM",
@@ -799,7 +798,8 @@
     "9z6PR2LQqa4",
     "b86Y5pn4gJo",
     "BRjaPm_MSh8",
-    "9rbUJX_nTLI"
+    "9rbUJX_nTLI",
+    "H-CCJNWRxC8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-08T17:40:31.240563+00:00",
-      "n": "welcome dear human official plant monster reveal trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T18:15:32.895911+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-10T17:45:36.624496+00:00",
       "n": "boxing underdog launch trailer ps vr2 games"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-10T20:35:26.558710+00:00",
+      "n": "cozy campfire club official release date trailer"
     }
   ]
 }

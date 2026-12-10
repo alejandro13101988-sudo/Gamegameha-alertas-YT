@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "J-Un-ZUq1Js",
     "i6zrzSSBxAw",
     "E2ocAP67VU0",
     "ZrXl8W4ehyM",
@@ -799,7 +798,8 @@
     "QLA3tEimvF8",
     "px3BGpc7p0c",
     "5dpRi8ehUjE",
-    "hmVyKLa-MrI"
+    "hmVyKLa-MrI",
+    "sEPEkwNmBGY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-07T16:35:23.755804+00:00",
-      "n": "road house 2 official teaser trailer 2027 jake gyllenhaal dave bautista leila george"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-07T17:15:40.480804+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameSpot",
       "fecha": "2026-12-10T01:00:58.121836+00:00",
       "n": "the women led games showcase the game awards edition 2026 livestream"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-10T01:05:27.050465+00:00",
+      "n": "zero hope official announcement trailer"
     }
   ]
 }

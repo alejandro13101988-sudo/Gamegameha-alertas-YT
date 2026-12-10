@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "i6zrzSSBxAw",
     "E2ocAP67VU0",
     "ZrXl8W4ehyM",
     "6pjhFD-r2SI",
@@ -799,7 +798,8 @@
     "px3BGpc7p0c",
     "5dpRi8ehUjE",
     "hmVyKLa-MrI",
-    "sEPEkwNmBGY"
+    "sEPEkwNmBGY",
+    "mN0glp6jdk4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-07T17:15:40.480804+00:00",
-      "n": "coral island update 1 4 kids grow up launch trailer ps5 games"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-07T17:40:33.514379+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-10T01:05:27.050465+00:00",
       "n": "zero hope official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-10T01:10:39.888128+00:00",
+      "n": "rizz dungeon skeleton key to my heart official release date trailer"
     }
   ]
 }

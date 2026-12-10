@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "rg7pmctTOyg",
-    "oMmr0c6bQME",
     "NqBobU5LYvc",
     "3YWZLyhduDY",
     "_gCMmnPMa2M",
@@ -799,7 +797,9 @@
     "z_Ji9uuJqpY",
     "neXh4EXFrUQ",
     "otEZnp3toMU",
-    "vpal2plNfeU"
+    "vpal2plNfeU",
+    "dPUg3daIaP4",
+    "Q1xJalWT3iM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-08T13:10:35.473696+00:00",
-      "n": "teardown rally launch trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-08T13:15:31.766801+00:00",
-      "n": "nickelodeon cozy adventures official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-08T13:35:31.398692+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "XBOX",
       "fecha": "2026-12-10T05:10:33.920727+00:00",
       "n": "stage tour next big thing trailer xbox series x s xbox on pc"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-10T08:05:24.184700+00:00",
+      "n": "aniimo s2 launch trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-10T08:05:24.184700+00:00",
+      "n": "schedule i xbox trailer"
     }
   ]
 }

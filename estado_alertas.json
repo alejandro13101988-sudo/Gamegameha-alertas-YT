@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "wFVJMstN3OA",
     "4x6Si6-dfcM",
     "O8X4VeIgsTw",
     "QJQqiRo24GI",
@@ -799,7 +798,8 @@
     "8maZzIaEhlg",
     "e1PrJeNz0Y8",
     "iydfigqTwyI",
-    "grYhzst1j-k"
+    "grYhzst1j-k",
+    "sVj0kUu4zl0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-08T15:40:34.294148+00:00",
-      "n": "guns of eschaton launch trailer ps5 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-08T15:50:34.096062+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-10T12:40:34.466950+00:00",
       "n": "courtyard official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-10T13:05:27.050498+00:00",
+      "n": "ledgerbound official console announcement trailer"
     }
   ]
 }

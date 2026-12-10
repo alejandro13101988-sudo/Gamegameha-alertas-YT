@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "iMkzSD9orMQ",
     "4PfZ_aAMrSY",
     "5eS85jyHzBw",
     "lH5wnQ2S5jA",
@@ -799,7 +798,8 @@
     "tT3X7bmGdpk",
     "y5RG0Cg9Xvg",
     "dbmiPLWxrDA",
-    "8vKtXFlQl4s"
+    "8vKtXFlQl4s",
+    "QDpv8jzyGbY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-08T16:10:32.503391+00:00",
-      "n": "riders republic season 21 launch trailer"
-    },
     {
       "canal": "Ubisoft",
       "fecha": "2026-12-08T16:35:25.519418+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-10T15:01:01.794613+00:00",
       "n": "the land of nod official teaser trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-10T15:15:38.525372+00:00",
+      "n": "willows a dream of shadows official release date trailer"
     }
   ]
 }

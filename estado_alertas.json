@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "tBvrmWMspk8",
     "7iYa6s7yDPM",
     "J-Un-ZUq1Js",
     "i6zrzSSBxAw",
@@ -799,7 +798,8 @@
     "3wa7JKIxF18",
     "sjZUSGMCqGw",
     "QLA3tEimvF8",
-    "px3BGpc7p0c"
+    "px3BGpc7p0c",
+    "5dpRi8ehUjE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "KOEI TECMO AMERICA",
-      "fecha": "2026-12-07T16:05:30.882626+00:00",
-      "n": "atelier karia the night kingdom the guide of memories gameplay showcase"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-07T16:10:34.590871+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "thegameawards",
       "fecha": "2026-12-10T00:05:31.016679+00:00",
       "n": "women led games showcase"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-10T00:40:33.092591+00:00",
+      "n": "kohana the northern cry official announcement trailer"
     }
   ]
 }

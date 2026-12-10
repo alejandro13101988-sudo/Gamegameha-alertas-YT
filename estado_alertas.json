@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "QJQqiRo24GI",
-    "5hzd1TDisTw",
-    "70dDmxJJ7Xo",
     "rHP3vfG48FM",
     "ZIbdycAhscI",
     "iMkzSD9orMQ",
@@ -799,7 +796,10 @@
     "grYhzst1j-k",
     "sVj0kUu4zl0",
     "k5u9SbOF1H0",
-    "rcKwl1nxyp8"
+    "rcKwl1nxyp8",
+    "DY09UQwinOw",
+    "tT3X7bmGdpk",
+    "y5RG0Cg9Xvg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-08T16:05:25.127091+00:00",
-      "n": "track record official announcement trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-08T16:10:32.503391+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-10T14:10:39.645594+00:00",
       "n": "arctic eggs launch trailer ps5 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-10T14:20:37.743895+00:00",
+      "n": "martial law our spring gameplay trailer"
     }
   ]
 }

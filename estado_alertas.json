@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "mvfEHW66GyM",
     "QXkpP9fmTZM",
     "Fg3up_6Pa-k",
     "iuuawFYuE-0",
@@ -799,7 +798,8 @@
     "BRjaPm_MSh8",
     "9rbUJX_nTLI",
     "H-CCJNWRxC8",
-    "qhsn7kMoczQ"
+    "qhsn7kMoczQ",
+    "TRE7RP-drFE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-08T18:15:32.895911+00:00",
-      "n": "septurian might official demo announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-08T18:35:24.051132+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-10T20:35:26.558710+00:00",
       "n": "cozy campfire club official release date trailer"
+    },
+    {
+      "canal": "Bethesda Softworks",
+      "fecha": "2026-12-10T21:50:30.475816+00:00",
+      "n": "doom the dark ages revelations official full cinematics 4k"
     }
   ]
 }

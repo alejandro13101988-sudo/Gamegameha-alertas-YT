@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "_gCMmnPMa2M",
     "bBAYVJKLm9g",
     "wFVJMstN3OA",
     "4x6Si6-dfcM",
@@ -799,7 +798,8 @@
     "dPUg3daIaP4",
     "Q1xJalWT3iM",
     "8maZzIaEhlg",
-    "e1PrJeNz0Y8"
+    "e1PrJeNz0Y8",
+    "iydfigqTwyI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-08T15:20:29.142060+00:00",
-      "n": "runescape dragonwilds luminance gameplay trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-08T15:35:22.549520+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-10T12:15:34.494121+00:00",
       "n": "under the red sun official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-10T12:20:35.878114+00:00",
+      "n": "control resonant update 1 5 trailer ps5 games"
     }
   ]
 }

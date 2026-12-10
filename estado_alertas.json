@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "O8X4VeIgsTw",
     "QJQqiRo24GI",
     "5hzd1TDisTw",
     "70dDmxJJ7Xo",
@@ -799,7 +798,8 @@
     "iydfigqTwyI",
     "grYhzst1j-k",
     "sVj0kUu4zl0",
-    "k5u9SbOF1H0"
+    "k5u9SbOF1H0",
+    "rcKwl1nxyp8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-08T16:05:25.127091+00:00",
-      "n": "the precinct official nintendo switch 2 announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-08T16:05:25.127091+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-10T13:20:35.588414+00:00",
       "n": "winter resort simulator 3 launch trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-10T14:10:39.645594+00:00",
+      "n": "arctic eggs launch trailer ps5 games"
     }
   ]
 }

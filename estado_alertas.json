@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "3YWZLyhduDY",
     "_gCMmnPMa2M",
     "bBAYVJKLm9g",
     "wFVJMstN3OA",
@@ -799,7 +798,8 @@
     "vpal2plNfeU",
     "dPUg3daIaP4",
     "Q1xJalWT3iM",
-    "8maZzIaEhlg"
+    "8maZzIaEhlg",
+    "e1PrJeNz0Y8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-08T13:45:35.996470+00:00",
-      "n": "teardown rally free update launch trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-08T15:20:29.142060+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-10T10:45:31.029150+00:00",
       "n": "ufl 26 supreme team pass trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-10T12:15:34.494121+00:00",
+      "n": "under the red sun official announcement trailer"
     }
   ]
 }

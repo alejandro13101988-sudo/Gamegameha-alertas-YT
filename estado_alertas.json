@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "5eS85jyHzBw",
     "lH5wnQ2S5jA",
     "qtwiIhsct70",
     "KBTsgjC79Gg",
@@ -799,7 +798,8 @@
     "dbmiPLWxrDA",
     "8vKtXFlQl4s",
     "QDpv8jzyGbY",
-    "9z6PR2LQqa4"
+    "9z6PR2LQqa4",
+    "b86Y5pn4gJo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-08T17:05:26.394918+00:00",
-      "n": "ancestors the humankind odyssey xbox series x s launch trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-08T17:10:33.549646+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-10T16:35:27.901655+00:00",
       "n": "tainted official announcemetn trailer"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-10T17:15:32.447925+00:00",
+      "n": "for honor y10s4 legacy story trailer"
     }
   ]
 }

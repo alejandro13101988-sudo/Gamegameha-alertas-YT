@@ -1,12 +1,5 @@
 {
   "alertados": [
-    "y3E0aK1-C2Y",
-    "RcrjGzBx7r8",
-    "lqSWCzBybzg",
-    "40o5mo6TnvA",
-    "OeqmNSsurQg",
-    "syaoD1D1ZHs",
-    "7d6_3q5Uv_Q",
     "Ty4h7G32y6o",
     "XqH3jvbbvGM",
     "bXoBtFEU71I",
@@ -799,7 +792,14 @@
     "F1q14D25-sk",
     "-LdyZGZzY-4",
     "7AsgwIa3v3c",
-    "U1_JtVcRX_s"
+    "U1_JtVcRX_s",
+    "oWtHGZV5BxI",
+    "SUa-ixDWYDw",
+    "3UCx3G9mUcY",
+    "_qIJaMTmutE",
+    "SpREozj09cE",
+    "DxDmDGZkick",
+    "OWIin4mTTvw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T12:15:34.494121+00:00",
-      "n": "under the red sun official announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-10T12:20:35.878114+00:00",
-      "n": "control resonant update 1 5 trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T12:40:34.466950+00:00",
-      "n": "courtyard official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-10T13:05:27.050498+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "IGN",
       "fecha": "2026-12-11T05:20:32.424457+00:00",
       "n": "ace attorney next chapter official announcement trailer the game awards 2026"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T05:30:47.763305+00:00",
+      "n": "street fighter 6 tifa gameplay trailer ps5 ps4 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T05:30:47.763305+00:00",
+      "n": "ace attorney next chapter teaser trailer ps5 games"
+    },
+    {
+      "canal": "Official ATLUS West",
+      "fecha": "2026-12-11T05:30:47.763305+00:00",
+      "n": "persona 30th celebration at the game awards 2026"
     }
   ]
 }

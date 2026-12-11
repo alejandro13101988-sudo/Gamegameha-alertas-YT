@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "GqDzHGD4oxo",
     "kI9IT2QJX7A",
     "EPHycXY4KkY",
     "Q7xcf0hVpRg",
@@ -799,7 +798,8 @@
     "lxMd6R0kKqY",
     "DEIC4_i4OLk",
     "QUEN5JgG3fs",
-    "bkChkHmGjg0"
+    "bkChkHmGjg0",
+    "Z_BqCzSgX6U"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-11T00:55:25.193128+00:00",
-      "n": "ovates of the wheel official announcement trailer"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T01:00:57.136687+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-11T20:00:55.364284+00:00",
       "n": "winter resort simulator 3 official release trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-11T21:15:44.042984+00:00",
+      "n": "resident evil veronica wishlist trailer nintendo switch 2"
     }
   ]
 }

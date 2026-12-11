@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "KE_qOdhz24Q",
-    "333SVkkqVW8",
-    "drMptDgqwBE",
-    "z0ZJqdrI7q8",
-    "5NT0sMKHoW8",
     "MTbDbS-d2b0",
     "oToTrqfS7ko",
     "i72YsuPbWPM",
@@ -799,7 +794,12 @@
     "HTFkfCmkmlI",
     "AMLG6XAFiSM",
     "kncsbnkQpF0",
-    "sMWsZdv0zbs"
+    "sMWsZdv0zbs",
+    "St1nczQiuAE",
+    "qSJwPwjQWUs",
+    "DUkkKAyFgOg",
+    "20nHyJp64bA",
+    "0GZhZnr3GQQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T18:35:23.112008+00:00",
-      "n": "street fighter 6 official e honda outfit 4 showcase trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T19:10:31.271230+00:00",
-      "n": "mr records official release date trailer"
-    },
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-09T19:10:31.271230+00:00",
-      "n": "mr records release date trailer nintendo switch 2"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T19:15:33.023455+00:00",
-      "n": "spaceballs the new one official teaser trailer 2027 rick moranis keke palmer mel brooks"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-09T19:20:36.728338+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T03:20:42.992233+00:00",
       "n": "hitman the standoff with giancarlo esposito world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T03:35:24.774071+00:00",
+      "n": "resident evil fragments animated series world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T03:35:24.774071+00:00",
+      "n": "the simpsons hit run remasdter world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T03:35:24.774071+00:00",
+      "n": "tomb raider legacy of atlantis world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "BANDAI NAMCO Europe",
+      "fecha": "2026-12-11T03:35:24.774071+00:00",
+      "n": "armored core prisoner s vigil announcement trailer"
     }
   ]
 }

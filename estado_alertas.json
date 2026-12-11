@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "CctXLkM2EbU",
-    "WjiEzj6HWl0",
     "Ng3mQmiQaLo",
     "m2cFHvp3EV0",
     "NRWhfytEAqE",
@@ -799,7 +797,9 @@
     "ppkweP-Npw0",
     "7c_Sc8g5XdU",
     "JLQBjs8Oo5Q",
-    "Jqj1HK3QgJI"
+    "Jqj1HK3QgJI",
+    "34MQ0CIpquM",
+    "P_U77jWJI3A"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T02:10:35.245819+00:00",
-      "n": "war time glory world war 2 official announcement trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "under the frozen fate official reveal trailer latin american games showcase 2026"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-09T02:15:34.609053+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T02:15:34.514755+00:00",
       "n": "007 first light dlc you only live once world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:20:32.890949+00:00",
+      "n": "the duskbloods release date trailer the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:20:32.890949+00:00",
+      "n": "clutch release date reveal trailer"
     }
   ]
 }

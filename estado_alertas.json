@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "vv4sUOHUiOU",
-    "5WSupQSRa5E",
     "6v8KweH4smk",
     "OwVk4XovFBI",
     "LVjCphVlmBY",
@@ -799,7 +797,9 @@
     "JnebQyhcw_c",
     "90ARzEZc1dE",
     "11Y81Wm1efk",
-    "S2vLc--xeOM"
+    "S2vLc--xeOM",
+    "tMG8wozCpJ0",
+    "mzuLJehhojg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-10T17:15:32.447925+00:00",
-      "n": "for honor y10s4 legacy story trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-10T17:25:25.983623+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-11T08:00:58.348326+00:00",
       "n": "everything announced at the game awards 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-11T11:40:32.708317+00:00",
+      "n": "iru official announcement trailer"
     }
   ]
 }

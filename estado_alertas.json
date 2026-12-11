@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "TnXTLhRSQqc",
     "c382qxTstkU",
     "BQ9OOEZmcbM",
     "zMRXy1fWGRY",
@@ -799,7 +798,8 @@
     "Jou131tVLpM",
     "SdWTV-27gCs",
     "cMwraeSpjTc",
-    "IB3B7MAv15w"
+    "IB3B7MAv15w",
+    "zRqiVNZrWKY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-11T00:05:27.874626+00:00",
-      "n": "acornia mirror worlds official release date trailer"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T00:45:32.105779+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-11T15:15:37.462227+00:00",
       "n": "stellar freight endless horizon official release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T16:05:38.226252+00:00",
+      "n": "ark dragontopia launch trailer xbox"
     }
   ]
 }

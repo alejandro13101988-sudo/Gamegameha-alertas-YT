@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "c382qxTstkU",
     "BQ9OOEZmcbM",
     "zMRXy1fWGRY",
     "MrzWkb-IHAk",
@@ -799,7 +798,8 @@
     "SdWTV-27gCs",
     "cMwraeSpjTc",
     "IB3B7MAv15w",
-    "zRqiVNZrWKY"
+    "zRqiVNZrWKY",
+    "-8STvr0068I"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T00:45:32.105779+00:00",
-      "n": "c2135 world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T00:45:32.105779+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-11T16:05:38.226252+00:00",
       "n": "ark dragontopia launch trailer xbox"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T16:15:34.093136+00:00",
+      "n": "hollow knight silksong sea of sorrow launch trailer ps5 ps4 games"
     }
   ]
 }

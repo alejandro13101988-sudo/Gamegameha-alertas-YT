@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "6v8KweH4smk",
     "OwVk4XovFBI",
     "LVjCphVlmBY",
     "F6-8-Re1pCw",
@@ -799,7 +798,8 @@
     "11Y81Wm1efk",
     "S2vLc--xeOM",
     "tMG8wozCpJ0",
-    "mzuLJehhojg"
+    "mzuLJehhojg",
+    "GpwsYZO64JU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-10T17:25:25.983623+00:00",
-      "n": "halver launch trailer ps5 ps4 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-10T17:45:36.624496+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T11:40:32.708317+00:00",
       "n": "iru official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T12:01:04.857288+00:00",
+      "n": "resident evil veronica 2nd trailer ps5 games"
     }
   ]
 }

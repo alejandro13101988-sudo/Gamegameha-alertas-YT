@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "OHCrenHN9oo",
-    "bcwCWXldxak",
-    "MOsermqqc5c",
-    "E6dUJDCl-ko",
     "E03YjOGFKiQ",
     "g9QBFCRzPQk",
     "gKfLudFjJPk",
@@ -799,7 +795,11 @@
     "zIdRLVyS_FQ",
     "BC5udCAGjwM",
     "VkqRvtt_RzA",
-    "z8f_vb_C72I"
+    "z8f_vb_C72I",
+    "LkzfLflLJGk",
+    "-6rk9hgErMQ",
+    "TEj4Hi1PXcg",
+    "3LByF_-oOP4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-09T00:15:31.323299+00:00",
-      "n": "cairn coming to xbox trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:20:31.162934+00:00",
-      "n": "dream hackers vr official release window trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:20:31.162934+00:00",
-      "n": "flatout 4 total insanity vr official ps vr2 release date trailer vr games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:20:31.162934+00:00",
-      "n": "postal 2 vr official teaser trailer vr games showcase december 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T00:20:31.162934+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "IGN",
       "fecha": "2026-12-11T01:30:45.270146+00:00",
       "n": "bioshock remake official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T01:35:29.978112+00:00",
+      "n": "bioshock memento mori world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T01:35:29.978112+00:00",
+      "n": "bioshock remake world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T01:35:29.978112+00:00",
+      "n": "bioshock official announce trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:35:29.978112+00:00",
+      "n": "witchfire official version 1 0 release date trailer the game awards 2026"
     }
   ]
 }

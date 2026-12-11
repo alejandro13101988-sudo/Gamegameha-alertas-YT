@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "F6-8-Re1pCw",
     "qUZhJS2cYpc",
     "7tLJ3rH8-uk",
     "fVz2o2jcQNg",
@@ -799,7 +798,8 @@
     "mzuLJehhojg",
     "GpwsYZO64JU",
     "rSK8CLmeqdc",
-    "LPUICTtQ8ak"
+    "LPUICTtQ8ak",
+    "IaNuypohDB8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Bethesda Softworks",
-      "fecha": "2026-12-10T21:50:30.475816+00:00",
-      "n": "doom the dark ages revelations official full cinematics 4k"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-10T22:40:34.468920+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-11T13:25:25.028523+00:00",
       "n": "exd extra dimensional launch trailer ps vr2 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-11T14:10:36.626998+00:00",
+      "n": "overtime healers official announcement trailer"
     }
   ]
 }

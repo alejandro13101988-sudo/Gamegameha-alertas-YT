@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "bPPapAmMjwk",
     "oMENcXBg9-4",
     "YnagwDBHVVI",
     "GqDzHGD4oxo",
@@ -799,7 +798,8 @@
     "a4ttoaMHZZ8",
     "5RSIMqkRWpU",
     "NfhV7o7M_VQ",
-    "lxMd6R0kKqY"
+    "lxMd6R0kKqY",
+    "DEIC4_i4OLk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T00:55:25.193128+00:00",
-      "n": "veera world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T00:55:25.193128+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-11T18:05:24.467362+00:00",
       "n": "bioshock legacy collection official launch trailer available now"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-11T18:15:32.410572+00:00",
+      "n": "for honor year 10 season 4 legacy gameplay trailer"
     }
   ]
 }

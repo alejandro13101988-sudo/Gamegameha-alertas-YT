@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "AzDmwM79cAA",
-    "DG5g8wVWmVM",
     "hYTVI1OOBxo",
     "sGHIhod3EZQ",
     "Ga7VMwMl_UA",
@@ -799,7 +797,9 @@
     "xQZlDxKUIdI",
     "LD-JwIFaghQ",
     "RckpRbqydTk",
-    "PJ608cQJpVY"
+    "PJ608cQJpVY",
+    "Z4-Pyoz8RT4",
+    "AyXkIBqgcNc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T19:50:30.917497+00:00",
-      "n": "midnight horde official release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T19:55:25.770735+00:00",
-      "n": "chums official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T19:55:25.770735+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T03:45:32.537777+00:00",
       "n": "it takes another two world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "BANDAI NAMCO Europe",
+      "fecha": "2026-12-11T03:50:32.931618+00:00",
+      "n": "secret level season 2 official teaser little nightmares"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T03:50:32.931618+00:00",
+      "n": "dawnfire official announcement trailer the game awards 2026"
     }
   ]
 }

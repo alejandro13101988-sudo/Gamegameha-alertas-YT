@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "OwVk4XovFBI",
     "LVjCphVlmBY",
     "F6-8-Re1pCw",
     "qUZhJS2cYpc",
@@ -799,7 +798,8 @@
     "S2vLc--xeOM",
     "tMG8wozCpJ0",
     "mzuLJehhojg",
-    "GpwsYZO64JU"
+    "GpwsYZO64JU",
+    "rSK8CLmeqdc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-10T17:45:36.624496+00:00",
-      "n": "boxing underdog launch trailer ps vr2 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-10T20:35:26.558710+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-11T12:01:04.857288+00:00",
       "n": "resident evil veronica 2nd trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-11T12:40:36.025342+00:00",
+      "n": "mr records official release date trailer"
     }
   ]
 }

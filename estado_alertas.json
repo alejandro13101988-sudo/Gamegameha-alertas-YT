@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "eCQGLVzpHFs",
-    "MiE6-XaL8Hw",
-    "sfw33ZmIvfE",
-    "eZdqmUEIJrY",
     "1OnqW0Q41Zg",
     "2ohfoM2k4dI",
     "jK6gZA2cK7A",
@@ -799,7 +795,11 @@
     "rB7rQDTkgDo",
     "XnaZBMGorN8",
     "RU_ZNw8H6C8",
-    "5d0numKsTwU"
+    "5d0numKsTwU",
+    "G0b77EXmr_o",
+    "E08lqYGCLrQ",
+    "IFjCYuEiq0I",
+    "1NoR_4voQJo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-10T05:10:33.920727+00:00",
-      "n": "stage tour next big thing trailer xbox series x s xbox on pc"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-10T08:05:24.184700+00:00",
-      "n": "aniimo s2 launch trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-10T08:05:24.184700+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-11T04:50:36.931197+00:00",
       "n": "nakwon last paradise official gameplay beta release date trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T05:10:33.225532+00:00",
+      "n": "secret level season 2 official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-11T05:10:33.225532+00:00",
+      "n": "forza horizon 6 racer s paradise expansion release date trailer the game awards 2026"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "hXLrSLQVv9w",
-    "B9fLYchaKuk",
     "TgjuUpj2bRg",
     "HzV7t48RACM",
     "ndsF4H9U_r0",
@@ -799,7 +797,9 @@
     "04b9KLC_8uA",
     "TXxCfSYBTlM",
     "YpzZhYxlr84",
-    "QE1aox9mc3k"
+    "QE1aox9mc3k",
+    "WBnZuLe7pqg",
+    "Deltb6LI0v8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Bethesda Softworks",
-      "fecha": "2026-12-10T02:40:39.498714+00:00",
-      "n": "slayers club live doom the dark ages revelations w hugo martin ch 41 endgame xal goroth"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-10T03:10:33.093261+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameSpot",
       "fecha": "2026-12-11T04:40:32.577622+00:00",
       "n": "ace attorney next chapter reveal trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T04:45:33.646757+00:00",
+      "n": "sword fairy the twin blades official announcement trailer the game awards 2026"
     }
   ]
 }

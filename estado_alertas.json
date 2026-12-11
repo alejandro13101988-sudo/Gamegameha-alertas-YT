@@ -1,11 +1,5 @@
 {
   "alertados": [
-    "ICcRAYZZhmU",
-    "Yp3obVgBL6o",
-    "75AYobq666A",
-    "hh1e5f4Mujk",
-    "xWTsV6KDg0w",
-    "omDUBab-O6U",
     "WFShBMl4Bu8",
     "PzmJo8iwCXE",
     "dYi6AXrHxSg",
@@ -799,7 +793,13 @@
     "OmXSPIYTqvE",
     "nrIYwjo7lvs",
     "itkgXt-6bJs",
-    "ma0kPxwqFMI"
+    "ma0kPxwqFMI",
+    "T5qF29xPdNY",
+    "IJo8cwH2hYA",
+    "PelSVv6bUNw",
+    "l_HJrT2ZUMM",
+    "1QWTtN3F8eI",
+    "K8rLdRm3n2o"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,36 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T01:01:00.540018+00:00",
-      "n": "vertigo rush official version 1 0 launch trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T01:01:00.540018+00:00",
-      "n": "fool s gold official announcement trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T01:01:00.540018+00:00",
-      "n": "sol protocol official crew combat update trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T01:01:00.540018+00:00",
-      "n": "orbital code 2044 official early access release window trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T01:01:00.540018+00:00",
-      "n": "loop one done official launch trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T01:01:00.540018+00:00",
-      "n": "unrivaled under the sun official announcement trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-09T01:01:00.540018+00:00",
@@ -1606,6 +1576,36 @@
       "canal": "IGN",
       "fecha": "2026-12-11T02:00:59.712345+00:00",
       "n": "lufona lior s nocturne official announcement trailer the game awards 2026"
+    },
+    {
+      "canal": "スクウェア・エニックス",
+      "fecha": "2026-12-11T02:05:22.854277+00:00",
+      "n": "final fantasy vii revelation4th"
+    },
+    {
+      "canal": "スクウェア・エニックス",
+      "fecha": "2026-12-11T02:05:22.854277+00:00",
+      "n": "kingdom hearts iv tga 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:05:22.854277+00:00",
+      "n": "final fantasy vii revelation battle for the planet trailer"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:05:22.854277+00:00",
+      "n": "kingdom hearts iv world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:05:22.854277+00:00",
+      "n": "project sanguis world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:05:22.854277+00:00",
+      "n": "lufona lior s nocturne world premiere trailer from the game awards 2026"
     }
   ]
 }

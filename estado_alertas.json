@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "Ty4h7G32y6o",
-    "XqH3jvbbvGM",
-    "bXoBtFEU71I",
     "ga37x4z-4Vs",
     "53tfUN3yNJo",
     "Su-e0Hc0DUo",
@@ -799,7 +796,10 @@
     "_qIJaMTmutE",
     "SpREozj09cE",
     "DxDmDGZkick",
-    "OWIin4mTTvw"
+    "OWIin4mTTvw",
+    "-QulL0dZEy0",
+    "cfajqH_aCS8",
+    "lt33nfjbdT0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T13:05:27.050498+00:00",
-      "n": "ledgerbound official console announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-10T13:20:35.588414+00:00",
-      "n": "winter resort simulator 3 launch trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-10T14:10:39.645594+00:00",
-      "n": "arctic eggs launch trailer ps5 games"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-10T14:20:37.743895+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Official ATLUS West",
       "fecha": "2026-12-11T05:30:47.763305+00:00",
       "n": "persona 30th celebration at the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T05:40:31.677659+00:00",
+      "n": "judas world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T05:40:31.677659+00:00",
+      "n": "resident evil veronica world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T05:40:31.677659+00:00",
+      "n": "crossfire world premiere trailer from the game awards 2026"
     }
   ]
 }

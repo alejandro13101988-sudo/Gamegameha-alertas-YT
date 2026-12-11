@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "Y58woIZNUcM",
-    "q5Clgohgi5I",
     "plKjdsLwVDA",
     "KE_qOdhz24Q",
     "333SVkkqVW8",
@@ -799,7 +797,9 @@
     "d9j4twTiRuk",
     "3S6p5srEdT8",
     "PX46P3NoW28",
-    "HTFkfCmkmlI"
+    "HTFkfCmkmlI",
+    "AMLG6XAFiSM",
+    "kncsbnkQpF0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-09T18:15:35.780346+00:00",
-      "n": "rayman legends retold accolades trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T18:15:35.780346+00:00",
-      "n": "salt and sacrilege official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-09T18:35:23.112008+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-11T03:10:34.240867+00:00",
       "n": "tomb raider legacy of atlantis story trailer nintendo switch 2"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T03:15:33.796651+00:00",
+      "n": "marvel rivals doctor doom reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T03:15:33.796651+00:00",
+      "n": "sundown official reveal trailer the game awards 2026"
     }
   ]
 }

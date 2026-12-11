@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "6lNRNq1KXRA",
-    "XNX0pBR7fto",
-    "zh2NAtWm1qI",
-    "YSX7SkE7d2g",
-    "AdeE-CRPmSc",
     "iK9Y4JNq48s",
     "7AXiDrvTd7k",
     "Y58woIZNUcM",
@@ -799,7 +794,12 @@
     "LHFuodAqS1c",
     "aZV97gH6NQw",
     "mmkrNqA5XvQ",
-    "Tfd5mp27gc8"
+    "Tfd5mp27gc8",
+    "XeacGei9pFU",
+    "b1KnVnosMNc",
+    "6zCWujRE2ZM",
+    "d9j4twTiRuk",
+    "3S6p5srEdT8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T16:10:31.046858+00:00",
-      "n": "i am cat vacation launch trailer ps vr2 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T16:10:31.046858+00:00",
-      "n": "go slimey go official console announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T16:20:33.305085+00:00",
-      "n": "hot wheels infinite rush monthly rush trailer ps5 games"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T16:25:26.137209+00:00",
-      "n": "dokev official 2026 gameplay teaser trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T16:35:25.534529+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "IGN",
       "fecha": "2026-12-11T02:55:22.997777+00:00",
       "n": "guilty gear strive official ragna the bloodedge character reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T03:05:29.855239+00:00",
+      "n": "god of war laufey world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T03:05:29.855239+00:00",
+      "n": "spyro a realm beyond gameplay reveal trailer"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T03:05:29.855239+00:00",
+      "n": "back 4 blood 2 official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T03:05:29.855239+00:00",
+      "n": "spyro a realm beyond official reveal trailer the game awards 2026"
     }
   ]
 }

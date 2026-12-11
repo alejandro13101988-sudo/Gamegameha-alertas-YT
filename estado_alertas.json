@@ -1,26 +1,5 @@
 {
   "alertados": [
-    "fzFDW_4cqWQ",
-    "-wJapkOeArE",
-    "GBEawc9drY4",
-    "ErhPysTk6Jc",
-    "m5GfcSm7wcY",
-    "q9itEGgXoYI",
-    "LKSyIsKy98w",
-    "L9DeimIaJmA",
-    "m8Y0a_zn1xk",
-    "xAuBeLfVlSA",
-    "7fc-ENn3Js4",
-    "rW_Vmz3jgI4",
-    "1NaKZpKM4MA",
-    "rm_81j76nPc",
-    "ajUZ31-7ToQ",
-    "xx4TIFGoPG0",
-    "nwU5aF2W3F4",
-    "CWm9cVjrPNk",
-    "2-lmNjsyfos",
-    "3Qvtkh0Rszc",
-    "pn9kV27VuVc",
     "4_bodqJl4wI",
     "pH4wT5kdsC8",
     "hXLrSLQVv9w",
@@ -799,7 +778,28 @@
     "uns9A-IR87Y",
     "btQNDHUZKBY",
     "N3QvufO4wa4",
-    "3XnN01Ex4ts"
+    "3XnN01Ex4ts",
+    "cIokFnwsrv4",
+    "b15pjFGkSrY",
+    "NyEBIG64vD0",
+    "QAbuVZlaBqk",
+    "R18F2B-ApPE",
+    "T1RlMtOMBek",
+    "SaY4eLXfUPc",
+    "idauzFPM0fo",
+    "kyawsvqy1rw",
+    "qWvixd-9Ii4",
+    "r_KPAvLqEZU",
+    "s_YzD4S-fwY",
+    "ssuI5cfWY94",
+    "vjt67gEaC_k",
+    "x4JCbv9ZT-w",
+    "zaju5ZsBAWk",
+    "LuKnAyXNpvg",
+    "fII2l-jBJcc",
+    "FwA0BKg6NX8",
+    "04b9KLC_8uA",
+    "TXxCfSYBTlM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,56 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "rizz dungeon skeleton key to my heart official release date trailer women led games showcase 20"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "shared custody official release window trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "koshmar the last reverie official playtest launch trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "courtyard official reveal trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "whimpact official early access launch trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "kohana the northern cry official reveal trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "shrimperman official reveal trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "tiny tree talk official demo launch trailer women led games showcase 2026"
-    },
-    {
-      "canal": "KOEI TECMO AMERICA",
-      "fecha": "2026-12-10T01:40:32.480047+00:00",
-      "n": "attack on titan 3 launch trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-10T01:50:42.371808+00:00",
-      "n": "woodo official update launch trailer women led games showcase 2026"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-10T01:50:42.371808+00:00",
@@ -1606,6 +1556,56 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T04:25:22.563105+00:00",
       "n": "marvel rivals doctor doom and dracula world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "spyro a realm beyond pre order trailer nintendo switch 2"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "cyberpunk night city stories animated series world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "judas friend or foe 3 trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "bioshock memento mori reveal teaser playstation games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "stage tour launch trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "crossfire xenobot affliction trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "monster hunter wilds ascendance open beta test trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "dawnfire announcement trailer ps5 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "lords of the fallen 2 official release date trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T04:30:44.690317+00:00",
+      "n": "codename rain official announcement trailer the game awards 2026"
     }
   ]
 }

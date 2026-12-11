@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "g9QBFCRzPQk",
-    "gKfLudFjJPk",
-    "sOdmxvqhBq0",
     "J2gT7_jI4s4",
     "GByr1iCu1_Y",
     "CQXQKrPuH2w",
@@ -799,7 +796,10 @@
     "-6rk9hgErMQ",
     "TEj4Hi1PXcg",
     "3LByF_-oOP4",
-    "eIuuopQgC9U"
+    "eIuuopQgC9U",
+    "ep9S983_0yk",
+    "_1V5KWylgHY",
+    "E_iku4tMmro"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:20:31.162934+00:00",
-      "n": "into the dead crimson heights official featurette vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:20:31.162934+00:00",
-      "n": "ghosts of tabor fury official release date trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T00:30:46.927370+00:00",
-      "n": "pass it official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T00:50:31.919795+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "IGN",
       "fecha": "2026-12-11T01:35:29.978112+00:00",
       "n": "witchfire official version 1 0 release date trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T01:45:31.541971+00:00",
+      "n": "the witcher iv world premiere trailer with lady gaga from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T01:45:31.541971+00:00",
+      "n": "dead rising wreckoning world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T01:45:31.541971+00:00",
+      "n": "dead rising wreckoning official reveal trailer"
     }
   ]
 }

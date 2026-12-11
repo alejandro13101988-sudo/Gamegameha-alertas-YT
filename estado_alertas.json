@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "IP0U_LXK0dg",
-    "shf7YD565Uo",
-    "scW7_ca54X8",
-    "dR-W0kH8m9Y",
     "6H6e47kJgXM",
     "zmv7KEp3CVI",
     "dWJRlJ1taYw",
@@ -799,7 +795,11 @@
     "fXD8nFU8IS0",
     "ZN1YXywbm4U",
     "y9Fs3AZoDME",
-    "c5oHb1s-aiQ"
+    "c5oHb1s-aiQ",
+    "gSL6qnptf6U",
+    "_xaVK1t8-iM",
+    "t36bOZlA55U",
+    "zspgoJn3j8M"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "storyteller special edition official console release date trailer latin american games showcase"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "something meaningful official demo launch trailer latin american games showcase 2026"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T02:35:22.765075+00:00",
-      "n": "talaka official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T02:35:22.765075+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Hazelight Studios",
       "fecha": "2026-12-11T02:40:28.561695+00:00",
       "n": "it takes another two official teaser trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T02:45:44.334561+00:00",
+      "n": "the simpsons hit run official announcement trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T02:45:44.334561+00:00",
+      "n": "fallout official season 3 announcement teaser the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T02:45:44.334561+00:00",
+      "n": "it takes another two official reveal trailer the game awards 2026"
     }
   ]
 }

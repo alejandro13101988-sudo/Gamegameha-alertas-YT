@@ -1,12 +1,5 @@
 {
   "alertados": [
-    "7QU8CZiTe5o",
-    "NrPa_U1wtQQ",
-    "u7u9yRu1Z1Q",
-    "TsB6KBtk-YM",
-    "znEFr4ZS6zU",
-    "TBzQebgt9Ww",
-    "Ly9NJxllOiY",
     "ropqBe6eKe0",
     "Th9HrFMYe_w",
     "Wkm2rY2L6uQ",
@@ -799,7 +792,14 @@
     "oMlqYB-AEZ4",
     "EF2UR_b4-dI",
     "1pM1-WsXtVs",
-    "5XSC_rLvjHM"
+    "5XSC_rLvjHM",
+    "InzUJb0RCaE",
+    "upEs-kMkWqA",
+    "XmnQYNSPHFg",
+    "xz_uOFpkRWw",
+    "7XsgArIfnEQ",
+    "Y4EFMfI3DG0",
+    "CTLBIkXoKCQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,36 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-10T01:00:58.121836+00:00",
-      "n": "the women led games showcase the game awards edition 2026 livestream"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T01:05:27.050465+00:00",
-      "n": "zero hope official announcement trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T01:10:39.888128+00:00",
-      "n": "rizz dungeon skeleton key to my heart official release date trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-10T01:30:53.240364+00:00",
-      "n": "guns of eschaton most wanted trailer"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "the duke wilhausen official reveal trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "we need more nails official launch trailer women led games showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-10T01:35:28.094032+00:00",
@@ -1606,6 +1576,36 @@
       "canal": "XBOX",
       "fecha": "2026-12-11T04:05:25.734959+00:00",
       "n": "judas trailer 3 friend or foe"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-11T04:10:32.313464+00:00",
+      "n": "dawnfire official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T04:10:32.313464+00:00",
+      "n": "injustice 3 official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T04:10:32.313464+00:00",
+      "n": "injustice 3 official reveal trailer"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T04:10:32.313464+00:00",
+      "n": "spyro a realm beyond world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T04:10:32.313464+00:00",
+      "n": "sundown world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T04:10:32.313464+00:00",
+      "n": "until dawn 2 world premiere trailer from the game awards 2026"
     }
   ]
 }

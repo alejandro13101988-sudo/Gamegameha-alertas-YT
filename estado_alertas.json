@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "DAU0gqO6zwo",
     "OffAl9HGkWY",
     "ykjNhM5tR4I",
     "fbEMPormW84",
@@ -799,7 +798,8 @@
     "0aXk5Bj5ISY",
     "ukqihTOAn8w",
     "vbP4Ld-NfJw",
-    "zx_3xRTTJEI"
+    "zx_3xRTTJEI",
+    "Aw3-z7VISD0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Ubisoft",
-      "fecha": "2026-12-08T20:40:31.232546+00:00",
-      "n": "for honor warriors den y10s4 tu1 reveal livestream december 9 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-08T20:40:31.232546+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T00:55:25.193128+00:00",
       "n": "ovates of the wheel official announcement trailer"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T01:00:57.136687+00:00",
+      "n": "ovates of the wheel world premiere trailer from the game awards 2026"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "4_bodqJl4wI",
-    "pH4wT5kdsC8",
     "hXLrSLQVv9w",
     "B9fLYchaKuk",
     "TgjuUpj2bRg",
@@ -799,7 +797,9 @@
     "fII2l-jBJcc",
     "FwA0BKg6NX8",
     "04b9KLC_8uA",
-    "TXxCfSYBTlM"
+    "TXxCfSYBTlM",
+    "YpzZhYxlr84",
+    "QE1aox9mc3k"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-10T01:50:42.371808+00:00",
-      "n": "wish upon a llama official launch trailer women led games showcase 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-10T01:50:42.371808+00:00",
-      "n": "static hour official gameplay trailer women led games showcase 2026"
-    },
     {
       "canal": "Bethesda Softworks",
       "fecha": "2026-12-10T02:40:39.498714+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "IGN",
       "fecha": "2026-12-11T04:30:44.690317+00:00",
       "n": "codename rain official announcement trailer the game awards 2026"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T04:40:32.577622+00:00",
+      "n": "atomic heart the cube gameplay reveal trailer ps5 games"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T04:40:32.577622+00:00",
+      "n": "ace attorney next chapter reveal trailer"
     }
   ]
 }

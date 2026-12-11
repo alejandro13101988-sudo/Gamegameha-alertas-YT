@@ -1,13 +1,5 @@
 {
   "alertados": [
-    "Ng3mQmiQaLo",
-    "m2cFHvp3EV0",
-    "NRWhfytEAqE",
-    "Gz-yxLmJB1g",
-    "-CjMTtCbUhU",
-    "gb2OBwi41AU",
-    "-kmehyco-6c",
-    "vrIuiy_90-Y",
     "up-FOPspC6Y",
     "sa-g54bFTrE",
     "anr1HYUInrI",
@@ -799,7 +791,15 @@
     "JLQBjs8Oo5Q",
     "Jqj1HK3QgJI",
     "34MQ0CIpquM",
-    "P_U77jWJI3A"
+    "P_U77jWJI3A",
+    "ixlVfiYcFc8",
+    "wKzkKHInhHM",
+    "re9dmFJrWbg",
+    "5kLRmp064V8",
+    "Cvl9X8VTEBI",
+    "wtjGNj3tBtg",
+    "a4KaCoeoCFs",
+    "PpPrGmCb3ZU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,36 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "hyperyuki snowboard syndicate official demo launch trailer latin american games showcase 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "tempus vitae official demo launch trailer latin american games showcase 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "llamalandia official gameplay trailer latin american games showcase 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "codex eternal eclipse official kickstarter gameplay trailer latin american games showcase 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "oh my doug official kickstarter trailer latin american games showcase 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "reg mortus official reveal trailer latin american games showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T02:15:34.609053+00:00",
@@ -1606,6 +1576,36 @@
       "canal": "GameSpot",
       "fecha": "2026-12-11T02:20:32.890949+00:00",
       "n": "clutch release date reveal trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T02:30:46.175926+00:00",
+      "n": "bioshock official announce trailer the game awards 2026"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T02:30:46.175926+00:00",
+      "n": "exodus who lives forever the game awards trailer"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:30:46.175926+00:00",
+      "n": "the duskbloods world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-11T02:30:46.175926+00:00",
+      "n": "god of war laufey story trailer ps5 games"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:30:46.175926+00:00",
+      "n": "the cube world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-11T02:30:46.175926+00:00",
+      "n": "windblown official 1 0 release date trailer"
     }
   ]
 }

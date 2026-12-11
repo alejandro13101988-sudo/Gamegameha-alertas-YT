@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "_J5aIAz_xK4",
     "rIe4kTAHV6c",
     "7EeXShDowmA",
     "8osfH4KnS-w",
@@ -799,7 +798,8 @@
     "IaNuypohDB8",
     "zzhkM-s7Iuk",
     "TmbfUPWsHhk",
-    "8vbMKBXVxpw"
+    "8vbMKBXVxpw",
+    "K3yeoeqedbk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T22:40:34.468920+00:00",
-      "n": "ghost haunting official release date trailer"
-    },
     {
       "canal": "Bethesda Softworks",
       "fecha": "2026-12-10T22:55:30.738524+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-11T14:15:33.750949+00:00",
       "n": "human fall flat nintendo switch 2 edition free update trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-11T14:40:32.632437+00:00",
+      "n": "shrimperman official announcement trailer"
     }
   ]
 }

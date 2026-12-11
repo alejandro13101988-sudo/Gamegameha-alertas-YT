@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "2a9LBDFxqbQ",
-    "SJ7nCnCAUco",
-    "o94rhbNpCjo",
-    "AzS0Lu2FGRo",
     "-S4Odrc-0BM",
     "ixBdskNFchQ",
     "VchD6xhktNY",
@@ -799,7 +795,11 @@
     "NiEYtsU1BQo",
     "Eq8RHfFwtSA",
     "a-E31yadp24",
-    "rcee5GEVL7g"
+    "rcee5GEVL7g",
+    "pA_lpKJlVVg",
+    "_b7W8tkOnKM",
+    "QeLq2FMQGHc",
+    "XN7JStVHojI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-08T20:45:35.724552+00:00",
-      "n": "eldramoor haven in the mist official early access release date trailer vr games showcase 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-08T21:31:00.914790+00:00",
-      "n": "sonic the hedgehog 4 official trailer tomorrow teaser 2027 lee majdoub nick offerman"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-08T21:45:46.327277+00:00",
-      "n": "sonic the hedgehog 4 official imax announcement 2027 ben schwartz kristen bell"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-08T22:55:22.301952+00:00",
-      "n": "back 4 blood 2 leaked ahead of possible the game awards announcement ign daily fix"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-08T23:10:30.827881+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "BANDAI NAMCO Europe",
       "fecha": "2026-12-11T01:10:31.033309+00:00",
       "n": "tales of the abyss reprise announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:15:31.156133+00:00",
+      "n": "ovates of the wheel official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T01:15:31.156133+00:00",
+      "n": "street fighter 6 with tifa world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T01:15:31.156133+00:00",
+      "n": "street fighter 6 tifa lockhart gameplay reveal trailer"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T01:15:31.156133+00:00",
+      "n": "tales of the abyss reprise world premiere trailer from the game awards 2026"
     }
   ]
 }

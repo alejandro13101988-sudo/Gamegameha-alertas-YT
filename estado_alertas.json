@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "MTbDbS-d2b0",
-    "oToTrqfS7ko",
-    "i72YsuPbWPM",
     "RD_TDuj0738",
     "ra04S_JrvwY",
     "AzDmwM79cAA",
@@ -799,7 +796,10 @@
     "qSJwPwjQWUs",
     "DUkkKAyFgOg",
     "20nHyJp64bA",
-    "0GZhZnr3GQQ"
+    "0GZhZnr3GQQ",
+    "sN7pVeuOX70",
+    "xQZlDxKUIdI",
+    "LD-JwIFaghQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-09T19:20:36.728338+00:00",
-      "n": "demi and the fractured dream release date trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-09T19:20:36.728338+00:00",
-      "n": "twin peaks the game reveal trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T19:20:36.728338+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "BANDAI NAMCO Europe",
       "fecha": "2026-12-11T03:35:24.774071+00:00",
       "n": "armored core prisoner s vigil announcement trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T03:40:35.532292+00:00",
+      "n": "the witcher 4 world on the brink the game awards 2026 cinematic trailer"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T03:40:35.532292+00:00",
+      "n": "cyberpunk night city stories reveal trailer with keanu reeves the game awards 2026"
     }
   ]
 }

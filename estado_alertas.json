@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "iK9Y4JNq48s",
-    "7AXiDrvTd7k",
     "Y58woIZNUcM",
     "q5Clgohgi5I",
     "plKjdsLwVDA",
@@ -799,7 +797,9 @@
     "b1KnVnosMNc",
     "6zCWujRE2ZM",
     "d9j4twTiRuk",
-    "3S6p5srEdT8"
+    "3S6p5srEdT8",
+    "PX46P3NoW28",
+    "HTFkfCmkmlI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T16:35:25.534529+00:00",
-      "n": "oh my doug official kickstarter announcement trailer"
-    },
     {
       "canal": "Ubisoft",
       "fecha": "2026-12-09T18:15:35.780346+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-11T03:05:29.855239+00:00",
       "n": "spyro a realm beyond official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-11T03:10:34.240867+00:00",
+      "n": "tomb raider legacy of atlantis story trailer nintendo switch 2"
     }
   ]
 }

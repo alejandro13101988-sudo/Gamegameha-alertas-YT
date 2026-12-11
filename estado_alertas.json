@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "VchD6xhktNY",
-    "3sXNT2zGCqc",
-    "UwEdroF45s8",
     "y8Z3oEYOD-o",
     "aOAChQDIitU",
     "OHCrenHN9oo",
@@ -799,7 +796,10 @@
     "QeLq2FMQGHc",
     "XN7JStVHojI",
     "NDNaw4MeT6Y",
-    "RI3AyDgCBv4"
+    "RI3AyDgCBv4",
+    "zliiYM2fbp0",
+    "zIdRLVyS_FQ",
+    "BC5udCAGjwM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:05:22.876683+00:00",
-      "n": "the rifted skies official early access release window trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:05:22.876683+00:00",
-      "n": "two point hospital mixed reality edition official trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:05:22.876683+00:00",
-      "n": "outlanders vr official launch trailer vr games showcase december 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T00:05:22.876683+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T01:20:35.065783+00:00",
       "n": "the fall of sil myrrha official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:25:24.455687+00:00",
+      "n": "tales of the abyss reprise official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-11T01:25:24.455687+00:00",
+      "n": "nautus official early access release date trailer"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T01:25:24.455687+00:00",
+      "n": "bioshock memento mori official cinematic reveal trailer"
     }
   ]
 }

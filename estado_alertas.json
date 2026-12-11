@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "6H6e47kJgXM",
-    "zmv7KEp3CVI",
-    "dWJRlJ1taYw",
     "AVkhCctmnQQ",
     "PImFgXUVhEg",
     "Z8hKhDfT0uE",
@@ -799,7 +796,10 @@
     "gSL6qnptf6U",
     "_xaVK1t8-iM",
     "t36bOZlA55U",
-    "zspgoJn3j8M"
+    "zspgoJn3j8M",
+    "HP-hCIYw_9M",
+    "D05XrZta04o",
+    "MGRzHWPP10Q"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T02:35:22.765075+00:00",
-      "n": "reg mortus official announcement trailer"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-09T02:45:31.558322+00:00",
-      "n": "day of the devs the game awards digital showcase"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T04:05:26.524467+00:00",
-      "n": "talaka release date trailer ps5 ps4 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-09T09:45:31.430673+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "IGN",
       "fecha": "2026-12-11T02:45:44.334561+00:00",
       "n": "it takes another two official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-11T02:50:30.653075+00:00",
+      "n": "the simpsons hit run announce trailer nintendo switch 2"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:50:30.653075+00:00",
+      "n": "exodus world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:50:30.653075+00:00",
+      "n": "resident evil requiem echoes of spencer reveal trailer the game awards 2026"
     }
   ]
 }

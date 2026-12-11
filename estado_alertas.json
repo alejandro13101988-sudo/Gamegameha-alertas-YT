@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "plKjdsLwVDA",
     "KE_qOdhz24Q",
     "333SVkkqVW8",
     "drMptDgqwBE",
@@ -799,7 +798,8 @@
     "PX46P3NoW28",
     "HTFkfCmkmlI",
     "AMLG6XAFiSM",
-    "kncsbnkQpF0"
+    "kncsbnkQpF0",
+    "sMWsZdv0zbs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T18:35:23.112008+00:00",
-      "n": "wish upon a llama launch trailer ps5 ps4 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T18:35:23.112008+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-11T03:15:33.796651+00:00",
       "n": "sundown official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T03:20:42.992233+00:00",
+      "n": "hitman the standoff with giancarlo esposito world premiere trailer from the game awards 2026"
     }
   ]
 }

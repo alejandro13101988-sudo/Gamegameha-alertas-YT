@@ -1,13 +1,5 @@
 {
   "alertados": [
-    "AVkhCctmnQQ",
-    "PImFgXUVhEg",
-    "Z8hKhDfT0uE",
-    "DCCaUf8m1Dg",
-    "NIAhYV6y1OQ",
-    "XALWJO5Vw00",
-    "Ibs4XqnSmrQ",
-    "OPASlFGPdW0",
     "6lNRNq1KXRA",
     "XNX0pBR7fto",
     "zh2NAtWm1qI",
@@ -799,7 +791,15 @@
     "zspgoJn3j8M",
     "HP-hCIYw_9M",
     "D05XrZta04o",
-    "MGRzHWPP10Q"
+    "MGRzHWPP10Q",
+    "KglbzrTRUMU",
+    "v9GpRlTbhZ0",
+    "2R-XrOcKq6E",
+    "YyH8ehquUZM",
+    "LHFuodAqS1c",
+    "aZV97gH6NQw",
+    "mmkrNqA5XvQ",
+    "Tfd5mp27gc8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,36 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T09:45:31.430673+00:00",
-      "n": "surviving mars relaunched machine utopia release trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T12:10:33.495378+00:00",
-      "n": "xplorite official release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T13:40:34.365360+00:00",
-      "n": "sticker tale heat or cold official announcement trailer"
-    },
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-09T14:20:33.834486+00:00",
-      "n": "pokemon pokopia dazzling decorations launch trailer nintendo switch 2"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T14:40:34.936190+00:00",
-      "n": "nacidos del caos genesis official announcement trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T15:35:31.821548+00:00",
-      "n": "eternal versus official gameplay teaser"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-09T16:10:31.046858+00:00",
@@ -1606,6 +1576,36 @@
       "canal": "GameSpot",
       "fecha": "2026-12-11T02:50:30.653075+00:00",
       "n": "resident evil requiem echoes of spencer reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T02:55:22.997777+00:00",
+      "n": "tomb raider legacy of atlantis story trailer"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:55:22.997777+00:00",
+      "n": "operation nightfall animated short film world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T02:55:22.997777+00:00",
+      "n": "lords of the fallen ii release date gameplay trailer pre order now"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:55:22.997777+00:00",
+      "n": "resident evil fragments reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:55:22.997777+00:00",
+      "n": "guilty gear strive official ragna the bloodedge character gameplay reveal trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T02:55:22.997777+00:00",
+      "n": "guilty gear strive official ragna the bloodedge character reveal trailer the game awards 2026"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "RD_TDuj0738",
-    "ra04S_JrvwY",
     "AzDmwM79cAA",
     "DG5g8wVWmVM",
     "hYTVI1OOBxo",
@@ -799,7 +797,9 @@
     "0GZhZnr3GQQ",
     "sN7pVeuOX70",
     "xQZlDxKUIdI",
-    "LD-JwIFaghQ"
+    "LD-JwIFaghQ",
+    "RckpRbqydTk",
+    "PJ608cQJpVY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T19:20:36.728338+00:00",
-      "n": "victory banner official early access release date trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T19:25:38.311831+00:00",
-      "n": "mr records release date trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T19:50:30.917497+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameSpot",
       "fecha": "2026-12-11T03:40:35.532292+00:00",
       "n": "cyberpunk night city stories reveal trailer with keanu reeves the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T03:45:32.537777+00:00",
+      "n": "armored core prisoner s vigil official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T03:45:32.537777+00:00",
+      "n": "it takes another two world premiere trailer from the game awards 2026"
     }
   ]
 }

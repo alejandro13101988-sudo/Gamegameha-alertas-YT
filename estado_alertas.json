@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "up-FOPspC6Y",
     "sa-g54bFTrE",
     "anr1HYUInrI",
     "xgrO_UfbLWc",
@@ -799,7 +798,8 @@
     "Cvl9X8VTEBI",
     "wtjGNj3tBtg",
     "a4KaCoeoCFs",
-    "PpPrGmCb3ZU"
+    "PpPrGmCb3ZU",
+    "fXD8nFU8IS0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "caterva outsider dreams official demo launch trailer latin american games showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T02:15:34.609053+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T02:30:46.175926+00:00",
       "n": "windblown official 1 0 release date trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T02:35:26.142449+00:00",
+      "n": "clutch official release date trailer the game awards 2026"
     }
   ]
 }

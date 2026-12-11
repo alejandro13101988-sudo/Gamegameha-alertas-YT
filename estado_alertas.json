@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "8Hop4_IX1AU",
-    "K-5Ahs_l1-c",
-    "k8X8Gt5KhKI",
-    "qv2ve1vmULY",
-    "v0ir3sMftyk",
     "CctXLkM2EbU",
     "WjiEzj6HWl0",
     "Ng3mQmiQaLo",
@@ -799,7 +794,12 @@
     "k0Mys7ki55I",
     "uovCuQaV6Xo",
     "9yy3Q15WVZ8",
-    "ZxuloebVrQU"
+    "ZxuloebVrQU",
+    "Fo94o0xvKyw",
+    "ppkweP-Npw0",
+    "7c_Sc8g5XdU",
+    "JLQBjs8Oo5Q",
+    "Jqj1HK3QgJI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,31 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-09T01:55:30.313018+00:00",
-      "n": "lags awards by the latin american games showcase livestream"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-09T02:05:24.188921+00:00",
-      "n": "hyperyuki snowboard syndicate release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T02:05:24.188921+00:00",
-      "n": "to every creature official announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T02:10:35.245819+00:00",
-      "n": "hyperyuki snowboard syndicate gameplay trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T02:10:35.245819+00:00",
-      "n": "signal veil latin american games showcase trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-09T02:10:35.245819+00:00",
@@ -1606,6 +1581,31 @@
       "canal": "GameSpot",
       "fecha": "2026-12-11T02:10:41.863451+00:00",
       "n": "007 first light crown of aleph reveal trailer ft doja cat"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T02:15:34.514755+00:00",
+      "n": "metro 2039 release date trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T02:15:34.514755+00:00",
+      "n": "007 first light official crown of aleph reveal trailer ft doja cat the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:15:34.514755+00:00",
+      "n": "fallout season 3 world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T02:15:34.514755+00:00",
+      "n": "atomic heart the cube official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:15:34.514755+00:00",
+      "n": "007 first light dlc you only live once world premiere trailer from the game awards 2026"
     }
   ]
 }

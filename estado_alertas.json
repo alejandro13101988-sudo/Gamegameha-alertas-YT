@@ -1,16 +1,5 @@
 {
   "alertados": [
-    "TgjuUpj2bRg",
-    "HzV7t48RACM",
-    "ndsF4H9U_r0",
-    "IXERyRw9J-g",
-    "WtbcPHIu6_0",
-    "RSkLqRzxN5s",
-    "82S5ZTYwcbk",
-    "2GRn-Drmm0U",
-    "qBsZBJslWpU",
-    "xdA6sZ8O-NI",
-    "1R7qjEmnBA8",
     "VaepxgmPa2A",
     "KrSTzusxiQ4",
     "paNQiL0qxbg",
@@ -799,7 +788,18 @@
     "YpzZhYxlr84",
     "QE1aox9mc3k",
     "WBnZuLe7pqg",
-    "Deltb6LI0v8"
+    "Deltb6LI0v8",
+    "vLYEbXZ6uz8",
+    "kBgmyV-qTE8",
+    "IkEAOnhZ9lw",
+    "8wZlTOqlbT4",
+    "WdH1hHdycv4",
+    "_mkgLNhCOCo",
+    "93flISR5EWs",
+    "GTzTXs2RWVg",
+    "bsffY9r4g6s",
+    "3mC97RrOtm4",
+    "0F3905Pg-Cs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-10T03:10:33.093261+00:00",
-      "n": "mr records release day trailer xbox"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-10T05:10:33.920727+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-11T04:45:33.646757+00:00",
       "n": "sword fairy the twin blades official announcement trailer the game awards 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-11T04:50:36.931197+00:00",
+      "n": "nakwon last paradise official gameplay beta release date trailer the game awards 2026"
     }
   ]
 }

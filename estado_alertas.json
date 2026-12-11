@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "y8Z3oEYOD-o",
-    "aOAChQDIitU",
     "OHCrenHN9oo",
     "bcwCWXldxak",
     "MOsermqqc5c",
@@ -799,7 +797,9 @@
     "RI3AyDgCBv4",
     "zliiYM2fbp0",
     "zIdRLVyS_FQ",
-    "BC5udCAGjwM"
+    "BC5udCAGjwM",
+    "VkqRvtt_RzA",
+    "z8f_vb_C72I"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:05:22.876683+00:00",
-      "n": "payday aces high official update trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-09T00:10:33.601981+00:00",
-      "n": "latin american games showcase awards 2026"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-09T00:15:31.323299+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameSpot",
       "fecha": "2026-12-11T01:25:24.455687+00:00",
       "n": "bioshock memento mori official cinematic reveal trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:30:45.270146+00:00",
+      "n": "bioshock memento mori official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:30:45.270146+00:00",
+      "n": "bioshock remake official reveal trailer the game awards 2026"
     }
   ]
 }

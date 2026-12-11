@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "M69kuiyffsY",
     "fzFDW_4cqWQ",
     "-wJapkOeArE",
     "GBEawc9drY4",
@@ -799,7 +798,8 @@
     "7e51Dy8hfns",
     "uns9A-IR87Y",
     "btQNDHUZKBY",
-    "N3QvufO4wa4"
+    "N3QvufO4wa4",
+    "3XnN01Ex4ts"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "zero hope official reveal trailer women led games showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-10T01:35:28.094032+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-11T04:20:31.418568+00:00",
       "n": "star wars knights of the old republic remake official announcement trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T04:25:22.563105+00:00",
+      "n": "marvel rivals doctor doom and dracula world premiere trailer from the game awards 2026"
     }
   ]
 }

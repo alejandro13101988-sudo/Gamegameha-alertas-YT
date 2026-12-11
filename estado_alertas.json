@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "ga37x4z-4Vs",
-    "53tfUN3yNJo",
     "Su-e0Hc0DUo",
     "ZXM73vK-7mA",
     "2we11jl4Zi8",
@@ -799,7 +797,9 @@
     "OWIin4mTTvw",
     "-QulL0dZEy0",
     "cfajqH_aCS8",
-    "lt33nfjbdT0"
+    "lt33nfjbdT0",
+    "RDov7M1xG2A",
+    "uEKaz5eKwcQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-10T14:20:37.743895+00:00",
-      "n": "martial law our spring gameplay trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-10T14:35:25.699427+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T05:40:31.677659+00:00",
       "n": "crossfire world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "Capcom USA",
+      "fecha": "2026-12-11T05:45:31.123104+00:00",
+      "n": "next ace attorney project announcement video"
     }
   ]
 }

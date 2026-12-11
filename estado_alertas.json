@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "sa-g54bFTrE",
-    "anr1HYUInrI",
-    "xgrO_UfbLWc",
     "IP0U_LXK0dg",
     "shf7YD565Uo",
     "scW7_ca54X8",
@@ -799,7 +796,10 @@
     "wtjGNj3tBtg",
     "a4KaCoeoCFs",
     "PpPrGmCb3ZU",
-    "fXD8nFU8IS0"
+    "fXD8nFU8IS0",
+    "ZN1YXywbm4U",
+    "y9Fs3AZoDME",
+    "c5oHb1s-aiQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "wartime glory world war 2 official reveal trailer latin american games showcase 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "hayaku island of darkness official demo launch trailer latin american games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T02:15:34.609053+00:00",
-      "n": "cat distribution system purrfect match official reveal trailer latin american games showcase 20"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T02:15:34.609053+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "IGN",
       "fecha": "2026-12-11T02:35:26.142449+00:00",
       "n": "clutch official release date trailer the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T02:40:28.561695+00:00",
+      "n": "the lord of the rings legolas world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:40:28.561695+00:00",
+      "n": "the simpsons hit run official announcement trailer"
+    },
+    {
+      "canal": "Hazelight Studios",
+      "fecha": "2026-12-11T02:40:28.561695+00:00",
+      "n": "it takes another two official teaser trailer"
     }
   ]
 }

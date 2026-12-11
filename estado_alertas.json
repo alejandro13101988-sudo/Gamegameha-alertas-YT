@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "Th9HrFMYe_w",
-    "Wkm2rY2L6uQ",
-    "VUlxa_DPco4",
-    "-JriAJwmLFI",
     "M69kuiyffsY",
     "fzFDW_4cqWQ",
     "-wJapkOeArE",
@@ -799,7 +795,11 @@
     "7XsgArIfnEQ",
     "Y4EFMfI3DG0",
     "CTLBIkXoKCQ",
-    "yHQSz_wNQTQ"
+    "yHQSz_wNQTQ",
+    "7e51Dy8hfns",
+    "uns9A-IR87Y",
+    "btQNDHUZKBY",
+    "N3QvufO4wa4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "ledgerbound console release window trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "winter whiskers official launch trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "splash divers official demo launch trailer women led games showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T01:35:28.094032+00:00",
-      "n": "cat cafe manager 2 big city bliss official early access launch trailer women led games showcase"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-10T01:35:28.094032+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T04:10:32.313464+00:00",
       "n": "until dawn 2 world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "Capcom USA",
+      "fecha": "2026-12-11T04:20:31.418568+00:00",
+      "n": "dead rising wreckoning announcement trailer"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T04:20:31.418568+00:00",
+      "n": "knights of the old republic remake announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T04:20:31.418568+00:00",
+      "n": "dead rising wreckoning official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T04:20:31.418568+00:00",
+      "n": "star wars knights of the old republic remake official announcement trailer the game awards 2026"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "oMENcXBg9-4",
     "YnagwDBHVVI",
     "GqDzHGD4oxo",
     "kI9IT2QJX7A",
@@ -799,7 +798,8 @@
     "5RSIMqkRWpU",
     "NfhV7o7M_VQ",
     "lxMd6R0kKqY",
-    "DEIC4_i4OLk"
+    "DEIC4_i4OLk",
+    "QUEN5JgG3fs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-11T00:55:25.193128+00:00",
-      "n": "veera official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T00:55:25.193128+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Ubisoft",
       "fecha": "2026-12-11T18:15:32.410572+00:00",
       "n": "for honor year 10 season 4 legacy gameplay trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T20:00:55.364284+00:00",
+      "n": "winter resort simulator 3 official release trailer"
     }
   ]
 }

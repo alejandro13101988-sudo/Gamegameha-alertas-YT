@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "ZXM73vK-7mA",
-    "2we11jl4Zi8",
     "LbVcEUSssdI",
     "srZGGEyJQ9Q",
     "GmvEbUPZVSU",
@@ -799,7 +797,9 @@
     "lt33nfjbdT0",
     "RDov7M1xG2A",
     "uEKaz5eKwcQ",
-    "B1LBow_tlFU"
+    "B1LBow_tlFU",
+    "4i2BX_Ze7lY",
+    "JnebQyhcw_c"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-10T15:01:01.794613+00:00",
-      "n": "the land of nod official teaser trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T15:15:38.525372+00:00",
-      "n": "willows a dream of shadows official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-10T16:35:27.901655+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T06:00:59.450560+00:00",
       "n": "injustice 3 world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T06:20:38.135323+00:00",
+      "n": "dawnfire world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T06:20:38.135323+00:00",
+      "n": "ace attorney next chapter world premiere trailer from the game awards 2026"
     }
   ]
 }

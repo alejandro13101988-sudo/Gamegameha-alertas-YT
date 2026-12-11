@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "GmvEbUPZVSU",
     "vv4sUOHUiOU",
     "5WSupQSRa5E",
     "6v8KweH4smk",
@@ -799,7 +798,8 @@
     "4i2BX_Ze7lY",
     "JnebQyhcw_c",
     "90ARzEZc1dE",
-    "11Y81Wm1efk"
+    "11Y81Wm1efk",
+    "S2vLc--xeOM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T16:35:27.901655+00:00",
-      "n": "tainted official announcemetn trailer"
-    },
     {
       "canal": "Ubisoft",
       "fecha": "2026-12-10T17:15:32.447925+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T06:20:38.135323+00:00",
       "n": "ace attorney next chapter world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T08:00:58.348326+00:00",
+      "n": "everything announced at the game awards 2026"
     }
   ]
 }

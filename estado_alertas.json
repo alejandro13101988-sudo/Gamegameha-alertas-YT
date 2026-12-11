@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "1OnqW0Q41Zg",
-    "2ohfoM2k4dI",
-    "jK6gZA2cK7A",
-    "I8cuNC5sCMU",
     "5X68Bw2KjIw",
     "31HGyL6vKcs",
     "gHTTjrsHdkg",
@@ -799,7 +795,11 @@
     "G0b77EXmr_o",
     "E08lqYGCLrQ",
     "IFjCYuEiq0I",
-    "1NoR_4voQJo"
+    "1NoR_4voQJo",
+    "qZuKlmlkROI",
+    "_-pstf9uupk",
+    "FRbh6q1oMfY",
+    "PgDmVSz0EUg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-10T08:05:24.184700+00:00",
-      "n": "schedule i xbox trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-10T10:45:31.029150+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-11T05:10:33.225532+00:00",
       "n": "forza horizon 6 racer s paradise expansion release date trailer the game awards 2026"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-11T05:15:33.207499+00:00",
+      "n": "the duskbloods nintendo switch 2 the game awards 2026 trailer"
     }
   ]
 }

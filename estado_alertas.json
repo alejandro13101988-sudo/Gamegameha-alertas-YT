@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "J2gT7_jI4s4",
-    "GByr1iCu1_Y",
     "CQXQKrPuH2w",
     "TaAUEl4Q1bE",
     "ICcRAYZZhmU",
@@ -799,7 +797,9 @@
     "eIuuopQgC9U",
     "ep9S983_0yk",
     "_1V5KWylgHY",
-    "E_iku4tMmro"
+    "E_iku4tMmro",
+    "OmXSPIYTqvE",
+    "nrIYwjo7lvs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:50:31.919795+00:00",
-      "n": "loony laps official launch trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-09T00:50:31.919795+00:00",
-      "n": "astral echelons official launch trailer vr games showcase december 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-09T00:50:31.919795+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameSpot",
       "fecha": "2026-12-11T01:45:31.541971+00:00",
       "n": "dead rising wreckoning official reveal trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:55:21.531967+00:00",
+      "n": "final fantasy 7 revelation official battle for the planet gameplay trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:55:21.531967+00:00",
+      "n": "project sanguis official announcement teaser trailer the game awards 2026"
     }
   ]
 }

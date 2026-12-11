@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "jGd0GJnWYPU",
-    "PQQDar9go9g",
-    "D9STbTQ8QMI",
     "7QU8CZiTe5o",
     "NrPa_U1wtQQ",
     "u7u9yRu1Z1Q",
@@ -799,7 +796,10 @@
     "b38NiSW_eRQ",
     "Agg2E-kBqqs",
     "j57hNzOItYE",
-    "oMlqYB-AEZ4"
+    "oMlqYB-AEZ4",
+    "EF2UR_b4-dI",
+    "1pM1-WsXtVs",
+    "5XSC_rLvjHM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-09T23:10:35.854716+00:00",
-      "n": "disney dreamlight valley ohana holidays update trailer nintendo switch 2"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-10T00:05:31.016679+00:00",
-      "n": "women led games showcase"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-10T00:40:33.092591+00:00",
-      "n": "kohana the northern cry official announcement trailer"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-10T01:00:58.121836+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T04:01:02.688789+00:00",
       "n": "warrants a ready or not story world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T04:05:25.734959+00:00",
+      "n": "persona 30th anniversary musical performance with persona 6 teaser the game awards 2026"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T04:05:25.734959+00:00",
+      "n": "forza horizon 6 racers paradise official expansion reveal trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T04:05:25.734959+00:00",
+      "n": "judas trailer 3 friend or foe"
     }
   ]
 }

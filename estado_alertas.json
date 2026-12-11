@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "7EeXShDowmA",
-    "8osfH4KnS-w",
     "ueEqvslR-CE",
     "1nsHQRPBpyw",
     "TnXTLhRSQqc",
@@ -799,7 +797,9 @@
     "TmbfUPWsHhk",
     "8vbMKBXVxpw",
     "K3yeoeqedbk",
-    "_Oam2gtRydQ"
+    "_Oam2gtRydQ",
+    "Jou131tVLpM",
+    "SdWTV-27gCs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Bethesda Softworks",
-      "fecha": "2026-12-10T22:55:30.738524+00:00",
-      "n": "id software founders panel official quakecon 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-10T23:20:42.992052+00:00",
-      "n": "the steam guardian official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-11T00:05:27.874626+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T14:40:32.632437+00:00",
       "n": "shrimperman official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-11T15:15:37.462227+00:00",
+      "n": "demi and the fractured dream official release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-11T15:15:37.462227+00:00",
+      "n": "stellar freight endless horizon official release date trailer"
     }
   ]
 }

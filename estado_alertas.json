@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "hYTVI1OOBxo",
-    "sGHIhod3EZQ",
-    "Ga7VMwMl_UA",
-    "7TD5xkEPtMY",
-    "XjrqUSaRIoI",
     "jGd0GJnWYPU",
     "PQQDar9go9g",
     "D9STbTQ8QMI",
@@ -799,7 +794,12 @@
     "RckpRbqydTk",
     "PJ608cQJpVY",
     "Z4-Pyoz8RT4",
-    "AyXkIBqgcNc"
+    "AyXkIBqgcNc",
+    "ymPpmX33zuk",
+    "b38NiSW_eRQ",
+    "Agg2E-kBqqs",
+    "j57hNzOItYE",
+    "oMlqYB-AEZ4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,31 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T19:55:25.770735+00:00",
-      "n": "hoot official announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T20:05:25.349597+00:00",
-      "n": "twin peaks the game announcement trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-09T20:05:25.349597+00:00",
-      "n": "salt and sacrilege announcement trailer ps5 games"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T20:10:35.429958+00:00",
-      "n": "twin peaks the game official announcement trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T20:20:34.197719+00:00",
-      "n": "dogs vs robots official announcement trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-09T23:10:35.854716+00:00",
@@ -1606,6 +1581,31 @@
       "canal": "IGN",
       "fecha": "2026-12-11T03:50:32.931618+00:00",
       "n": "dawnfire official announcement trailer the game awards 2026"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T04:01:02.688789+00:00",
+      "n": "dawnfire announce trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T04:01:02.688789+00:00",
+      "n": "warframe official tau launch trailer available now"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T04:01:02.688789+00:00",
+      "n": "lost order world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T04:01:02.688789+00:00",
+      "n": "back 4 blood 2 world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "thegameawards",
+      "fecha": "2026-12-11T04:01:02.688789+00:00",
+      "n": "warrants a ready or not story world premiere trailer from the game awards 2026"
     }
   ]
 }

@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "OffAl9HGkWY",
-    "ykjNhM5tR4I",
-    "fbEMPormW84",
-    "QNSFXxq1_GQ",
     "2a9LBDFxqbQ",
     "SJ7nCnCAUco",
     "o94rhbNpCjo",
@@ -799,7 +795,11 @@
     "ukqihTOAn8w",
     "vbP4Ld-NfJw",
     "zx_3xRTTJEI",
-    "Aw3-z7VISD0"
+    "Aw3-z7VISD0",
+    "NiEYtsU1BQo",
+    "Eq8RHfFwtSA",
+    "a-E31yadp24",
+    "rcee5GEVL7g"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-08T20:40:31.232546+00:00",
-      "n": "meteora official ps vr2 trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-08T20:40:31.232546+00:00",
-      "n": "exd extra dimensional official ps vr2 trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-08T20:40:31.232546+00:00",
-      "n": "already dead official release window trailer vr games showcase december 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-08T20:45:35.724552+00:00",
-      "n": "stained blade official trailer vr games showcase december 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-08T20:45:35.724552+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T01:00:57.136687+00:00",
       "n": "ovates of the wheel world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:10:31.033309+00:00",
+      "n": "the fall of sil myrrha official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-11T01:10:31.033309+00:00",
+      "n": "veera official reveal trailer the game awards 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-11T01:10:31.033309+00:00",
+      "n": "c2135 kill god 17 official announcement trailer"
+    },
+    {
+      "canal": "BANDAI NAMCO Europe",
+      "fecha": "2026-12-11T01:10:31.033309+00:00",
+      "n": "tales of the abyss reprise announcement trailer"
     }
   ]
 }

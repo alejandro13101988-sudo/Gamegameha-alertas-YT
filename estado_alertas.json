@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "WFShBMl4Bu8",
-    "PzmJo8iwCXE",
-    "dYi6AXrHxSg",
-    "VOku0OQbyPE",
     "8Hop4_IX1AU",
     "K-5Ahs_l1-c",
     "k8X8Gt5KhKI",
@@ -799,7 +795,11 @@
     "PelSVv6bUNw",
     "l_HJrT2ZUMM",
     "1QWTtN3F8eI",
-    "K8rLdRm3n2o"
+    "K8rLdRm3n2o",
+    "k0Mys7ki55I",
+    "uovCuQaV6Xo",
+    "9yy3Q15WVZ8",
+    "ZxuloebVrQU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-09T01:01:00.540018+00:00",
-      "n": "minami lane nintendo switch 2 edition launch trailer"
-    },
-    {
-      "canal": "Raw Fury",
-      "fecha": "2026-12-09T01:15:30.215920+00:00",
-      "n": "llamalandia partnership announcement trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T01:25:22.087278+00:00",
-      "n": "gunny ascend official release date trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-09T01:45:31.454078+00:00",
-      "n": "delivery hell official announcement trailer"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-09T01:55:30.313018+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "thegameawards",
       "fecha": "2026-12-11T02:05:22.854277+00:00",
       "n": "lufona lior s nocturne world premiere trailer from the game awards 2026"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:10:41.863451+00:00",
+      "n": "project sanguis official cinematic teaser trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T02:10:41.863451+00:00",
+      "n": "lufona lior s nocturne reveal trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-11T02:10:41.863451+00:00",
+      "n": "metro 2039 the game awards trailer"
+    },
+    {
+      "canal": "GameSpot",
+      "fecha": "2026-12-11T02:10:41.863451+00:00",
+      "n": "007 first light crown of aleph reveal trailer ft doja cat"
     }
   ]
 }

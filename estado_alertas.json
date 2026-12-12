@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "PdKVqgMl41c",
-    "2ZiSc_HJL0A",
     "M5blOibanDs",
     "pdfxAkUycco",
     "95CVCd0rD7o",
@@ -799,7 +797,9 @@
     "EMy3_dPvKus",
     "RZ3QhFM5IEI",
     "A2irdPhMUxQ",
-    "aiCXIZ5u-2o"
+    "aiCXIZ5u-2o",
+    "Le08fnjYVL8",
+    "Vye02tb2WiY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T01:30:45.270146+00:00",
-      "n": "bioshock memento mori official reveal trailer the game awards 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T01:30:45.270146+00:00",
-      "n": "bioshock remake official reveal trailer the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T01:35:29.978112+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "XBOX",
       "fecha": "2026-12-12T19:10:29.679358+00:00",
       "n": "halo campaign evolved firefight update trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:30:56.871810+00:00",
+      "n": "sportvida foodimals official trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:30:56.871810+00:00",
+      "n": "glyphdrome official early access launch trailer upload vr showcase 2026"
     }
   ]
 }

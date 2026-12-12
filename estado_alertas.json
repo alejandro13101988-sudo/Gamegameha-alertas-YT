@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "M5blOibanDs",
-    "pdfxAkUycco",
-    "95CVCd0rD7o",
     "doPsFKKu63Q",
     "_n7VMP7gzGM",
     "e3wIMPAj-oM",
@@ -799,7 +796,10 @@
     "A2irdPhMUxQ",
     "aiCXIZ5u-2o",
     "Le08fnjYVL8",
-    "Vye02tb2WiY"
+    "Vye02tb2WiY",
+    "A80CBd8iJjo",
+    "3IFqOfa-A3o",
+    "BcqxPGaFyUw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T01:35:29.978112+00:00",
-      "n": "bioshock memento mori world premiere trailer from the game awards 2026"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T01:35:29.978112+00:00",
-      "n": "bioshock remake world premiere trailer from the game awards 2026"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T01:35:29.978112+00:00",
-      "n": "bioshock official announce trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T01:35:29.978112+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:30:56.871810+00:00",
       "n": "glyphdrome official early access launch trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:40:35.138404+00:00",
+      "n": "stabby stabby loot loot official trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:40:35.138404+00:00",
+      "n": "swarmwake official gameplay trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:40:35.138404+00:00",
+      "n": "defender of the wall official early access release window trailer upload vr showcase 2026"
     }
   ]
 }

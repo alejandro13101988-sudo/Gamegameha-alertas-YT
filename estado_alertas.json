@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "H6Lj23bimEw",
     "6Z2QsWbzAeM",
     "HoEKQfZiYY0",
     "VO7LQFbnfG4",
@@ -799,7 +798,8 @@
     "BcqxPGaFyUw",
     "cmzARq74WZA",
     "_3YvJ6voAnw",
-    "hJ8MdUB3CBE"
+    "hJ8MdUB3CBE",
+    "Tr7BfkJIKdo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T01:45:31.541971+00:00",
-      "n": "dead rising wreckoning official reveal trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T01:55:21.531967+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:45:28.507018+00:00",
       "n": "the moon looks in official gameplay trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:50:29.378169+00:00",
+      "n": "tiny death match official gameplay trailer upload vr showcase 2026"
     }
   ]
 }

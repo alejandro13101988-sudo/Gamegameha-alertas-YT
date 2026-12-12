@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "doPsFKKu63Q",
-    "_n7VMP7gzGM",
-    "e3wIMPAj-oM",
     "H6Lj23bimEw",
     "6Z2QsWbzAeM",
     "HoEKQfZiYY0",
@@ -799,7 +796,10 @@
     "Vye02tb2WiY",
     "A80CBd8iJjo",
     "3IFqOfa-A3o",
-    "BcqxPGaFyUw"
+    "BcqxPGaFyUw",
+    "cmzARq74WZA",
+    "_3YvJ6voAnw",
+    "hJ8MdUB3CBE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T01:35:29.978112+00:00",
-      "n": "witchfire official version 1 0 release date trailer the game awards 2026"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T01:45:31.541971+00:00",
-      "n": "the witcher iv world premiere trailer with lady gaga from the game awards 2026"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T01:45:31.541971+00:00",
-      "n": "dead rising wreckoning world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-11T01:45:31.541971+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:40:35.138404+00:00",
       "n": "defender of the wall official early access release window trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:45:28.507018+00:00",
+      "n": "git in the pit official trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:45:28.507018+00:00",
+      "n": "vibe punch official pc vr release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T21:45:28.507018+00:00",
+      "n": "the moon looks in official gameplay trailer upload vr showcase 2026"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "DSRanlkH38Y",
-    "Wru4y9sMvuY",
     "0WyL5nwqwBA",
     "C3ryf8Rj6sU",
     "Iw93ulPnPyY",
@@ -799,7 +797,9 @@
     "T4Fh6bnPTuQ",
     "GPMuxakXq8U",
     "aIUBZ6_AIZA",
-    "Gkdo_qZYmm4"
+    "Gkdo_qZYmm4",
+    "9fHbFatvRMg",
+    "tHUQIaPKR6g"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T01:15:31.156133+00:00",
-      "n": "street fighter 6 tifa lockhart gameplay reveal trailer"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T01:15:31.156133+00:00",
-      "n": "tales of the abyss reprise world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T01:20:35.065783+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "PlayStation",
       "fecha": "2026-12-12T11:55:33.353968+00:00",
       "n": "digimon story time stranger a heros eternal legacy story trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-12T14:50:28.473824+00:00",
+      "n": "korzet official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-12T14:50:28.473824+00:00",
+      "n": "battlefield commander wwii official 1 0 release date trailer"
     }
   ]
 }

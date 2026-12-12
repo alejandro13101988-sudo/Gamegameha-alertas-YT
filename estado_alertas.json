@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "0WyL5nwqwBA",
     "C3ryf8Rj6sU",
     "Iw93ulPnPyY",
     "1U75i2EhN-g",
@@ -799,7 +798,8 @@
     "aIUBZ6_AIZA",
     "Gkdo_qZYmm4",
     "9fHbFatvRMg",
-    "tHUQIaPKR6g"
+    "tHUQIaPKR6g",
+    "EMy3_dPvKus"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-11T01:20:35.065783+00:00",
-      "n": "the fall of sil myrrha official announcement trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T01:25:24.455687+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-12T14:50:28.473824+00:00",
       "n": "battlefield commander wwii official 1 0 release date trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-12T15:10:32.341119+00:00",
+      "n": "fortnite x sony pictures animation winterfest 2026 cinematic trailer ps5 ps4 games"
     }
   ]
 }

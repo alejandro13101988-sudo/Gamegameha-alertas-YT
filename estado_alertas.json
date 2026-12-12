@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "X1m1fXfx77w",
-    "v6AAhk2qghQ",
     "A3T7KInyP58",
     "KK8OaCDAdtY",
     "Sjt-XGIfK1o",
@@ -799,7 +797,9 @@
     "RNl0A67cHFE",
     "S0mlne-UrXA",
     "RUpduLmaoUM",
-    "IINZomy8vGc"
+    "IINZomy8vGc",
+    "HUqp8PSGCBA",
+    "0tO4bfGMvAM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "スクウェア・エニックス",
-      "fecha": "2026-12-11T02:05:22.854277+00:00",
-      "n": "final fantasy vii revelation4th"
-    },
-    {
-      "canal": "スクウェア・エニックス",
-      "fecha": "2026-12-11T02:05:22.854277+00:00",
-      "n": "kingdom hearts iv tga 2026"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-11T02:05:22.854277+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:55:24.027500+00:00",
       "n": "claimbreakers sector zero official release window trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T22:00:56.766689+00:00",
+      "n": "axiomatik official gameplay trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-12T22:00:56.766689+00:00",
+      "n": "ancient dungeon official whispering rooms update trailer upload vr showcase 2026"
     }
   ]
 }

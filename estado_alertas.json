@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "C3ryf8Rj6sU",
     "Iw93ulPnPyY",
     "1U75i2EhN-g",
     "PdKVqgMl41c",
@@ -799,7 +798,8 @@
     "Gkdo_qZYmm4",
     "9fHbFatvRMg",
     "tHUQIaPKR6g",
-    "EMy3_dPvKus"
+    "EMy3_dPvKus",
+    "RZ3QhFM5IEI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T01:25:24.455687+00:00",
-      "n": "tales of the abyss reprise official reveal trailer the game awards 2026"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T01:25:24.455687+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-12T15:10:32.341119+00:00",
       "n": "fortnite x sony pictures animation winterfest 2026 cinematic trailer ps5 ps4 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-12T16:25:24.509566+00:00",
+      "n": "harry potter cast reveals surprising changes between the movies"
     }
   ]
 }

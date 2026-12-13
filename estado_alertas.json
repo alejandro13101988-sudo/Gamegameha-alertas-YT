@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "A3T7KInyP58",
     "KK8OaCDAdtY",
     "Sjt-XGIfK1o",
     "4k67XYOuzPw",
@@ -799,7 +798,8 @@
     "RUpduLmaoUM",
     "IINZomy8vGc",
     "HUqp8PSGCBA",
-    "0tO4bfGMvAM"
+    "0tO4bfGMvAM",
+    "MQ9kmfMOGSw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T02:05:22.854277+00:00",
-      "n": "final fantasy vii revelation battle for the planet trailer"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T02:05:22.854277+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-12T22:00:56.766689+00:00",
       "n": "ancient dungeon official whispering rooms update trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-13T01:45:34.315350+00:00",
+      "n": "mario kart world fall cup 2026 12 12 2026"
     }
   ]
 }

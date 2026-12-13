@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "wVaSFYLMjU0",
     "DutlMItHaoM",
     "WOCA2A8C854",
     "HYKuWVzcNL8",
@@ -799,7 +798,8 @@
     "TCDsXB7yC_U",
     "9LxwxXrBYjc",
     "oxnvGYttp8k",
-    "moFeyeuuW2I"
+    "moFeyeuuW2I",
+    "h2U_7PPi6h0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T02:55:22.997777+00:00",
-      "n": "operation nightfall animated short film world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-11T02:55:22.997777+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:30:46.352146+00:00",
       "n": "havenfall isles official early access release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:35:27.155945+00:00",
+      "n": "evil dead welcome home official reveal trailer upload vr showcase 2026"
     }
   ]
 }

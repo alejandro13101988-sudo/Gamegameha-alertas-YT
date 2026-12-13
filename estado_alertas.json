@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "1FJPxlBjuRc",
-    "dvolNhsvjiA",
-    "SlRc73Vz2yk",
-    "gyjiqBF3gFE",
     "s27BdustriU",
     "5KkxT3XFgTU",
     "AvFrN5-alXU",
@@ -799,7 +795,11 @@
     "ZwvaG9KnYo4",
     "03GHZB_MJzo",
     "lhEnhOl0xuA",
-    "Fz-hzwZaSto"
+    "Fz-hzwZaSto",
+    "Ku3FsjZRqY0",
+    "grmHeb8dnI8",
+    "QrAzEWc4-SY",
+    "GD7FwhsCtbw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,26 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-11T02:30:46.175926+00:00",
-      "n": "windblown official 1 0 release date trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T02:35:26.142449+00:00",
-      "n": "clutch official release date trailer the game awards 2026"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T02:40:28.561695+00:00",
-      "n": "the lord of the rings legolas world premiere trailer from the game awards 2026"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T02:40:28.561695+00:00",
-      "n": "the simpsons hit run official announcement trailer"
-    },
     {
       "canal": "Hazelight Studios",
       "fecha": "2026-12-11T02:40:28.561695+00:00",
@@ -1606,6 +1586,26 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-13T17:05:22.421076+00:00",
       "n": "tairum official gameplay teaser"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:20:30.488760+00:00",
+      "n": "sugarfront official release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:20:30.488760+00:00",
+      "n": "adrian s quest official steamvr ps vr2 gameplay trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:20:30.488760+00:00",
+      "n": "barely a detective official early access release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:20:30.488760+00:00",
+      "n": "robot combat official beta announcement trailer upload vr showcase 2026"
     }
   ]
 }

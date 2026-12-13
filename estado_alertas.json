@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "luuLrd-soNA",
-    "1WLUWZ2jGcA",
-    "QfFibnvTt2c",
-    "DJPpH4NQzBM",
-    "L1xtxXf9HGE",
     "XjBoue-uCi0",
     "aMbJBdLeopw",
     "o0PrjF7u8ow",
@@ -799,7 +794,12 @@
     "0gSCm6VRSBg",
     "TQbOfVvo2mc",
     "KnlGw9-Ce9Y",
-    "59Hku-QJ18g"
+    "59Hku-QJ18g",
+    "uMnJYs8_Qvc",
+    "TWFjxvU4VP4",
+    "sKZnJhd_8ck",
+    "2P4XW-8Ldww",
+    "GjJixzucg0o"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,31 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T02:10:41.863451+00:00",
-      "n": "metro 2039 the game awards trailer"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T02:10:41.863451+00:00",
-      "n": "007 first light crown of aleph reveal trailer ft doja cat"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T02:15:34.514755+00:00",
-      "n": "metro 2039 release date trailer the game awards 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T02:15:34.514755+00:00",
-      "n": "007 first light official crown of aleph reveal trailer ft doja cat the game awards 2026"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T02:15:34.514755+00:00",
-      "n": "fallout season 3 world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T02:15:34.514755+00:00",
@@ -1606,6 +1581,31 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-13T14:45:32.836374+00:00",
       "n": "flyon rc official release window trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:20:31.618739+00:00",
+      "n": "big bad monkey official launch trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:20:31.618739+00:00",
+      "n": "brushhammer miniature painter official pcvr release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:20:31.618739+00:00",
+      "n": "living room survivor official trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:20:31.618739+00:00",
+      "n": "volleyball vr golden hour update official trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:20:31.618739+00:00",
+      "n": "charlie bravo sos official trailer upload vr showcase 2026"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "KK8OaCDAdtY",
-    "Sjt-XGIfK1o",
     "4k67XYOuzPw",
     "ON9DHoFEDqw",
     "NTv3SR1VTDk",
@@ -799,7 +797,9 @@
     "IINZomy8vGc",
     "HUqp8PSGCBA",
     "0tO4bfGMvAM",
-    "MQ9kmfMOGSw"
+    "MQ9kmfMOGSw",
+    "ENaQ1RMxqSE",
+    "8GOhhM6u-kI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T02:05:22.854277+00:00",
-      "n": "kingdom hearts iv world premiere trailer from the game awards 2026"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T02:05:22.854277+00:00",
-      "n": "project sanguis world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T02:05:22.854277+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-13T01:45:34.315350+00:00",
       "n": "mario kart world fall cup 2026 12 12 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T14:30:46.585339+00:00",
+      "n": "cloverpit vr official announcement trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T14:30:46.585339+00:00",
+      "n": "gimbaphouse vr official full release trailer upload vr showcase 2026"
     }
   ]
 }

@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "4k67XYOuzPw",
-    "ON9DHoFEDqw",
-    "NTv3SR1VTDk",
     "YaaoIqGgQHU",
     "luuLrd-soNA",
     "1WLUWZ2jGcA",
@@ -799,7 +796,10 @@
     "0tO4bfGMvAM",
     "MQ9kmfMOGSw",
     "ENaQ1RMxqSE",
-    "8GOhhM6u-kI"
+    "8GOhhM6u-kI",
+    "0gSCm6VRSBg",
+    "TQbOfVvo2mc",
+    "KnlGw9-Ce9Y"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T02:05:22.854277+00:00",
-      "n": "lufona lior s nocturne world premiere trailer from the game awards 2026"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T02:10:41.863451+00:00",
-      "n": "project sanguis official cinematic teaser trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T02:10:41.863451+00:00",
-      "n": "lufona lior s nocturne reveal trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-11T02:10:41.863451+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-13T14:30:46.585339+00:00",
       "n": "gimbaphouse vr official full release trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T14:45:32.836374+00:00",
+      "n": "pest control vr official trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T14:45:32.836374+00:00",
+      "n": "hang ten canyon official launch trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T14:45:32.836374+00:00",
+      "n": "flyon rc official release window trailer upload vr showcase 2026"
     }
   ]
 }

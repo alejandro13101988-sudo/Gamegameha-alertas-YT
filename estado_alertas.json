@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "o0PrjF7u8ow",
-    "CH_q0NyWChY",
-    "hrH9B7KWvWc",
-    "_U4reKPnwdc",
-    "MGW7E5HbXmA",
     "72VUxwQZKc4",
     "RYoEk21DgBY",
     "1FJPxlBjuRc",
@@ -799,7 +794,12 @@
     "2P4XW-8Ldww",
     "GjJixzucg0o",
     "2jvMzMB46_Q",
-    "CXq9wFALJVI"
+    "CXq9wFALJVI",
+    "75gmtL1RZ-k",
+    "lq59ZjLTpUE",
+    "FSj2a3C-Oss",
+    "ZwvaG9KnYo4",
+    "03GHZB_MJzo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,31 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T02:20:32.890949+00:00",
-      "n": "the duskbloods release date trailer the game awards 2026"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T02:20:32.890949+00:00",
-      "n": "clutch release date reveal trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T02:30:46.175926+00:00",
-      "n": "bioshock official announce trailer the game awards 2026"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T02:30:46.175926+00:00",
-      "n": "exodus who lives forever the game awards trailer"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T02:30:46.175926+00:00",
-      "n": "the duskbloods world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-11T02:30:46.175926+00:00",
@@ -1606,6 +1581,31 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-13T15:30:47.216710+00:00",
       "n": "dream hackers vr official gameplay trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:35:32.810580+00:00",
+      "n": "ronin 1999 official announcement trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:35:32.810580+00:00",
+      "n": "finger dash official release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-13T15:35:32.810580+00:00",
+      "n": "epiphora official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:35:32.810580+00:00",
+      "n": "grind xr official trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T15:35:32.810580+00:00",
+      "n": "padel 01 official announcement trailer upload vr showcase 2026"
     }
   ]
 }

@@ -1,13 +1,5 @@
 {
   "alertados": [
-    "s27BdustriU",
-    "5KkxT3XFgTU",
-    "AvFrN5-alXU",
-    "lC55dvQM_24",
-    "GKc4gKBiFVI",
-    "iC5lxpj5w_E",
-    "mTICu3F55-4",
-    "AiWkCJMvTwY",
     "wVaSFYLMjU0",
     "DutlMItHaoM",
     "WOCA2A8C854",
@@ -799,7 +791,15 @@
     "Ku3FsjZRqY0",
     "grmHeb8dnI8",
     "QrAzEWc4-SY",
-    "GD7FwhsCtbw"
+    "GD7FwhsCtbw",
+    "eXUS-drlFlw",
+    "6AJ5-aycVgU",
+    "l2jAp4kCauE",
+    "eDbyesX2N5Q",
+    "TCDsXB7yC_U",
+    "9LxwxXrBYjc",
+    "oxnvGYttp8k",
+    "moFeyeuuW2I"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,46 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Hazelight Studios",
-      "fecha": "2026-12-11T02:40:28.561695+00:00",
-      "n": "it takes another two official teaser trailer"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T02:45:44.334561+00:00",
-      "n": "the simpsons hit run official announcement trailer the game awards 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T02:45:44.334561+00:00",
-      "n": "fallout official season 3 announcement teaser the game awards 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T02:45:44.334561+00:00",
-      "n": "it takes another two official reveal trailer the game awards 2026"
-    },
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-11T02:50:30.653075+00:00",
-      "n": "the simpsons hit run announce trailer nintendo switch 2"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T02:50:30.653075+00:00",
-      "n": "exodus world premiere trailer from the game awards 2026"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T02:50:30.653075+00:00",
-      "n": "resident evil requiem echoes of spencer reveal trailer the game awards 2026"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T02:55:22.997777+00:00",
-      "n": "tomb raider legacy of atlantis story trailer"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T02:55:22.997777+00:00",
@@ -1606,6 +1566,46 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:20:30.488760+00:00",
       "n": "robot combat official beta announcement trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:30:46.352146+00:00",
+      "n": "iron command official demo release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:30:46.352146+00:00",
+      "n": "trench zero official early access release window trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:30:46.352146+00:00",
+      "n": "long trip official gameplay story trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:30:46.352146+00:00",
+      "n": "idle hero drummer official gameplay trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:30:46.352146+00:00",
+      "n": "audion official release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:30:46.352146+00:00",
+      "n": "blooming conductor official early access launch trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:30:46.352146+00:00",
+      "n": "orbital code 2044 official gameplay trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-13T20:30:46.352146+00:00",
+      "n": "havenfall isles official early access release date trailer upload vr showcase 2026"
     }
   ]
 }

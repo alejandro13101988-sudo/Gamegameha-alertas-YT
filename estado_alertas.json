@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "3A3tqIuRjKo",
     "eifr9DVQKnc",
     "cDqKYo8_Lj4",
     "EvEz0uffSYE",
@@ -799,7 +798,8 @@
     "EHatUuqKewk",
     "iGXOvzJ_lPg",
     "4Xhq-KgYxMA",
-    "8nmi57pga7k"
+    "8nmi57pga7k",
+    "WqKsiv_kCbI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T03:40:35.532292+00:00",
-      "n": "cyberpunk night city stories reveal trailer with keanu reeves the game awards 2026"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T03:45:32.537777+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-14T18:10:33.902134+00:00",
       "n": "frostpunk 2 the surge launch trailer ps5 games"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-14T19:55:23.168915+00:00",
+      "n": "sword hero official teaser trailer"
     }
   ]
 }

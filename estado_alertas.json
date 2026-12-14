@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "aQve3I79ctk",
     "qAu74wCr5zY",
     "ywZ4gHOa9dE",
     "6EVFES58Ua8",
@@ -799,7 +798,8 @@
     "ugUJaPYljV4",
     "z_6tpW40A70",
     "Ar-5pqE0EBA",
-    "sM7fukk-DYA"
+    "sM7fukk-DYA",
+    "HzIMwM8nJBw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T03:05:29.855239+00:00",
-      "n": "spyro a realm beyond gameplay reveal trailer"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-11T03:05:29.855239+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-14T14:10:33.218382+00:00",
       "n": "crave official kickstarter teaser trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-14T14:15:35.174933+00:00",
+      "n": "dome keeper launch trailer ps5 games"
     }
   ]
 }

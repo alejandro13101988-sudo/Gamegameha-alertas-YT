@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "ryRx7Z-BrI0",
     "A8x9jLl0RjE",
     "nn0w_PSoEe4",
     "VoE_YytiVyQ",
@@ -799,7 +798,8 @@
     "lxo_Woan0Ss",
     "Mq3eVVTOVnE",
     "ueYDBKHQXx4",
-    "S8FsZI-t3Kk"
+    "S8FsZI-t3Kk",
+    "P2iuSnft8jA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T03:20:42.992233+00:00",
-      "n": "hitman the standoff with giancarlo esposito world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T03:35:24.774071+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-14T16:15:34.358076+00:00",
       "n": "discovery of magic official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-14T16:35:32.684475+00:00",
+      "n": "send in the clown official character reveal trailer"
     }
   ]
 }

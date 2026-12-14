@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "nP7ED9j3z6U",
     "F5ihhYdVuzc",
     "aQve3I79ctk",
     "qAu74wCr5zY",
@@ -799,7 +798,8 @@
     "-RTp3hM5XrA",
     "F_QdNkUN4YY",
     "ugUJaPYljV4",
-    "z_6tpW40A70"
+    "z_6tpW40A70",
+    "Ar-5pqE0EBA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T02:55:22.997777+00:00",
-      "n": "guilty gear strive official ragna the bloodedge character reveal trailer the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T03:05:29.855239+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-13T23:01:07.395382+00:00",
       "n": "baseball rivals official release date trailer upload vr showcase 2026"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-14T12:05:32.660196+00:00",
+      "n": "grave odds official announcement trailer"
     }
   ]
 }

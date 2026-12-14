@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "_5j9BcCcgsw",
     "RHsjXH-GbU4",
     "o-kJYQMwKKA",
     "rFhYLd_fWM8",
@@ -799,7 +798,8 @@
     "WqKsiv_kCbI",
     "xD8fqsy8718",
     "DZQpn1irTkY",
-    "QQZ_dX5oFe4"
+    "QQZ_dX5oFe4",
+    "enJWcnKgIgk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T03:50:32.931618+00:00",
-      "n": "dawnfire official announcement trailer the game awards 2026"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-11T04:01:02.688789+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-14T21:05:23.696782+00:00",
       "n": "titanic escape simulator launch trailer ps5 games"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-14T21:20:29.374805+00:00",
+      "n": "pro football dynasty official early access release date trailer"
     }
   ]
 }

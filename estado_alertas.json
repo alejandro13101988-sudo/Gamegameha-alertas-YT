@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "eifr9DVQKnc",
     "cDqKYo8_Lj4",
     "EvEz0uffSYE",
     "_5j9BcCcgsw",
@@ -799,7 +798,8 @@
     "iGXOvzJ_lPg",
     "4Xhq-KgYxMA",
     "8nmi57pga7k",
-    "WqKsiv_kCbI"
+    "WqKsiv_kCbI",
+    "xD8fqsy8718"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T03:45:32.537777+00:00",
-      "n": "armored core prisoner s vigil official reveal trailer the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T03:45:32.537777+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-14T19:55:23.168915+00:00",
       "n": "sword hero official teaser trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-14T20:25:26.477254+00:00",
+      "n": "doomsday x fortnite reload trailer"
     }
   ]
 }

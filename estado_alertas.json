@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "M84S7KAIuDI",
-    "3tqLS6Xu1UQ",
     "3A3tqIuRjKo",
     "eifr9DVQKnc",
     "cDqKYo8_Lj4",
@@ -799,7 +797,9 @@
     "P2iuSnft8jA",
     "YOBvmRG7aPA",
     "EHatUuqKewk",
-    "iGXOvzJ_lPg"
+    "iGXOvzJ_lPg",
+    "4Xhq-KgYxMA",
+    "8nmi57pga7k"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "BANDAI NAMCO Europe",
-      "fecha": "2026-12-11T03:35:24.774071+00:00",
-      "n": "armored core prisoner s vigil announcement trailer"
-    },
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T03:40:35.532292+00:00",
-      "n": "the witcher 4 world on the brink the game awards 2026 cinematic trailer"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-11T03:40:35.532292+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "PlayStation",
       "fecha": "2026-12-14T17:20:34.866751+00:00",
       "n": "they are here alien abduction horror release date announcement trailer ps5 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-14T18:10:33.902134+00:00",
+      "n": "the lord of the rings the hunt for gollum official teaser trailer 2027 andy serkis elijah wood"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-14T18:10:33.902134+00:00",
+      "n": "frostpunk 2 the surge launch trailer ps5 games"
     }
   ]
 }

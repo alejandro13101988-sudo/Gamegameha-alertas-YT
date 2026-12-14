@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "RHsjXH-GbU4",
     "o-kJYQMwKKA",
     "rFhYLd_fWM8",
     "-FNDMUFHKnc",
@@ -799,7 +798,8 @@
     "xD8fqsy8718",
     "DZQpn1irTkY",
     "QQZ_dX5oFe4",
-    "enJWcnKgIgk"
+    "enJWcnKgIgk",
+    "0thDHkRPl4k"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T04:01:02.688789+00:00",
-      "n": "dawnfire announce trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-11T04:01:02.688789+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-14T21:20:29.374805+00:00",
       "n": "pro football dynasty official early access release date trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-14T22:50:33.508287+00:00",
+      "n": "ff7 revelation pc specs confirm it s bigger than gta 6 in storage ign daily fix"
     }
   ]
 }

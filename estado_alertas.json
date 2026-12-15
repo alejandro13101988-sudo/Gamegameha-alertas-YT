@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "X0k1z453nSU",
     "Xz9n6TBQNb8",
     "KuNNdvmGcEY",
     "S81lAk-PB1M",
@@ -799,7 +798,8 @@
     "-mUq1b8jNNs",
     "KkJ7-I_JqGc",
     "g_tTh9Uw4AU",
-    "6RGx3V3msFk"
+    "6RGx3V3msFk",
+    "gR_hqLBb60g"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T05:30:47.763305+00:00",
-      "n": "street fighter 6 tifa gameplay trailer ps5 ps4 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-11T05:30:47.763305+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-15T18:50:27.891230+00:00",
       "n": "monster jam mania official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-15T19:45:26.459613+00:00",
+      "n": "golden retriever simple life official release date trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "NGPADHbhPTE",
     "qdM0yePS4GI",
     "9vW168SJzgw",
     "hGTZkDUdARk",
@@ -799,7 +798,8 @@
     "gR_hqLBb60g",
     "P9AkIx9S9k0",
     "Ir6FxsqUmbg",
-    "IoTN8sLovVI"
+    "IoTN8sLovVI",
+    "UzSBcXLtWJg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T05:40:31.677659+00:00",
-      "n": "resident evil veronica world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T05:40:31.677659+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-15T21:00:40.119653+00:00",
       "n": "tiny routes official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-15T22:15:27.118450+00:00",
+      "n": "the replacements at red lake official announcement trailer"
     }
   ]
 }

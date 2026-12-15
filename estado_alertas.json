@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "B02HG0m8AzM",
     "10qoEZkquoY",
     "vXX0kjyFecU",
     "X0k1z453nSU",
@@ -799,7 +798,8 @@
     "7m20qfwRpBk",
     "8ZDdEYNzdok",
     "ONIX1CK4VK0",
-    "-mUq1b8jNNs"
+    "-mUq1b8jNNs",
+    "KkJ7-I_JqGc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-11T05:15:33.207499+00:00",
-      "n": "the duskbloods nintendo switch 2 the game awards 2026 trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T05:20:32.424457+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-15T17:15:27.043227+00:00",
       "n": "warhounds xbox release date announcement trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-15T18:20:23.039945+00:00",
+      "n": "fortnite winterfest trailer nintendo switch 2"
     }
   ]
 }

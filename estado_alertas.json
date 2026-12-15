@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "waG8nnJCO3U",
     "h0Jv6-dVWpU",
     "IMbZU3Xiixw",
     "tfhsNxqzBZE",
@@ -799,7 +798,8 @@
     "JQj8fTp149Q",
     "ycRasBSLQKo",
     "VMVTsG2BSrQ",
-    "LtQx5ccH8uQ"
+    "LtQx5ccH8uQ",
+    "kv016-K1G5k"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T04:10:32.313464+00:00",
-      "n": "injustice 3 official reveal trailer the game awards 2026"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-11T04:10:32.313464+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T11:15:27.188672+00:00",
       "n": "guns princess and braves official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-15T12:40:29.936064+00:00",
+      "n": "wide dark official announcement trailer"
     }
   ]
 }

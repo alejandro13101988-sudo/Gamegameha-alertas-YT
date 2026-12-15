@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "7GaEozv8BA4",
     "waG8nnJCO3U",
     "h0Jv6-dVWpU",
     "IMbZU3Xiixw",
@@ -799,7 +798,8 @@
     "zGwI1e2INY8",
     "JQj8fTp149Q",
     "ycRasBSLQKo",
-    "VMVTsG2BSrQ"
+    "VMVTsG2BSrQ",
+    "LtQx5ccH8uQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-11T04:10:32.313464+00:00",
-      "n": "dawnfire official announcement trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T04:10:32.313464+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-15T08:20:32.116657+00:00",
       "n": "warriors of the nile 2 xbox launch trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-15T11:15:27.188672+00:00",
+      "n": "guns princess and braves official release date trailer"
     }
   ]
 }

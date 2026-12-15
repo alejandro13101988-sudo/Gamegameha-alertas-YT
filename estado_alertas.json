@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "FUCBnG3kVnc",
-    "z_GHEY9n2mg",
-    "UbRvooQYnKU",
     "f0eA9zfwrRA",
     "_GN8y0nW6t0",
     "608NQ0hHv4I",
@@ -799,7 +796,10 @@
     "HGa65-3CBYA",
     "BKN3SEExQes",
     "P-FxXvDfKsI",
-    "D7bNxgJ2f2o"
+    "D7bNxgJ2f2o",
+    "am4hRKHGexw",
+    "DLJDeut1xcQ",
+    "gM0-f9ot3B8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T04:30:44.690317+00:00",
-      "n": "crossfire xenobot affliction trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T04:30:44.690317+00:00",
-      "n": "monster hunter wilds ascendance open beta test trailer ps5 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T04:30:44.690317+00:00",
-      "n": "dawnfire announcement trailer ps5 games"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T04:30:44.690317+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-15T15:15:40.714423+00:00",
       "n": "gunki official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-15T16:05:31.513038+00:00",
+      "n": "whisk official release date trailer"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2026-12-15T16:05:31.513038+00:00",
+      "n": "the division 2 polar light event teaser"
+    },
+    {
+      "canal": "Annapurna Interactive",
+      "fecha": "2026-12-15T16:05:31.513038+00:00",
+      "n": "annapurna interactive 10 year anniversary montage trailer"
     }
   ]
 }

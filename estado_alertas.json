@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "Xz9n6TBQNb8",
-    "KuNNdvmGcEY",
     "S81lAk-PB1M",
     "NGPADHbhPTE",
     "qdM0yePS4GI",
@@ -799,7 +797,9 @@
     "KkJ7-I_JqGc",
     "g_tTh9Uw4AU",
     "6RGx3V3msFk",
-    "gR_hqLBb60g"
+    "gR_hqLBb60g",
+    "P9AkIx9S9k0",
+    "Ir6FxsqUmbg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T05:30:47.763305+00:00",
-      "n": "ace attorney next chapter teaser trailer ps5 games"
-    },
-    {
-      "canal": "Official ATLUS West",
-      "fecha": "2026-12-11T05:30:47.763305+00:00",
-      "n": "persona 30th celebration at the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T05:40:31.677659+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-15T19:45:26.459613+00:00",
       "n": "golden retriever simple life official release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-15T20:40:25.893980+00:00",
+      "n": "v o l t survivors official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-15T20:40:25.893980+00:00",
+      "n": "lost boys of mottistone official announcement trailer"
     }
   ]
 }

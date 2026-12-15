@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "ID3ZZXlpHE4",
     "QDgcAP5toas",
     "L2vaMdl02r4",
     "7GaEozv8BA4",
@@ -799,7 +798,8 @@
     "CCyK3qs_bwk",
     "dwYjAcJ0X9Y",
     "ruXArpzrjW4",
-    "zGwI1e2INY8"
+    "zGwI1e2INY8",
+    "JQj8fTp149Q"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T04:05:25.734959+00:00",
-      "n": "persona 30th anniversary musical performance with persona 6 teaser the game awards 2026"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-11T04:05:25.734959+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-15T01:20:37.429905+00:00",
       "n": "super nes nintendo classics december 2026 game updates"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-15T02:10:32.924635+00:00",
+      "n": "willow s trail official announcement trailer"
     }
   ]
 }

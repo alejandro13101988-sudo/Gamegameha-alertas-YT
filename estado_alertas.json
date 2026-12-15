@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "rH7E2u1DYbI",
     "DRDdzlNU2Zs",
     "FnFQovnqSHM",
     "B02HG0m8AzM",
@@ -799,7 +798,8 @@
     "QKl50bj2H84",
     "MDcM04o1Zro",
     "mUSqbre_gO8",
-    "7m20qfwRpBk"
+    "7m20qfwRpBk",
+    "8ZDdEYNzdok"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-11T04:50:36.931197+00:00",
-      "n": "nakwon last paradise official gameplay beta release date trailer the game awards 2026"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T05:10:33.225532+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T17:00:40.231382+00:00",
       "n": "chef knight desktop adventures official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-15T17:05:19.397692+00:00",
+      "n": "warhounds official xbox release date trailer"
     }
   ]
 }

@@ -1,10 +1,5 @@
 {
   "alertados": [
-    "f0eA9zfwrRA",
-    "_GN8y0nW6t0",
-    "608NQ0hHv4I",
-    "kcVFp7xIuXQ",
-    "Hv1-wDoeF84",
     "KhzdJ5ygvYM",
     "BMMjk0lLbKs",
     "_SgI95vXWag",
@@ -799,7 +794,12 @@
     "D7bNxgJ2f2o",
     "am4hRKHGexw",
     "DLJDeut1xcQ",
-    "gM0-f9ot3B8"
+    "gM0-f9ot3B8",
+    "uSg6vK33jsY",
+    "Fu41v0ziNKg",
+    "yCUV9pvHKnI",
+    "QWeSB4uojvQ",
+    "QKl50bj2H84"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T04:30:44.690317+00:00",
-      "n": "lords of the fallen 2 official release date trailer the game awards 2026"
-    },
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T04:30:44.690317+00:00",
-      "n": "codename rain official announcement trailer the game awards 2026"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T04:40:32.577622+00:00",
-      "n": "atomic heart the cube gameplay reveal trailer ps5 games"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-11T04:40:32.577622+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Annapurna Interactive",
       "fecha": "2026-12-15T16:05:31.513038+00:00",
       "n": "annapurna interactive 10 year anniversary montage trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-15T16:15:22.241003+00:00",
+      "n": "tainted grail a king foretold official reveal trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-15T16:15:22.241003+00:00",
+      "n": "the 9th dragon official release date trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-15T16:15:22.241003+00:00",
+      "n": "monster jam mania announcement trailer ps5 games"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "h0Jv6-dVWpU",
     "IMbZU3Xiixw",
     "tfhsNxqzBZE",
     "22MRCA9fVCk",
@@ -799,7 +798,8 @@
     "ycRasBSLQKo",
     "VMVTsG2BSrQ",
     "LtQx5ccH8uQ",
-    "kv016-K1G5k"
+    "kv016-K1G5k",
+    "UWzN4_ZZP_o"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T04:10:32.313464+00:00",
-      "n": "injustice 3 official reveal trailer"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T04:10:32.313464+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T12:40:29.936064+00:00",
       "n": "wide dark official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-15T13:15:27.410408+00:00",
+      "n": "cast n chill release date trailer ps5 games"
     }
   ]
 }

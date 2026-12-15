@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "10qoEZkquoY",
     "vXX0kjyFecU",
     "X0k1z453nSU",
     "Xz9n6TBQNb8",
@@ -799,7 +798,8 @@
     "8ZDdEYNzdok",
     "ONIX1CK4VK0",
     "-mUq1b8jNNs",
-    "KkJ7-I_JqGc"
+    "KkJ7-I_JqGc",
+    "g_tTh9Uw4AU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T05:20:32.424457+00:00",
-      "n": "ace attorney next chapter official announcement trailer the game awards 2026"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-11T05:30:47.763305+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-15T18:20:23.039945+00:00",
       "n": "fortnite winterfest trailer nintendo switch 2"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-15T18:50:27.891230+00:00",
+      "n": "monster jam mania official announcement trailer"
     }
   ]
 }

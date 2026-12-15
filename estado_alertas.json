@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "-FNDMUFHKnc",
     "e1k20_MFlrE",
     "ID3ZZXlpHE4",
     "QDgcAP5toas",
@@ -799,7 +798,8 @@
     "enJWcnKgIgk",
     "0thDHkRPl4k",
     "CCyK3qs_bwk",
-    "dwYjAcJ0X9Y"
+    "dwYjAcJ0X9Y",
+    "ruXArpzrjW4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T04:01:02.688789+00:00",
-      "n": "back 4 blood 2 world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "thegameawards",
       "fecha": "2026-12-11T04:01:02.688789+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-14T23:10:32.461462+00:00",
       "n": "midnight horde official early access release date trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-15T01:15:30.470497+00:00",
+      "n": "where winds meet beyond official jiangnan expansion reveal trailer"
     }
   ]
 }

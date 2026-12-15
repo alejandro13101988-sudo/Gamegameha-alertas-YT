@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "L2vaMdl02r4",
     "7GaEozv8BA4",
     "waG8nnJCO3U",
     "h0Jv6-dVWpU",
@@ -799,7 +798,8 @@
     "ruXArpzrjW4",
     "zGwI1e2INY8",
     "JQj8fTp149Q",
-    "ycRasBSLQKo"
+    "ycRasBSLQKo",
+    "VMVTsG2BSrQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T04:05:25.734959+00:00",
-      "n": "judas trailer 3 friend or foe"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T04:10:32.313464+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "SEGA",
       "fecha": "2026-12-15T03:35:40.311330+00:00",
       "n": "total war end of year 2026 show and tell"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-15T08:20:32.116657+00:00",
+      "n": "warriors of the nile 2 xbox launch trailer"
     }
   ]
 }

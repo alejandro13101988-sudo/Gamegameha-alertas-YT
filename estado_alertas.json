@@ -1,9 +1,5 @@
 {
   "alertados": [
-    "22MRCA9fVCk",
-    "0Od-n3sYSj8",
-    "L8kR8MR0t-4",
-    "SENZ3fN73xY",
     "JcusxsGMxA0",
     "xG8AOhaPNBc",
     "sUSTvtIm3Tk",
@@ -799,7 +795,11 @@
     "kv016-K1G5k",
     "UWzN4_ZZP_o",
     "POYyStnpgP8",
-    "iLc_GCua_FE"
+    "iLc_GCua_FE",
+    "5NIco3EyZao",
+    "BNmEZx-36k4",
+    "VoWKhI5LLQ4",
+    "FyJQSZpZjm4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T04:10:32.313464+00:00",
-      "n": "until dawn 2 world premiere trailer from the game awards 2026"
-    },
-    {
-      "canal": "Capcom USA",
-      "fecha": "2026-12-11T04:20:31.418568+00:00",
-      "n": "dead rising wreckoning announcement trailer"
-    },
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-11T04:20:31.418568+00:00",
-      "n": "knights of the old republic remake announcement trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T04:20:31.418568+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-15T14:05:20.795192+00:00",
       "n": "photo sim top models official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-15T14:10:23.578493+00:00",
+      "n": "yooka laylee and the impossible lair definitive edition launch trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-15T14:10:23.578493+00:00",
+      "n": "reanimal red flags dlc release trailer ps5 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-15T14:10:23.578493+00:00",
+      "n": "rogue trooper exclusive teaser trailer 2027 aneurin barnard hayley atwell"
     }
   ]
 }

@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "3G-x1oGUK0s",
-    "Bn8SltJwYFk",
-    "dyW0LpNjJco",
     "KfU7Wb0UopQ",
     "QErEvP3Fh_8",
     "FUCBnG3kVnc",
@@ -799,7 +796,10 @@
     "U5cD7FByR0g",
     "3QrgGXVG_KA",
     "ceCre5P0osQ",
-    "d6rK6vFfAyo"
+    "d6rK6vFfAyo",
+    "cm4m01fLyuU",
+    "HGa65-3CBYA",
+    "BKN3SEExQes"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-11T04:30:44.690317+00:00",
-      "n": "spyro a realm beyond pre order trailer nintendo switch 2"
-    },
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T04:30:44.690317+00:00",
-      "n": "cyberpunk night city stories animated series world premiere trailer from the game awards 2026"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T04:30:44.690317+00:00",
-      "n": "judas friend or foe 3 trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-11T04:30:44.690317+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T14:25:26.717461+00:00",
       "n": "i want to play the villain official release date trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-15T14:50:25.321158+00:00",
+      "n": "terranigma new arrangements revealed ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-15T14:50:25.321158+00:00",
+      "n": "airship 2 kingdoms ablaze official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-15T14:50:25.321158+00:00",
+      "n": "human fall flat viking 10th anniversary launch trailer ps5 ps4 games"
     }
   ]
 }

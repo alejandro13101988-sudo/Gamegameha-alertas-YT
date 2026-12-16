@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "OWIAKq00XZw",
     "r8XODkXtCso",
     "uMkYNkSr2Xs",
     "NY58OBiBdEY",
@@ -799,7 +798,8 @@
     "Dw74sprmsBg",
     "oTw2fI0o7Jw",
     "fk8V-ZBLxlU",
-    "Rzn4zDy1Jr4"
+    "Rzn4zDy1Jr4",
+    "AUZSv1OItPs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-12T00:30:44.660130+00:00",
-      "n": "the game awards 2026 more this week on xbox"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-12T01:30:45.800090+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-16T22:20:29.606754+00:00",
       "n": "tiny harbor official release date trailer"
+    },
+    {
+      "canal": "Capcom USA",
+      "fecha": "2026-12-16T22:30:28.890183+00:00",
+      "n": "mega man dual override 3rd trailer new robot masters lineup"
     }
   ]
 }

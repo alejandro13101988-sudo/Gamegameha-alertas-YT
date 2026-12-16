@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "k2RSYaKYMHU",
     "T1eTDMbg7Os",
     "iDUx9eUS1ps",
     "n4cNsNKF23I",
@@ -799,7 +798,8 @@
     "O00C1F-fo-o",
     "8wonJxyZZVw",
     "aZOhN1e-4_E",
-    "TP9fHN5BtgY"
+    "TP9fHN5BtgY",
+    "RW9Qlpvkj6w"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T16:35:23.743884+00:00",
-      "n": "the witcher 4 developers reveal secrets behind exciting new trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-11T16:40:33.983442+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-16T16:00:41.133460+00:00",
       "n": "injustice 3 official reveal trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-16T16:05:20.284991+00:00",
+      "n": "those left inside official announcement trailer"
     }
   ]
 }

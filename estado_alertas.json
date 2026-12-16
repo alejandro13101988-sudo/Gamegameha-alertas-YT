@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "T1eTDMbg7Os",
-    "iDUx9eUS1ps",
-    "n4cNsNKF23I",
     "Qpd4vgTIxn8",
     "khTy4HHdH7A",
     "CUp25kDa02w",
@@ -799,7 +796,10 @@
     "8wonJxyZZVw",
     "aZOhN1e-4_E",
     "TP9fHN5BtgY",
-    "RW9Qlpvkj6w"
+    "RW9Qlpvkj6w",
+    "hksoVax9mgU",
+    "3DvbdQI3-us",
+    "p9BF8Tq3sx4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T16:40:33.983442+00:00",
-      "n": "resident evil requiem echoes of spencer reveal trailer"
-    },
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-11T17:00:59.417815+00:00",
-      "n": "pain t official release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-11T18:05:24.467362+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T16:05:20.284991+00:00",
       "n": "those left inside official announcement trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-16T16:15:26.699378+00:00",
+      "n": "rideshare stimulator stimulation depth trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-16T16:15:26.699378+00:00",
+      "n": "rolls and dungeons official announcement trailer"
     }
   ]
 }

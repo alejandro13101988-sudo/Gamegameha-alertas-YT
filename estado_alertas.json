@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "deRSjAu9Ouw",
     "J3WgBkU6_Eo",
     "ckToCS4GwLk",
     "P0h8vCZikG8",
@@ -799,7 +798,8 @@
     "puY2DY96tmQ",
     "JL4VLoSg80o",
     "1oZjwUUNIpU",
-    "n0EvBeANmpQ"
+    "n0EvBeANmpQ",
+    "Caf1vv0kogY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-11T15:15:37.462227+00:00",
-      "n": "stellar freight endless horizon official release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-11T16:05:38.226252+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T14:25:18.467973+00:00",
       "n": "ever after again a stories adventure official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-16T15:10:30.440746+00:00",
+      "n": "pacific run official release date trailer"
     }
   ]
 }

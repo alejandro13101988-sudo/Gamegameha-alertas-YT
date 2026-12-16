@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "CUp25kDa02w",
     "NmCEfmrNsB8",
     "tXHPtwzAxG4",
     "8-Nl5If_2tI",
@@ -799,7 +798,8 @@
     "3DvbdQI3-us",
     "p9BF8Tq3sx4",
     "SiCD3Q-eJnk",
-    "quSKtfuZCvU"
+    "quSKtfuZCvU",
+    "harPcXOrScc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T20:00:55.364284+00:00",
-      "n": "winter resort simulator 3 official release trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-11T21:15:44.042984+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T16:40:21.328685+00:00",
       "n": "battle at the end of the world official announcement trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-16T17:00:43.383112+00:00",
+      "n": "armatus launch trailer"
     }
   ]
 }

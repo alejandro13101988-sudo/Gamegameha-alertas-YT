@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "7GNipF42Y78",
     "T4fP7WjByzY",
     "pmfrYSqRf6s",
     "aFaxW1-bnnA",
@@ -799,7 +798,8 @@
     "glmbUsqtEjw",
     "Qdtk1DGR-As",
     "BmbvH7Y-L78",
-    "2KJB-VHoE1M"
+    "2KJB-VHoE1M",
+    "GXXeizDY0FU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T13:25:25.028523+00:00",
-      "n": "exd extra dimensional launch trailer ps vr2 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T14:10:36.626998+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T13:15:23.939188+00:00",
       "n": "bless you again official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-16T13:25:19.474959+00:00",
+      "n": "blue reverie official cinematic teaser trailer"
     }
   ]
 }

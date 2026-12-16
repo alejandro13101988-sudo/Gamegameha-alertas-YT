@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "tXuIF4e9-aw",
     "i1uib94fhxs",
     "fYDvOcGvv9I",
     "i9QjnhqGIpM",
@@ -799,7 +798,8 @@
     "aY7KM15vvrw",
     "aePtiCFqA4g",
     "fvcBpsbRiNw",
-    "v62L6YyMIuU"
+    "v62L6YyMIuU",
+    "glmbUsqtEjw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-11T08:00:58.348326+00:00",
-      "n": "everything announced at the game awards 2026"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T11:40:32.708317+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T10:40:23.954585+00:00",
       "n": "teamcrafter official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-16T12:05:22.762701+00:00",
+      "n": "medium rare official release date trailer"
     }
   ]
 }

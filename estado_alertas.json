@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "NmCEfmrNsB8",
     "tXHPtwzAxG4",
     "8-Nl5If_2tI",
     "FYA8RSWs_yI",
@@ -799,7 +798,8 @@
     "p9BF8Tq3sx4",
     "SiCD3Q-eJnk",
     "quSKtfuZCvU",
-    "harPcXOrScc"
+    "harPcXOrScc",
+    "7iblWufbAPI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-11T21:15:44.042984+00:00",
-      "n": "resident evil veronica wishlist trailer nintendo switch 2"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-11T22:00:59.781247+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-16T17:00:43.383112+00:00",
       "n": "armatus launch trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-16T17:15:24.304015+00:00",
+      "n": "armatus launch trailer ps5 games"
     }
   ]
 }

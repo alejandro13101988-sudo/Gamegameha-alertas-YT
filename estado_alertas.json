@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "J3WgBkU6_Eo",
-    "ckToCS4GwLk",
     "P0h8vCZikG8",
     "n47KzTYzshE",
     "k2RSYaKYMHU",
@@ -799,7 +797,9 @@
     "JL4VLoSg80o",
     "1oZjwUUNIpU",
     "n0EvBeANmpQ",
-    "Caf1vv0kogY"
+    "Caf1vv0kogY",
+    "O00C1F-fo-o",
+    "8wonJxyZZVw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-11T16:05:38.226252+00:00",
-      "n": "ark dragontopia launch trailer xbox"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-11T16:15:34.093136+00:00",
-      "n": "hollow knight silksong sea of sorrow launch trailer ps5 ps4 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T16:30:51.041951+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T15:10:30.440746+00:00",
       "n": "pacific run official release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-16T15:15:25.769170+00:00",
+      "n": "police simulator faremont city s most wanted views trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-16T15:15:25.769170+00:00",
+      "n": "where winds meet beyond jiangnan expansion gameplay trailer ps5 games"
     }
   ]
 }

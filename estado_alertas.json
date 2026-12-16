@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "r8XODkXtCso",
     "uMkYNkSr2Xs",
     "NY58OBiBdEY",
     "u-gyVH1AHY4",
@@ -799,7 +798,8 @@
     "oTw2fI0o7Jw",
     "fk8V-ZBLxlU",
     "Rzn4zDy1Jr4",
-    "AUZSv1OItPs"
+    "AUZSv1OItPs",
+    "I817a8Dr7qw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-12T01:30:45.800090+00:00",
-      "n": "marvel rivals dracula lord of darkness character reveal trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-12T02:35:22.843915+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Capcom USA",
       "fecha": "2026-12-16T22:30:28.890183+00:00",
       "n": "mega man dual override 3rd trailer new robot masters lineup"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-16T22:50:20.997004+00:00",
+      "n": "mega man dual override official release date trailer"
     }
   ]
 }

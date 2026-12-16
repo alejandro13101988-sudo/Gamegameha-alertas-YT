@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "vdYjaBro_M8",
     "e6g_uxM8Tz8",
     "OWIAKq00XZw",
     "r8XODkXtCso",
@@ -799,7 +798,8 @@
     "qJ3z9ckb3Lg",
     "frr6b9WaZoM",
     "Dw74sprmsBg",
-    "oTw2fI0o7Jw"
+    "oTw2fI0o7Jw",
+    "fk8V-ZBLxlU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-11T22:05:23.076971+00:00",
-      "n": "hollow knight silksong sea of sorrow launch trailer nintendo switch 2"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-11T22:15:31.473370+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T17:35:21.533660+00:00",
       "n": "lastborn official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-16T20:05:19.728732+00:00",
+      "n": "30 days the last melody official announcement trailer"
     }
   ]
 }

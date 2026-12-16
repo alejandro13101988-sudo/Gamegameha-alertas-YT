@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "n47KzTYzshE",
     "k2RSYaKYMHU",
     "T1eTDMbg7Os",
     "iDUx9eUS1ps",
@@ -799,7 +798,8 @@
     "Caf1vv0kogY",
     "O00C1F-fo-o",
     "8wonJxyZZVw",
-    "aZOhN1e-4_E"
+    "aZOhN1e-4_E",
+    "TP9fHN5BtgY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-11T16:30:51.041951+00:00",
-      "n": "mountkin official announcement trailer"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T16:35:23.743884+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-16T15:15:25.769170+00:00",
       "n": "where winds meet beyond jiangnan expansion gameplay trailer ps5 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-16T16:00:41.133460+00:00",
+      "n": "injustice 3 official reveal trailer"
     }
   ]
 }

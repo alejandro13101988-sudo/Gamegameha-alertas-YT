@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "dPFHba9bz5Q",
     "tXuIF4e9-aw",
     "i1uib94fhxs",
     "fYDvOcGvv9I",
@@ -799,7 +798,8 @@
     "bLT7F8bw6us",
     "aY7KM15vvrw",
     "aePtiCFqA4g",
-    "fvcBpsbRiNw"
+    "fvcBpsbRiNw",
+    "v62L6YyMIuU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "thegameawards",
-      "fecha": "2026-12-11T06:20:38.135323+00:00",
-      "n": "ace attorney next chapter world premiere trailer from the game awards 2026"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-11T08:00:58.348326+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T08:15:30.795265+00:00",
       "n": "into the dead our darkest days official 1 0 release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-16T10:40:23.954585+00:00",
+      "n": "teamcrafter official release date trailer"
     }
   ]
 }

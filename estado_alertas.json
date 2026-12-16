@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "pmfrYSqRf6s",
-    "aFaxW1-bnnA",
     "4IHbkYa7jfE",
     "su-RTb1GGlY",
     "LuGwyoEdRt0",
@@ -799,7 +797,9 @@
     "BmbvH7Y-L78",
     "2KJB-VHoE1M",
     "GXXeizDY0FU",
-    "cKjusDWlSrc"
+    "cKjusDWlSrc",
+    "F1nboXLp-KA",
+    "LJYDFEvWsxY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-11T14:10:36.626998+00:00",
-      "n": "overtime healers official announcement trailer"
-    },
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-11T14:15:33.750949+00:00",
-      "n": "human fall flat nintendo switch 2 edition free update trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-11T14:40:32.632437+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T13:25:19.474959+00:00",
       "n": "blue reverie official cinematic teaser trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-16T14:10:38.617572+00:00",
+      "n": "hollowcity escape from seoul official release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-16T14:10:38.617572+00:00",
+      "n": "dokev development update 2026 gameplay"
     }
   ]
 }

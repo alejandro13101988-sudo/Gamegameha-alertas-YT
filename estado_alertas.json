@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "AOSQNrV64s4",
     "LvycPiS1S7k",
     "_-fbXJMeo0M",
     "SCv3yHAwdHo",
@@ -799,7 +798,8 @@
     "KVAwSrOLGg0",
     "SKqYJreayKw",
     "FxfhspoYpgw",
-    "yAuYwpGnNow"
+    "yAuYwpGnNow",
+    "6rIwGRkvCN4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-12T15:10:32.341119+00:00",
-      "n": "fortnite x sony pictures animation winterfest 2026 cinematic trailer ps5 ps4 games"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-12T16:25:24.509566+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-17T02:15:29.717478+00:00",
       "n": "doom breaker official announcement trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-17T04:15:22.073215+00:00",
+      "n": "cat distribution system purrfect match official reveal trailer"
     }
   ]
 }

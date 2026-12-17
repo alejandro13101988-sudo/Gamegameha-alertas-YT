@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "nAXPCr66dno",
     "B2NMURNU61k",
     "vi1nQId1gH8",
     "MzZtE7FB-EQ",
@@ -799,7 +798,8 @@
     "3YG627lHvf0",
     "emDcY03LYqA",
     "P9h8AB-6HcI",
-    "5fSyhTw4ILE"
+    "5fSyhTw4ILE",
+    "-vhxF09nJgo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:40:35.138404+00:00",
-      "n": "defender of the wall official early access release window trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:45:28.507018+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T12:05:26.629162+00:00",
       "n": "blackfrost the long dark 2 official gameplay reveal"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-17T13:15:21.853394+00:00",
+      "n": "project orbit fall official teaser trailer"
     }
   ]
 }

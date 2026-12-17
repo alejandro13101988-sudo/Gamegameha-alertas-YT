@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Cwu2jEnD4E0",
     "sXsE3ZoMEqg",
     "vncwYYjE4Y0",
     "HLtqLNVU5_g",
@@ -799,7 +798,8 @@
     "f5GtNCNvgow",
     "XWbNbpJaJM8",
     "nzznpEBaJPM",
-    "UfHND3etpwM"
+    "UfHND3etpwM",
+    "cgSHt8E4-dE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T15:20:31.618739+00:00",
-      "n": "volleyball vr golden hour update official trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T15:20:31.618739+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T19:10:30.027607+00:00",
       "n": "stars of icarus official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-17T19:35:28.301748+00:00",
+      "n": "the watchtower official announcement trailer"
     }
   ]
 }

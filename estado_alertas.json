@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "DdZGx1XN1qI",
-    "s_OX1M-6iLE",
     "w9ykXXzf3XY",
     "i4GWhQDUMlY",
     "d1USTDdVeco",
@@ -799,7 +797,9 @@
     "81NcZWgCmaE",
     "Ja9K1xvdkns",
     "2JuhdXRb0uk",
-    "ejHpC3BkkvI"
+    "ejHpC3BkkvI",
+    "gsuUCq7Ix7g",
+    "ocS7UCrSt-c"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T22:00:56.766689+00:00",
-      "n": "axiomatik official gameplay trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T22:00:56.766689+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T15:50:24.726654+00:00",
       "n": "wildhearth official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-17T16:05:20.202572+00:00",
+      "n": "coinflict official announcement trailer"
     }
   ]
 }

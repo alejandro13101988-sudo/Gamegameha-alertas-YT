@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "8YTyGMKsjJM",
     "ucvUq80W8vk",
     "Laa5XRb4e8I",
     "nAXPCr66dno",
@@ -799,7 +798,8 @@
     "6eWMEP2zr9k",
     "x3hS9E0AZq4",
     "a72GgBMEIcM",
-    "3YG627lHvf0"
+    "3YG627lHvf0",
+    "emDcY03LYqA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:40:35.138404+00:00",
-      "n": "stabby stabby loot loot official trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:40:35.138404+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-17T09:10:32.362400+00:00",
       "n": "scream operator haunted house manager official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-17T11:25:19.477393+00:00",
+      "n": "steel bounty official early access release date trailer"
     }
   ]
 }

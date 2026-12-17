@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "AovNgZ1GCj0",
     "vnhtFvDHznY",
     "tv-8z7j1EeM",
     "3ispvI1Cxjs",
@@ -799,7 +798,8 @@
     "r9Byg6VbGQY",
     "iTLW-nCYeFI",
     "A7NXy49qugY",
-    "e_M-PPGybSc"
+    "e_M-PPGybSc",
+    "fefJ9QTu37g"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:50:29.378169+00:00",
-      "n": "tiny death match official gameplay trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:55:24.027500+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T14:20:36.650862+00:00",
       "n": "mirai 167 official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-17T14:30:53.346357+00:00",
+      "n": "all night mahjong bunny garden official announcement trailer"
     }
   ]
 }

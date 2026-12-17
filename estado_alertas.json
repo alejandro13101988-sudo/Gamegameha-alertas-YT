@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "vi1nQId1gH8",
-    "MzZtE7FB-EQ",
-    "el9IbC3BYaM",
     "AovNgZ1GCj0",
     "vnhtFvDHznY",
     "tv-8z7j1EeM",
@@ -799,7 +796,10 @@
     "P9h8AB-6HcI",
     "5fSyhTw4ILE",
     "-vhxF09nJgo",
-    "r9Byg6VbGQY"
+    "r9Byg6VbGQY",
+    "iTLW-nCYeFI",
+    "A7NXy49qugY",
+    "e_M-PPGybSc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:45:28.507018+00:00",
-      "n": "vibe punch official pc vr release date trailer upload vr showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:45:28.507018+00:00",
-      "n": "the moon looks in official gameplay trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:50:29.378169+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "XBOX",
       "fecha": "2026-12-17T14:10:30.601152+00:00",
       "n": "conscript director s cut update launch trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-17T14:20:36.650862+00:00",
+      "n": "disgaea 7 vows of the virtueless new story content trailer ps5 ps4 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-17T14:20:36.650862+00:00",
+      "n": "mirai 167 official release date trailer"
     }
   ]
 }

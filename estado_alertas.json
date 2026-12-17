@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "9IkpvhIuBQU",
-    "jKPF4i9pyDg",
-    "1yS044YbIys",
     "jnB95EI3NcA",
     "VS2_uGi0k08",
     "S7A1ESwuIxQ",
@@ -799,7 +796,10 @@
     "Yx2D2nubGrE",
     "o_nYGn05Wos",
     "rayLzY9I_Y8",
-    "jjjIVIHjjC8"
+    "jjjIVIHjjC8",
+    "wBrkvY-mpi0",
+    "8OuTKi3kbNo",
+    "0VV4ioVUtcU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T14:30:46.585339+00:00",
-      "n": "gimbaphouse vr official full release trailer upload vr showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T14:45:32.836374+00:00",
-      "n": "pest control vr official trailer upload vr showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T14:45:32.836374+00:00",
-      "n": "hang ten canyon official launch trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T14:45:32.836374+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "PlayStation",
       "fecha": "2026-12-17T17:25:21.768221+00:00",
       "n": "jumanji open world final trailer playstation"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-17T18:20:24.430253+00:00",
+      "n": "upcoming games in 2027 ps5 games"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-17T18:20:24.430253+00:00",
+      "n": "lords of the fallen ii aggression system gameplay trailer pre order now"
+    },
+    {
+      "canal": "Steam",
+      "fecha": "2026-12-17T18:20:24.430253+00:00",
+      "n": "steam winter sale 2026 official trailer"
     }
   ]
 }

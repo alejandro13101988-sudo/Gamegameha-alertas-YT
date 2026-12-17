@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "3ispvI1Cxjs",
     "m9tF8rB-vFU",
     "APK17iKsrbY",
     "DdZGx1XN1qI",
@@ -799,7 +798,8 @@
     "e_M-PPGybSc",
     "fefJ9QTu37g",
     "fmEtzT9CS7A",
-    "81NcZWgCmaE"
+    "81NcZWgCmaE",
+    "Ja9K1xvdkns"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:55:24.027500+00:00",
-      "n": "pedal rebel official early access launch trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:55:24.027500+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-17T14:55:21.109634+00:00",
       "n": "carx street beyond the limits update trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-17T15:15:23.337736+00:00",
+      "n": "toxic crusaders official release date trailer"
     }
   ]
 }

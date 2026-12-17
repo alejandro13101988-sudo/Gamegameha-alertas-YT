@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "B2NMURNU61k",
     "vi1nQId1gH8",
     "MzZtE7FB-EQ",
     "el9IbC3BYaM",
@@ -799,7 +798,8 @@
     "emDcY03LYqA",
     "P9h8AB-6HcI",
     "5fSyhTw4ILE",
-    "-vhxF09nJgo"
+    "-vhxF09nJgo",
+    "r9Byg6VbGQY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:45:28.507018+00:00",
-      "n": "git in the pit official trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:45:28.507018+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T13:15:21.853394+00:00",
       "n": "project orbit fall official teaser trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-17T14:10:30.601152+00:00",
+      "n": "conscript director s cut update launch trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "SCv3yHAwdHo",
     "BRIgPBSCTdo",
     "jIsv7qlFzgE",
     "ebjvqzaKZEo",
@@ -799,7 +798,8 @@
     "yAuYwpGnNow",
     "6rIwGRkvCN4",
     "Hb0a5YT_9_Y",
-    "NrDQ6tjhc9E"
+    "NrDQ6tjhc9E",
+    "RoC3_DzL5tM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-12T18:55:22.183289+00:00",
-      "n": "halo campaign evolved firefight update launch trailer ps5 games"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-12T19:10:29.679358+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-17T05:25:19.875297+00:00",
       "n": "nioh 3 bloody insurrection dlc vol 2 launch trailer ps5 games"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-17T06:05:20.716523+00:00",
+      "n": "victory banner official early access release date trailer"
     }
   ]
 }

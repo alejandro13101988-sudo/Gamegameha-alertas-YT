@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "ebjvqzaKZEo",
     "OQkQfv7nqQw",
     "8YTyGMKsjJM",
     "ucvUq80W8vk",
@@ -799,7 +798,8 @@
     "NrDQ6tjhc9E",
     "RoC3_DzL5tM",
     "6eWMEP2zr9k",
-    "x3hS9E0AZq4"
+    "x3hS9E0AZq4",
+    "a72GgBMEIcM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:30:56.871810+00:00",
-      "n": "sportvida foodimals official trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:30:56.871810+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-17T07:20:28.844526+00:00",
       "n": "gungrave g o r e blood heat release date trailer ps5 games"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-17T07:25:21.543182+00:00",
+      "n": "gungrave g o r e blood heat official release date trailer"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "LvycPiS1S7k",
-    "_-fbXJMeo0M",
     "SCv3yHAwdHo",
     "BRIgPBSCTdo",
     "jIsv7qlFzgE",
@@ -799,7 +797,9 @@
     "SKqYJreayKw",
     "FxfhspoYpgw",
     "yAuYwpGnNow",
-    "6rIwGRkvCN4"
+    "6rIwGRkvCN4",
+    "Hb0a5YT_9_Y",
+    "NrDQ6tjhc9E"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-12T16:25:24.509566+00:00",
-      "n": "harry potter cast reveals surprising changes between the movies"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-12T18:55:22.183289+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-17T04:15:22.073215+00:00",
       "n": "cat distribution system purrfect match official reveal trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-17T05:25:19.875297+00:00",
+      "n": "nioh 3 bloody insurrection dlc vol 2 launch trailer ps5 games"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "vnhtFvDHznY",
-    "tv-8z7j1EeM",
     "3ispvI1Cxjs",
     "m9tF8rB-vFU",
     "APK17iKsrbY",
@@ -799,7 +797,9 @@
     "iTLW-nCYeFI",
     "A7NXy49qugY",
     "e_M-PPGybSc",
-    "fefJ9QTu37g"
+    "fefJ9QTu37g",
+    "fmEtzT9CS7A",
+    "81NcZWgCmaE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:55:24.027500+00:00",
-      "n": "ambervein vr sandbox survival official release window trailer upload vr showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:55:24.027500+00:00",
-      "n": "fruitland official release date trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:55:24.027500+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T14:30:53.346357+00:00",
       "n": "all night mahjong bunny garden official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-17T14:55:21.109634+00:00",
+      "n": "way of the hunter 2 sampurna mountains announcement trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-17T14:55:21.109634+00:00",
+      "n": "carx street beyond the limits update trailer ps5 games"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "OQkQfv7nqQw",
     "8YTyGMKsjJM",
     "ucvUq80W8vk",
     "Laa5XRb4e8I",
@@ -799,7 +798,8 @@
     "RoC3_DzL5tM",
     "6eWMEP2zr9k",
     "x3hS9E0AZq4",
-    "a72GgBMEIcM"
+    "a72GgBMEIcM",
+    "3YG627lHvf0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-12T21:30:56.871810+00:00",
-      "n": "glyphdrome official early access launch trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-12T21:40:35.138404+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-17T07:25:21.543182+00:00",
       "n": "gungrave g o r e blood heat official release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-17T09:10:32.362400+00:00",
+      "n": "scream operator haunted house manager official release date trailer"
     }
   ]
 }

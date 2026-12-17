@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "vncwYYjE4Y0",
     "HLtqLNVU5_g",
     "CWv0Fk0nV3o",
     "JxywkSF33TQ",
@@ -799,7 +798,8 @@
     "nzznpEBaJPM",
     "UfHND3etpwM",
     "cgSHt8E4-dE",
-    "Rna-aIqOpd4"
+    "Rna-aIqOpd4",
+    "6YD4ROpr0xU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T15:25:23.597399+00:00",
-      "n": "shady the bees official trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T15:30:47.216710+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-17T20:10:32.868546+00:00",
       "n": "tiny bookshop arts crafts expansion launch trailer nintendo switch"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-17T22:50:41.881859+00:00",
+      "n": "no rest for the wicked official class system open beta launch announcement"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "d56XRm4DciM",
-    "AQOyY6RqlEQ",
     "9IkpvhIuBQU",
     "jKPF4i9pyDg",
     "1yS044YbIys",
@@ -799,7 +797,9 @@
     "ocS7UCrSt-c",
     "V6o8fgXTbOo",
     "Yx2D2nubGrE",
-    "o_nYGn05Wos"
+    "o_nYGn05Wos",
+    "rayLzY9I_Y8",
+    "jjjIVIHjjC8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-13T01:45:34.315350+00:00",
-      "n": "mario kart world fall cup 2026 12 12 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T14:30:46.585339+00:00",
-      "n": "cloverpit vr official announcement trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T14:30:46.585339+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "XBOX",
       "fecha": "2026-12-17T16:15:36.021622+00:00",
       "n": "stranger than heaven prologue demo trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-17T17:25:21.768221+00:00",
+      "n": "kletka gastronom dlc launch trailer ps5 ps4 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-17T17:25:21.768221+00:00",
+      "n": "jumanji open world final trailer playstation"
     }
   ]
 }

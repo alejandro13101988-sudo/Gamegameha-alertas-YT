@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "JLTZyQeowiU",
-    "cQQt8M5Tatk",
     "5g08VZiiIEY",
     "epVKju4RB5Y",
     "YdrIO3uDzf0",
@@ -799,7 +797,9 @@
     "dKiO0HaR2qQ",
     "V3jnZGXwd_c",
     "kymYB9YWnCY",
-    "6qVripLr-MI"
+    "6qVripLr-MI",
+    "-VO6OIuBHzA",
+    "Iw2uzsvFcfo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:30:46.352146+00:00",
-      "n": "havenfall isles official early access release date trailer upload vr showcase 2026"
-    },
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:35:27.155945+00:00",
-      "n": "evil dead welcome home official reveal trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:40:30.505378+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-18T19:10:25.049129+00:00",
       "n": "control resonant official photo mode showcase trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-18T19:35:22.093354+00:00",
+      "n": "xbox s favorite moments of 2026 this week on xbox"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-18T19:35:22.093354+00:00",
+      "n": "bashin bots official announcement trailer"
     }
   ]
 }

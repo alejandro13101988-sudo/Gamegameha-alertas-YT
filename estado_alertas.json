@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "G-bGLHo3BGE",
     "0nn93fwJt_c",
     "x9ehaQHmLWc",
     "r2e3CtBcQIk",
@@ -799,7 +798,8 @@
     "wT6HudEcSSI",
     "gvpnmX__jEQ",
     "RgVdTCcz6ME",
-    "1vq8MpMoGoo"
+    "1vq8MpMoGoo",
+    "eisPvunFG-g"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-13T15:35:32.810580+00:00",
-      "n": "epiphora official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T15:35:32.810580+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-18T03:15:32.925760+00:00",
       "n": "vindictus defying fate open beta test trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-18T05:10:28.266138+00:00",
+      "n": "echoes of aincrad genesis maidens launch trailer ps5 games"
     }
   ]
 }

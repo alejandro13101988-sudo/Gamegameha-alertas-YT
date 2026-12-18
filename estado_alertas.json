@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "r2e3CtBcQIk",
     "aGTpcYQbXJA",
     "_ao4i45AgO8",
     "ngzaa6u_8UI",
@@ -799,7 +798,8 @@
     "1vq8MpMoGoo",
     "eisPvunFG-g",
     "0r_tnVK6aCg",
-    "CBEtgTLfy1M"
+    "CBEtgTLfy1M",
+    "XI3-lArvmdA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T15:35:32.810580+00:00",
-      "n": "grind xr official trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T15:35:32.810580+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-18T05:10:28.266138+00:00",
       "n": "echoes of aincrad genesis maidens launch trailer ps5 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-18T12:10:26.894714+00:00",
+      "n": "spark ignites official 1 0 release date trailer"
     }
   ]
 }

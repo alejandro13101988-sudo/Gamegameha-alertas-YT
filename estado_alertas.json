@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "chXa-dv9Z7k",
     "7w9-M6GAC5Y",
     "2RYd5kwwx8A",
     "ywAlGo2_7Hw",
@@ -799,7 +798,8 @@
     "XI3-lArvmdA",
     "sXsCb-Nc7bs",
     "bBKNj6OZjEM",
-    "cXjWs5MMA5w"
+    "cXjWs5MMA5w",
+    "hDCgsAz28M0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:20:30.488760+00:00",
-      "n": "sugarfront official release date trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:20:30.488760+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-18T15:10:44.283839+00:00",
       "n": "fate extra record demo announcement trailer ps5 ps4 games"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-18T15:15:24.226030+00:00",
+      "n": "unfallen official announcement trailer"
     }
   ]
 }

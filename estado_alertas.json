@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "_ao4i45AgO8",
     "ngzaa6u_8UI",
     "chXa-dv9Z7k",
     "7w9-M6GAC5Y",
@@ -799,7 +798,8 @@
     "0r_tnVK6aCg",
     "CBEtgTLfy1M",
     "XI3-lArvmdA",
-    "sXsCb-Nc7bs"
+    "sXsCb-Nc7bs",
+    "bBKNj6OZjEM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T15:45:34.734679+00:00",
-      "n": "surface breach official release date trailer upload vr showcase 2026"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-13T17:05:22.421076+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-18T12:45:34.950595+00:00",
       "n": "touhou niku danmaku official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-18T14:20:27.930584+00:00",
+      "n": "our freedom medieval village official early access release date trailer"
     }
   ]
 }

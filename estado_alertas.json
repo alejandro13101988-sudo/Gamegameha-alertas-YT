@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "aGTpcYQbXJA",
     "_ao4i45AgO8",
     "ngzaa6u_8UI",
     "chXa-dv9Z7k",
@@ -799,7 +798,8 @@
     "eisPvunFG-g",
     "0r_tnVK6aCg",
     "CBEtgTLfy1M",
-    "XI3-lArvmdA"
+    "XI3-lArvmdA",
+    "sXsCb-Nc7bs"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T15:35:32.810580+00:00",
-      "n": "padel 01 official announcement trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T15:45:34.734679+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-18T12:10:26.894714+00:00",
       "n": "spark ignites official 1 0 release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-18T12:45:34.950595+00:00",
+      "n": "touhou niku danmaku official announcement trailer"
     }
   ]
 }

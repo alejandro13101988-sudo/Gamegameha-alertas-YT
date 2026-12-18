@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "FHVBUJn-Hns",
     "TUpAReKRhpU",
     "JLTZyQeowiU",
     "cQQt8M5Tatk",
@@ -799,7 +798,8 @@
     "Q7ZZpHOTopQ",
     "nymvdOOK6QI",
     "dKiO0HaR2qQ",
-    "V3jnZGXwd_c"
+    "V3jnZGXwd_c",
+    "kymYB9YWnCY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:30:46.352146+00:00",
-      "n": "blooming conductor official early access launch trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:30:46.352146+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-18T17:35:23.697478+00:00",
       "n": "the hundredth floor extraction official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-18T18:40:26.354380+00:00",
+      "n": "rhythm hotel official release date trailer"
     }
   ]
 }

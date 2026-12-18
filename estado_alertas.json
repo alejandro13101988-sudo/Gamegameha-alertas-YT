@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "epVKju4RB5Y",
     "YdrIO3uDzf0",
     "J0DjRQu6iRY",
     "XifqoWg9SKA",
@@ -799,7 +798,8 @@
     "6qVripLr-MI",
     "-VO6OIuBHzA",
     "Iw2uzsvFcfo",
-    "2nMrW5KEVQ0"
+    "2nMrW5KEVQ0",
+    "df9LKPfuuh0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T23:01:07.395382+00:00",
-      "n": "marrowdeep extraction hunt official reveal trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T23:01:07.395382+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-18T20:15:28.448028+00:00",
       "n": "palworld side by side update release trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-18T20:25:24.957833+00:00",
+      "n": "second front official regio esercito dlc teaser trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "2RYd5kwwx8A",
     "ywAlGo2_7Hw",
     "4qV8XPmf4g4",
     "Y03PeQ6gCPE",
@@ -799,7 +798,8 @@
     "bBKNj6OZjEM",
     "cXjWs5MMA5w",
     "hDCgsAz28M0",
-    "fC7UGDNqSS0"
+    "fC7UGDNqSS0",
+    "CiGCAaAxip8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:20:30.488760+00:00",
-      "n": "barely a detective official early access release date trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:20:30.488760+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-18T15:20:28.771397+00:00",
       "n": "cyberpunk night city stories official announcement trailer the game awards 2026"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-18T16:10:27.373734+00:00",
+      "n": "raft the deep official expansion reveal trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "_oSjTVvvjCQ",
     "rzE8TtnnKqU",
     "s4d3IXgd_Ec",
     "eYetq1jOwu0",
@@ -799,7 +798,8 @@
     "CiGCAaAxip8",
     "ft3HwPERO24",
     "4fDuq_-qD3M",
-    "7otDSVQxfBU"
+    "7otDSVQxfBU",
+    "9R32SLUqUyM"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:30:46.352146+00:00",
-      "n": "trench zero official early access release window trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:30:46.352146+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-18T17:10:27.389756+00:00",
       "n": "creepy clicker collection official announcement trailer"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-18T17:15:26.022281+00:00",
+      "n": "injustice 3 pre order trailer nintendo switch 2"
     }
   ]
 }

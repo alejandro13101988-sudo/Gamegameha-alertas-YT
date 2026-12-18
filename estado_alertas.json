@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Y03PeQ6gCPE",
     "_oSjTVvvjCQ",
     "rzE8TtnnKqU",
     "s4d3IXgd_Ec",
@@ -799,7 +798,8 @@
     "fC7UGDNqSS0",
     "CiGCAaAxip8",
     "ft3HwPERO24",
-    "4fDuq_-qD3M"
+    "4fDuq_-qD3M",
+    "7otDSVQxfBU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:30:46.352146+00:00",
-      "n": "iron command official demo release date trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:30:46.352146+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Ubisoft",
       "fecha": "2026-12-18T17:05:30.057305+00:00",
       "n": "heroes of might and magic iii remake tower faction trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-18T17:10:27.389756+00:00",
+      "n": "creepy clicker collection official announcement trailer"
     }
   ]
 }

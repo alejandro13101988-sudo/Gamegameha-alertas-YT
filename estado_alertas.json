@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "jE9CgJ2X4w0",
     "G-bGLHo3BGE",
     "0nn93fwJt_c",
     "x9ehaQHmLWc",
@@ -799,7 +798,8 @@
     "El0GsthY448",
     "wT6HudEcSSI",
     "gvpnmX__jEQ",
-    "RgVdTCcz6ME"
+    "RgVdTCcz6ME",
+    "1vq8MpMoGoo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T15:35:32.810580+00:00",
-      "n": "finger dash official release date trailer upload vr showcase 2026"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-13T15:35:32.810580+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-18T00:10:51.302464+00:00",
       "n": "tainted grail a king foretold announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-18T03:15:32.925760+00:00",
+      "n": "vindictus defying fate open beta test trailer ps5 games"
     }
   ]
 }

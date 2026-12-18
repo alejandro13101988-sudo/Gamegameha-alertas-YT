@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "rzE8TtnnKqU",
     "s4d3IXgd_Ec",
     "eYetq1jOwu0",
     "aBK_NkZIm9k",
@@ -799,7 +798,8 @@
     "ft3HwPERO24",
     "4fDuq_-qD3M",
     "7otDSVQxfBU",
-    "9R32SLUqUyM"
+    "9R32SLUqUyM",
+    "Q7ZZpHOTopQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:30:46.352146+00:00",
-      "n": "long trip official gameplay story trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:30:46.352146+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-18T17:15:26.022281+00:00",
       "n": "injustice 3 pre order trailer nintendo switch 2"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-18T17:25:24.929558+00:00",
+      "n": "wuthering waves version 4 0 official trailer"
     }
   ]
 }

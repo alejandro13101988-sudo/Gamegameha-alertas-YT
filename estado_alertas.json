@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "5g08VZiiIEY",
     "epVKju4RB5Y",
     "YdrIO3uDzf0",
     "J0DjRQu6iRY",
@@ -799,7 +798,8 @@
     "kymYB9YWnCY",
     "6qVripLr-MI",
     "-VO6OIuBHzA",
-    "Iw2uzsvFcfo"
+    "Iw2uzsvFcfo",
+    "2nMrW5KEVQ0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-13T20:40:30.505378+00:00",
-      "n": "hyperlane highway official early access launch trailer upload vr showcase 2026"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T23:01:07.395382+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-18T19:35:22.093354+00:00",
       "n": "bashin bots official announcement trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-18T20:15:28.448028+00:00",
+      "n": "palworld side by side update release trailer"
     }
   ]
 }

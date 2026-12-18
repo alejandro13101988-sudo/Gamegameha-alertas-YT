@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "ngzaa6u_8UI",
     "chXa-dv9Z7k",
     "7w9-M6GAC5Y",
     "2RYd5kwwx8A",
@@ -799,7 +798,8 @@
     "CBEtgTLfy1M",
     "XI3-lArvmdA",
     "sXsCb-Nc7bs",
-    "bBKNj6OZjEM"
+    "bBKNj6OZjEM",
+    "cXjWs5MMA5w"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-13T17:05:22.421076+00:00",
-      "n": "tairum official gameplay teaser"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-13T20:20:30.488760+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-18T14:20:27.930584+00:00",
       "n": "our freedom medieval village official early access release date trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-18T15:10:44.283839+00:00",
+      "n": "fate extra record demo announcement trailer ps5 ps4 games"
     }
   ]
 }

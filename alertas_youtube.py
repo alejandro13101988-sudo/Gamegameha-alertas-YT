@@ -106,6 +106,21 @@ def estado_vacio():
     return {"alertados": [], "titulos": [], "canales": {}, "fallos_avisados": []}
 
 
+def guardar_historial(nuevos):
+    """Añade lo enviado a historial.json, de donde lo lee la publicación en la web."""
+    if not nuevos:
+        return
+    historial = []
+    if os.path.exists("historial.json"):
+        try:
+            with open("historial.json", "r", encoding="utf-8") as f:
+                historial = json.load(f)
+        except Exception as e:
+            print(f"[aviso] historial ilegible, se empieza de cero: {e}", file=sys.stderr)
+    with open("historial.json", "w", encoding="utf-8") as f:
+        json.dump((historial + nuevos)[-300:], f, ensure_ascii=False, indent=2)
+
+
 def cargar_estado():
     if os.path.exists(ARCHIVO_ESTADO):
         try:
@@ -412,6 +427,7 @@ def main():
 
     # 5) enviar
     enviados = 0
+    historial = []
     for v in candidatos:
         if enviados >= MAX_ALERTAS_POR_EJECUCION:
             print("Tope por ejecución alcanzado; el resto irá en la siguiente.")
@@ -434,12 +450,23 @@ def main():
             estado["titulos"].append(registro)
             titulos_recientes.append(registro)
             enviados += 1
+            historial.append(
+                {
+                    "enviado": datetime.now(timezone.utc).isoformat(),
+                    "categoria": clasificar(v["titulo"]),
+                    "titulo": v["titulo"],
+                    "canal": v["canal"],
+                    "enlaces": [v["url"]],
+                }
+            )
             cambios = True
         else:
             print("  [aviso] fallo al enviar; se reintentará en la próxima ejecución")
 
     if cambios and not args.dry_run:
         guardar_estado(estado)
+    if not args.dry_run:
+        guardar_historial(historial)
     print(f"Listo. Alertas enviadas: {enviados}")
 
 

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "jHyhsnjXM08",
     "aWJT4OG7qc0",
     "GAm0A_azBkU",
     "SEZq10dwuAQ",
@@ -799,7 +798,8 @@
     "DSXsK8rLpRA",
     "MDiWfsEztBk",
     "-jQQtCymYJc",
-    "EzT9KGwk7eA"
+    "EzT9KGwk7eA",
+    "YuSQ1P_imwE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameSpot",
-      "fecha": "2026-12-14T15:15:37.741331+00:00",
-      "n": "state of survival x dead by daylight crossover reveal trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-14T15:30:49.494991+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-19T14:10:30.083449+00:00",
       "n": "fenestra my focus her future official release date trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-19T15:15:46.240839+00:00",
+      "n": "cyubevr update 60 launch trailer ps vr2 games"
     }
   ]
 }

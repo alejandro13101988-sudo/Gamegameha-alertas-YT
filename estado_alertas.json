@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "KvvBXiOnzts",
     "jHyhsnjXM08",
     "aWJT4OG7qc0",
     "GAm0A_azBkU",
@@ -799,7 +798,8 @@
     "HqVkxth_uEs",
     "DSXsK8rLpRA",
     "MDiWfsEztBk",
-    "-jQQtCymYJc"
+    "-jQQtCymYJc",
+    "EzT9KGwk7eA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-14T15:10:34.269208+00:00",
-      "n": "dungeons the green plague official announcement trailer"
-    },
     {
       "canal": "GameSpot",
       "fecha": "2026-12-14T15:15:37.741331+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-19T12:40:30.248098+00:00",
       "n": "battle proof shibuya warfare official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-19T14:10:30.083449+00:00",
+      "n": "fenestra my focus her future official release date trailer"
     }
   ]
 }

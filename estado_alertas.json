@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "UtJt2Xo1rss",
     "F91398sEg1I",
     "3yKWNi423g4",
     "6o4xwUlEGS8",
@@ -799,7 +798,8 @@
     "YuSQ1P_imwE",
     "SCH9krkh7U4",
     "WiXhOS3_l9o",
-    "7hFJpLbZnl4"
+    "7hFJpLbZnl4",
+    "QPcCdK9FyCc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-14T17:05:36.413728+00:00",
-      "n": "tiny shop make it cozy official release date trailer"
-    },
     {
       "canal": "Nintendo of America",
       "fecha": "2026-12-14T17:20:34.866751+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "PlayStation",
       "fecha": "2026-12-20T00:35:27.506017+00:00",
       "n": "avatar legends the fighting game tagah reveal trailer ps5 games"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-20T03:15:27.342873+00:00",
+      "n": "nte v1 6 nitsa character trailer ps5 games"
     }
   ]
 }

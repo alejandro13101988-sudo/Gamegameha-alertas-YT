@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "SEZq10dwuAQ",
     "UtJt2Xo1rss",
     "F91398sEg1I",
     "3yKWNi423g4",
@@ -799,7 +798,8 @@
     "EzT9KGwk7eA",
     "YuSQ1P_imwE",
     "SCH9krkh7U4",
-    "WiXhOS3_l9o"
+    "WiXhOS3_l9o",
+    "7hFJpLbZnl4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-14T16:35:32.684475+00:00",
-      "n": "send in the clown official character reveal trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-14T17:05:36.413728+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-19T18:35:25.377363+00:00",
       "n": "arthropod official announcement trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-20T00:35:27.506017+00:00",
+      "n": "avatar legends the fighting game tagah reveal trailer ps5 games"
     }
   ]
 }

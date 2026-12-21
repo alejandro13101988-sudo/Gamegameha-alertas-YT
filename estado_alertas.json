@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "uU7Q6uuSBjU",
-    "KZEg5gIj9Ts",
     "v_mAqt3l27o",
     "g4l3q3yDXSc",
     "4nqNUJ-u9EQ",
@@ -799,7 +797,9 @@
     "iLbvo8jQlb0",
     "jpsS67ktmDU",
     "SfXwY8kCljA",
-    "eZBXqhIxIyY"
+    "eZBXqhIxIyY",
+    "FArjn-NOHxU",
+    "ZGayuopOv6Q"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-15T12:40:29.936064+00:00",
-      "n": "wide dark official announcement trailer"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-15T13:15:27.410408+00:00",
-      "n": "cast n chill release date trailer ps5 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-15T14:05:20.795192+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-21T18:20:27.514453+00:00",
       "n": "steel bounty official early access release date teaser trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-21T18:40:31.240678+00:00",
+      "n": "stars of icarus official release date trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-21T18:40:31.240678+00:00",
+      "n": "tagah character trailer avatar legends the fighting game"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "g-qmYtoH-bA",
     "jvnKh_znwuE",
     "fA5BYh1lHOU",
     "m0hT9j_tJO8",
@@ -799,7 +798,8 @@
     "_BZfAI1n_pY",
     "1DIk-AHV9As",
     "CR09UKLxabw",
-    "WaRkHbWWSYQ"
+    "WaRkHbWWSYQ",
+    "k5JiiI1HlTg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-15T14:10:23.578493+00:00",
-      "n": "yooka laylee and the impossible lair definitive edition launch trailer ps5 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-15T14:10:23.578493+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-21T20:15:32.669479+00:00",
       "n": "rainbow six siege x doom official teaser trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-21T22:40:26.876954+00:00",
+      "n": "so much tea official announcement trailer"
     }
   ]
 }

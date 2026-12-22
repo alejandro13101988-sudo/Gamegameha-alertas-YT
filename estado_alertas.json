@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "fA5BYh1lHOU",
     "m0hT9j_tJO8",
     "AkY3E5DWfTM",
     "b9-uTrgl6Fc",
@@ -799,7 +798,8 @@
     "CR09UKLxabw",
     "WaRkHbWWSYQ",
     "k5JiiI1HlTg",
-    "2IUyaL-yKjA"
+    "2IUyaL-yKjA",
+    "i1LUj2Js2UY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-15T14:10:23.578493+00:00",
-      "n": "rogue trooper exclusive teaser trailer 2027 aneurin barnard hayley atwell"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T14:15:26.602045+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "XBOX",
       "fecha": "2026-12-22T00:15:42.966814+00:00",
       "n": "cast n chill official launch trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-22T12:15:27.419947+00:00",
+      "n": "saturday am battle manga official console announcement trailer"
     }
   ]
 }

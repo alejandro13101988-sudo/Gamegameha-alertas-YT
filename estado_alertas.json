@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "9WXvlSIMNdU",
     "3TbFfPsTm7U",
     "yUkHBpsckGE",
     "lrTANT_dzGM",
@@ -799,7 +798,8 @@
     "HBDV_z5osn0",
     "vCSXGgZgC1g",
     "nij2SeF120M",
-    "0kNC8XrdWgE"
+    "0kNC8XrdWgE",
+    "nOFqGLgxrcE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-15T14:50:25.321158+00:00",
-      "n": "human fall flat viking 10th anniversary launch trailer ps5 ps4 games"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-15T15:15:40.714423+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-22T14:35:23.373326+00:00",
       "n": "god save birmingham official publisher announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-22T15:40:31.426857+00:00",
+      "n": "short kings official announcement trailer"
     }
   ]
 }

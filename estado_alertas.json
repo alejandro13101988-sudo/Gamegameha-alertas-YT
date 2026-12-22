@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "3TbFfPsTm7U",
     "yUkHBpsckGE",
     "lrTANT_dzGM",
     "biqBbQIMJhQ",
@@ -799,7 +798,8 @@
     "vCSXGgZgC1g",
     "nij2SeF120M",
     "0kNC8XrdWgE",
-    "nOFqGLgxrcE"
+    "nOFqGLgxrcE",
+    "seR8m0bFlq8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-15T15:15:40.714423+00:00",
-      "n": "arisen force vonimir gameplay trailer ps5 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-15T15:15:40.714423+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-22T15:40:31.426857+00:00",
       "n": "short kings official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-22T16:35:27.716914+00:00",
+      "n": "house of elites official announcement trailer"
     }
   ]
 }

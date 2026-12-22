@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "VQFSbScZ5Nw",
     "J-e-THbNG9Q",
     "9WXvlSIMNdU",
     "3TbFfPsTm7U",
@@ -799,7 +798,8 @@
     "i1LUj2Js2UY",
     "57SdHmNe-gE",
     "HBDV_z5osn0",
-    "vCSXGgZgC1g"
+    "vCSXGgZgC1g",
+    "nij2SeF120M"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-15T14:50:25.321158+00:00",
-      "n": "terranigma new arrangements revealed ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T14:50:25.321158+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-22T14:10:53.593240+00:00",
       "n": "the legend of zelda movie direct 12 22 2026"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-22T14:25:26.737659+00:00",
+      "n": "the legend of zelda official trailer"
     }
   ]
 }

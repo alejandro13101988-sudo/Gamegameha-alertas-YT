@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "s4Ca6N0HFOo",
     "C08csCCjyyU",
     "RCVsg5WftEc",
     "om_nDHN1cJs",
@@ -799,7 +798,8 @@
     "nyH5upWp5-c",
     "8IYWdwscUac",
     "k78ruwqYEVo",
-    "XYjIAW89Vqw"
+    "XYjIAW89Vqw",
+    "_pIeXLY1pTA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-15T16:15:22.241003+00:00",
-      "n": "tainted grail a king foretold official reveal trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-15T16:15:22.241003+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-22T19:45:30.819860+00:00",
       "n": "digimon crest azul official teaser trailer 2027"
+    },
+    {
+      "canal": "Nintendo of America",
+      "fecha": "2026-12-22T21:10:51.328712+00:00",
+      "n": "reanimal red flags launch trailer nintendo switch 2"
     }
   ]
 }

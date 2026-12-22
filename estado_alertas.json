@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "biqBbQIMJhQ",
-    "TgN45rHZLYk",
     "P_7hNLLPWmA",
     "BrGiMW6KV7U",
     "s4Ca6N0HFOo",
@@ -799,7 +797,9 @@
     "nOFqGLgxrcE",
     "seR8m0bFlq8",
     "G8CgMQMDF_s",
-    "oqa4uTGFOsg"
+    "oqa4uTGFOsg",
+    "nyH5upWp5-c",
+    "8IYWdwscUac"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-15T16:05:31.513038+00:00",
-      "n": "whisk official release date trailer"
-    },
     {
       "canal": "Ubisoft",
       "fecha": "2026-12-15T16:05:31.513038+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-22T18:55:24.369824+00:00",
       "n": "naruto card game official new reveal trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-22T19:05:25.455171+00:00",
+      "n": "my million dollars beer plan official announcement trailer"
     }
   ]
 }

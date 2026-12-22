@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "lrTANT_dzGM",
     "biqBbQIMJhQ",
     "TgN45rHZLYk",
     "P_7hNLLPWmA",
@@ -799,7 +798,8 @@
     "0kNC8XrdWgE",
     "nOFqGLgxrcE",
     "seR8m0bFlq8",
-    "G8CgMQMDF_s"
+    "G8CgMQMDF_s",
+    "oqa4uTGFOsg"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-15T15:15:40.714423+00:00",
-      "n": "gunki official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T16:05:31.513038+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-22T16:35:27.716914+00:00",
       "n": "house of elites official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-22T18:55:24.369824+00:00",
+      "n": "naruto card game official new reveal trailer"
     }
   ]
 }

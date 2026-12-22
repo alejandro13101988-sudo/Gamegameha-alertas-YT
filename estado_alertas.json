@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "m0hT9j_tJO8",
     "AkY3E5DWfTM",
     "b9-uTrgl6Fc",
     "VQFSbScZ5Nw",
@@ -799,7 +798,8 @@
     "WaRkHbWWSYQ",
     "k5JiiI1HlTg",
     "2IUyaL-yKjA",
-    "i1LUj2Js2UY"
+    "i1LUj2Js2UY",
+    "57SdHmNe-gE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-15T14:15:26.602045+00:00",
-      "n": "half grip official release date trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-15T14:20:24.348191+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-22T12:15:27.419947+00:00",
       "n": "saturday am battle manga official console announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-22T12:45:25.833136+00:00",
+      "n": "monsterest official early access release date trailer"
     }
   ]
 }

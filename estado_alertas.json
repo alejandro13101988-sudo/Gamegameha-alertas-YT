@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "jvnKh_znwuE",
     "fA5BYh1lHOU",
     "m0hT9j_tJO8",
     "AkY3E5DWfTM",
@@ -799,7 +798,8 @@
     "1DIk-AHV9As",
     "CR09UKLxabw",
     "WaRkHbWWSYQ",
-    "k5JiiI1HlTg"
+    "k5JiiI1HlTg",
+    "2IUyaL-yKjA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-15T14:10:23.578493+00:00",
-      "n": "reanimal red flags dlc release trailer ps5 games"
-    },
     {
       "canal": "IGN",
       "fecha": "2026-12-15T14:10:23.578493+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-21T22:40:26.876954+00:00",
       "n": "so much tea official announcement trailer"
+    },
+    {
+      "canal": "XBOX",
+      "fecha": "2026-12-22T00:15:42.966814+00:00",
+      "n": "cast n chill official launch trailer"
     }
   ]
 }

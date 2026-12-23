@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "sIqVNeYvJuE",
     "QvVE-K8YIRA",
     "woRL4hBYGS8",
     "t_km8554GPk",
@@ -799,7 +798,8 @@
     "iSYISNU9Abw",
     "M_EJzbno4FM",
     "E1HBIrkrm10",
-    "0t4RHFZhkIw"
+    "0t4RHFZhkIw",
+    "muCaXXOhLcE"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-15T19:45:26.459613+00:00",
-      "n": "golden retriever simple life official release date trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-15T20:40:25.893980+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-23T15:05:26.109512+00:00",
       "n": "the pines official christmas teaser"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-23T15:40:27.782511+00:00",
+      "n": "unfrost official release date trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "iu3P0FkRLTw",
     "gnIyWI5l2gU",
     "oHc_8Pg3_2A",
     "HOZaQoO8OeM",
@@ -799,7 +798,8 @@
     "_pIeXLY1pTA",
     "or-IFpTNqgI",
     "DQkzaW_jhP0",
-    "sjGzBQsTFHc"
+    "sjGzBQsTFHc",
+    "xA097iLlAu4"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-15T16:40:26.777595+00:00",
-      "n": "crusaders of the blessed league official announcement trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T17:00:40.231382+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-23T08:00:45.572544+00:00",
       "n": "hollow knight silksong official steelslayer expansion teaser"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-23T10:35:24.145532+00:00",
+      "n": "matcho official release date trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "om_nDHN1cJs",
     "iu3P0FkRLTw",
     "gnIyWI5l2gU",
     "oHc_8Pg3_2A",
@@ -799,7 +798,8 @@
     "XYjIAW89Vqw",
     "_pIeXLY1pTA",
     "or-IFpTNqgI",
-    "DQkzaW_jhP0"
+    "DQkzaW_jhP0",
+    "sjGzBQsTFHc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-15T16:15:22.241003+00:00",
-      "n": "monster jam mania announcement trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-15T16:40:26.777595+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Nintendo of America",
       "fecha": "2026-12-23T01:20:33.294621+00:00",
       "n": "star wars knights of the old republic remake announcement trailer nintendo switch 2"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-23T08:00:45.572544+00:00",
+      "n": "hollow knight silksong official steelslayer expansion teaser"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "gnIyWI5l2gU",
     "oHc_8Pg3_2A",
     "HOZaQoO8OeM",
     "c095gB39UKk",
@@ -799,7 +798,8 @@
     "or-IFpTNqgI",
     "DQkzaW_jhP0",
     "sjGzBQsTFHc",
-    "xA097iLlAu4"
+    "xA097iLlAu4",
+    "8eXO2B5b6BU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-15T17:00:40.231382+00:00",
-      "n": "chef knight desktop adventures official announcement trailer"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-15T17:05:19.397692+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-23T10:35:24.145532+00:00",
       "n": "matcho official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-23T12:10:31.070099+00:00",
+      "n": "13z the zodiac trials official release date trailer"
     }
   ]
 }

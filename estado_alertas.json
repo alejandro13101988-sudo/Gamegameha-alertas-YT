@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "HOZaQoO8OeM",
     "c095gB39UKk",
     "YxQDSJz94OA",
     "_c3ZKL0NGJE",
@@ -799,7 +798,8 @@
     "sjGzBQsTFHc",
     "xA097iLlAu4",
     "8eXO2B5b6BU",
-    "-jj6Z5O70s8"
+    "-jj6Z5O70s8",
+    "YnWsbMe7byw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-15T17:15:27.043227+00:00",
-      "n": "mistkeeper launch trailer ps5 ps4 games"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-15T17:15:27.043227+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-23T12:40:41.275847+00:00",
       "n": "blighten official early access release date trailer"
+    },
+    {
+      "canal": "PlayStation",
+      "fecha": "2026-12-23T13:20:27.333112+00:00",
+      "n": "afterzero the last drive gameplay trailer ps5 games"
     }
   ]
 }

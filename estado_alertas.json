@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "_c3ZKL0NGJE",
     "ZvdwqtNPx14",
     "sIqVNeYvJuE",
     "QvVE-K8YIRA",
@@ -799,7 +798,8 @@
     "-jj6Z5O70s8",
     "YnWsbMe7byw",
     "iSYISNU9Abw",
-    "M_EJzbno4FM"
+    "M_EJzbno4FM",
+    "E1HBIrkrm10"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-15T18:20:23.039945+00:00",
-      "n": "fortnite winterfest trailer nintendo switch 2"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-15T18:50:27.891230+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-23T14:25:24.736217+00:00",
       "n": "hollow knight silksong steelslayer official teaser trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-23T14:40:25.251335+00:00",
+      "n": "j v jury official announcement trailer"
     }
   ]
 }

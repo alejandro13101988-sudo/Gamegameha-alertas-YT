@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "SuyLANnCO8A",
     "n5335l8E1mA",
     "T7dTRXodXV0",
     "M45o9secviM",
@@ -799,7 +798,8 @@
     "gSbwqAnbONo",
     "ZvXiTqhQCQ8",
     "oGCaH4Hn4tc",
-    "2BkqtcK6aKk"
+    "2BkqtcK6aKk",
+    "MpR4k6X3xHU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-16T03:15:26.713988+00:00",
-      "n": "version 7 3 the world she loves trailer genshin impact"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T08:15:30.795265+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-23T22:50:27.672070+00:00",
       "n": "inkhaven official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-24T05:40:30.180438+00:00",
+      "n": "ember and blade official developer showcase"
     }
   ]
 }

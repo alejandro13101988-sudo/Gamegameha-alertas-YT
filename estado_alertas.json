@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "TpnziL0i978",
     "LuppZ-420wc",
     "zHLI4wTnMuk",
     "9Jqjq6Dj2us",
@@ -799,7 +798,8 @@
     "MpR4k6X3xHU",
     "C3CetWjTtb4",
     "WNxbAVvvBIM",
-    "MRVFfqNG61Y"
+    "MRVFfqNG61Y",
+    "VoRfWIOdXww"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-16T10:40:23.954585+00:00",
-      "n": "teamcrafter official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T12:05:22.762701+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-24T12:40:29.296465+00:00",
       "n": "succubi domini official demo announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-24T14:05:26.278218+00:00",
+      "n": "kenkaku trail of the ronin official teaser trailer"
     }
   ]
 }

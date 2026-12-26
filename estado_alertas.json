@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "o7A8AiwLf1g",
     "BqYaOBks3Co",
     "fbqFWWvCkWM",
     "M7-POZguemM",
@@ -799,7 +798,8 @@
     "IQYBjarYe5M",
     "ZJSIsti8kFE",
     "8_TDf1naZow",
-    "b7zCqKztNDk"
+    "b7zCqKztNDk",
+    "tC9yzGv-TVI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-16T13:25:19.474959+00:00",
-      "n": "blue reverie official cinematic teaser trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T14:10:38.617572+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-25T14:15:46.918362+00:00",
       "n": "matcho official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-26T12:45:30.429510+00:00",
+      "n": "typecaster official release date trailer"
     }
   ]
 }

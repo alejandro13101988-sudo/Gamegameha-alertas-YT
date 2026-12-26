@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "M7-POZguemM",
     "WJF6y0yvz10",
     "6tk_yEGjXyU",
     "eIOD6mS83Ck",
@@ -799,7 +798,8 @@
     "b7zCqKztNDk",
     "tC9yzGv-TVI",
     "VYNmsntlIYQ",
-    "zPoGuAs1dA4"
+    "zPoGuAs1dA4",
+    "50gNg--OHO8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-16T14:15:24.756759+00:00",
-      "n": "revamp announcement trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T14:25:18.467973+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-26T16:05:31.143042+00:00",
       "n": "undead states of america official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-26T16:35:28.099574+00:00",
+      "n": "cuberog official announcement trailer"
     }
   ]
 }

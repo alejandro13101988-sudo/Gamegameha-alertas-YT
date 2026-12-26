@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "BqYaOBks3Co",
     "fbqFWWvCkWM",
     "M7-POZguemM",
     "WJF6y0yvz10",
@@ -799,7 +798,8 @@
     "ZJSIsti8kFE",
     "8_TDf1naZow",
     "b7zCqKztNDk",
-    "tC9yzGv-TVI"
+    "tC9yzGv-TVI",
+    "VYNmsntlIYQ"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-16T14:10:38.617572+00:00",
-      "n": "hollowcity escape from seoul official release date trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-16T14:10:38.617572+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-26T12:45:30.429510+00:00",
       "n": "typecaster official release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-26T15:45:31.887849+00:00",
+      "n": "saga allstars official announcement trailer"
     }
   ]
 }

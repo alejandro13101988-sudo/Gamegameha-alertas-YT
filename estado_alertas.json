@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "E7gTJlS4UV0",
     "cPGWzqtETfc",
     "iVRU8tVoqZs",
     "Xx-8C_WPYDA",
@@ -799,7 +798,8 @@
     "kfEbeoaOJ3U",
     "WwBNnw9VaeA",
     "Zs8hqg9ljj8",
-    "3hSVExsa814"
+    "3hSVExsa814",
+    "nSJCTOTmBwA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-16T16:05:20.284991+00:00",
-      "n": "those left inside official announcement trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-16T16:15:26.699378+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-27T12:40:25.885527+00:00",
       "n": "spiritless official teaser trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-27T15:05:26.085523+00:00",
+      "n": "knucklebones official announcement trailer"
     }
   ]
 }

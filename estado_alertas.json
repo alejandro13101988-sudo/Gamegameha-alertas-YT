@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "i3_UyiA-DOU",
     "8LYY1jogA8g",
     "E7gTJlS4UV0",
     "cPGWzqtETfc",
@@ -799,7 +798,8 @@
     "NwUOkREXydQ",
     "eoobna6dIGg",
     "kfEbeoaOJ3U",
-    "WwBNnw9VaeA"
+    "WwBNnw9VaeA",
+    "Zs8hqg9ljj8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-16T16:00:41.133460+00:00",
-      "n": "injustice 3 official reveal trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T16:05:20.284991+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-27T03:30:35.215430+00:00",
       "n": "the young people official teaser trailer 2027 heather graham johnny knoxville nicole kidman"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-27T12:40:25.885527+00:00",
+      "n": "spiritless official teaser trailer"
     }
   ]
 }

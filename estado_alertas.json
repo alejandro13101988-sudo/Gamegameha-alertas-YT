@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "6b78t_yCD-c",
     "JdCF2rW_4jk",
     "B811c5mcVX0",
     "Dw0sWkiX0HE",
@@ -799,7 +798,8 @@
     "YeYynbyBAmk",
     "T-KiZ3RkQDc",
     "7kF0d5Ox6Uk",
-    "PkoWBLF_KUA"
+    "PkoWBLF_KUA",
+    "5AtCrCrmsUI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-17T04:15:22.073215+00:00",
-      "n": "cat distribution system purrfect match official reveal trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-17T05:25:19.875297+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-28T20:10:31.365973+00:00",
       "n": "saturday am battle manga official playstation 5 ps5 announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-28T21:15:36.679991+00:00",
+      "n": "porta westfalica a roman tower defense official announcement trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "TEmAI5md_rE",
     "eNfiF1KbytY",
     "NJ1UBIsgRCw",
     "ud1Ly0eoJTE",
@@ -799,7 +798,8 @@
     "KrOHGSX7yYo",
     "6lzJr57W3Jg",
     "hguh16oSTYE",
-    "IpYDIPNWr6M"
+    "IpYDIPNWr6M",
+    "LjRvE9P7okk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-16T17:15:24.304015+00:00",
-      "n": "armatus launch trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-16T17:35:21.533660+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-28T12:45:27.807340+00:00",
       "n": "draw a lie official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-28T13:20:29.919460+00:00",
+      "n": "ever fables official teaser trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "B811c5mcVX0",
     "Dw0sWkiX0HE",
     "p_pv-U9qMv4",
     "VwK0pH5-DLE",
@@ -799,7 +798,8 @@
     "7kF0d5Ox6Uk",
     "PkoWBLF_KUA",
     "5AtCrCrmsUI",
-    "9fjdUIpbHgw"
+    "9fjdUIpbHgw",
+    "97Bnciz7yFU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "IGN",
-      "fecha": "2026-12-17T06:05:20.716523+00:00",
-      "n": "victory banner official early access release date trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-17T07:20:28.844526+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-28T22:20:31.697093+00:00",
       "n": "there be treasure official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-28T23:30:32.738685+00:00",
+      "n": "rook official announcement trailer"
     }
   ]
 }

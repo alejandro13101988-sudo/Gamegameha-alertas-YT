@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "ud1Ly0eoJTE",
-    "PTRrG-i_gSM",
     "T0lF5d35X0k",
     "ZyjqzGDqy60",
     "1gjzoNlra34",
@@ -799,7 +797,9 @@
     "IpYDIPNWr6M",
     "LjRvE9P7okk",
     "7NoMQkvV0xs",
-    "kCynj8d6kY0"
+    "kCynj8d6kY0",
+    "pixgMHbGWF8",
+    "gimYFnENWAU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-16T22:20:29.606754+00:00",
-      "n": "tiny harbor official release date trailer"
-    },
     {
       "canal": "Capcom USA",
       "fecha": "2026-12-16T22:30:28.890183+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-28T14:45:30.314528+00:00",
       "n": "barrowholt official teaser trailer"
+    },
+    {
+      "canal": "IGN",
+      "fecha": "2026-12-28T16:35:25.055700+00:00",
+      "n": "company of heroes definitive edition official release date trailer"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "ZyjqzGDqy60",
     "1gjzoNlra34",
     "KZkaVT1S0_c",
     "m_3NKyC1CFc",
@@ -799,7 +798,8 @@
     "kCynj8d6kY0",
     "pixgMHbGWF8",
     "gimYFnENWAU",
-    "0ZtTJ3gVod4"
+    "0ZtTJ3gVod4",
+    "XjBGMdFa1Wo"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "GameTrailers",
-      "fecha": "2026-12-16T22:50:20.997004+00:00",
-      "n": "mega man dual override official release date trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-16T22:55:22.477301+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-28T17:55:22.619024+00:00",
       "n": "sandgrave official early access release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-28T18:35:26.042116+00:00",
+      "n": "ever fables official announcement trailer"
     }
   ]
 }

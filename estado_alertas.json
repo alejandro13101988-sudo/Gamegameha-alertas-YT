@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Dw0sWkiX0HE",
     "p_pv-U9qMv4",
     "VwK0pH5-DLE",
     "VttgNoUaPNY",
@@ -799,7 +798,8 @@
     "PkoWBLF_KUA",
     "5AtCrCrmsUI",
     "9fjdUIpbHgw",
-    "97Bnciz7yFU"
+    "97Bnciz7yFU",
+    "w0DUdu7hOk0"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-17T07:20:28.844526+00:00",
-      "n": "gungrave g o r e blood heat release date trailer ps5 games"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-17T07:25:21.543182+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-28T23:30:32.738685+00:00",
       "n": "rook official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-29T14:10:32.304281+00:00",
+      "n": "mycelium dreams official announcement trailer"
     }
   ]
 }

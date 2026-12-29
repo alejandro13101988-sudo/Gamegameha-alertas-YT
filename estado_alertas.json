@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "CDDEr4C_lbQ",
     "UPXLXUyNa3w",
     "f_6H_6rvEqc",
     "futsALZZDDQ",
@@ -799,7 +798,8 @@
     "IXG1na8tJqI",
     "Q9GKbzgcBRQ",
     "TBlfcJu3ow0",
-    "iecoaLrA6ng"
+    "iecoaLrA6ng",
+    "zBLOjpOeYH8"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-17T14:30:53.346357+00:00",
-      "n": "all night mahjong bunny garden official announcement trailer"
-    },
     {
       "canal": "PlayStation",
       "fecha": "2026-12-17T14:55:21.109634+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-29T19:45:38.591959+00:00",
       "n": "ultra mega dungeon 64 official version 1 0 release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-29T20:15:36.899998+00:00",
+      "n": "vara official announcement trailer"
     }
   ]
 }

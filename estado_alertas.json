@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Au5zifzSTTY",
     "mexNAGKMWSY",
     "CnmosNYLipI",
     "rHbHAysIflg",
@@ -799,7 +798,8 @@
     "E6kMZO3xx-s",
     "Q7tBCC9tW74",
     "keMUd_C6I9g",
-    "3kdszepkH_w"
+    "3kdszepkH_w",
+    "IXG1na8tJqI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-17T14:20:36.650862+00:00",
-      "n": "disgaea 7 vows of the virtueless new story content trailer ps5 ps4 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T14:20:36.650862+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-29T18:25:23.463393+00:00",
       "n": "strategos official 1 0 release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-29T18:35:26.577247+00:00",
+      "n": "headkeeper official announcement trailer"
     }
   ]
 }

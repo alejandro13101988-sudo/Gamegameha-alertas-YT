@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Y4OjZE0AbaA",
     "uDYxnby5x5Q",
     "sy-9Lz1q420",
     "IidV85ewy38",
@@ -799,7 +798,8 @@
     "MEWF9AALuRg",
     "DfkCC05CzEM",
     "BSMJtmdoUpY",
-    "NwA6BPdmYYc"
+    "NwA6BPdmYYc",
+    "SXK0IWfA6uc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-17T18:20:24.430253+00:00",
-      "n": "lords of the fallen ii aggression system gameplay trailer pre order now"
-    },
     {
       "canal": "Steam",
       "fecha": "2026-12-17T18:20:24.430253+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-30T17:20:30.401990+00:00",
       "n": "ridgeway night shift official announcement trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-30T19:45:29.712607+00:00",
+      "n": "13z the zodiac trails official release date trailer"
     }
   ]
 }

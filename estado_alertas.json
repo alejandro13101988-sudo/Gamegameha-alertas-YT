@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "f_6H_6rvEqc",
     "futsALZZDDQ",
     "xOAqZbSEy-k",
     "MdlB10UoyEw",
@@ -799,7 +798,8 @@
     "TBlfcJu3ow0",
     "iecoaLrA6ng",
     "zBLOjpOeYH8",
-    "GFn0PssYEac"
+    "GFn0PssYEac",
+    "jwMc-g7ZZkY"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-17T14:55:21.109634+00:00",
-      "n": "carx street beyond the limits update trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T15:15:23.337736+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-29T22:05:47.835635+00:00",
       "n": "pull all the roots official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-30T12:15:28.391387+00:00",
+      "n": "metalmercs official release date trailer"
     }
   ]
 }

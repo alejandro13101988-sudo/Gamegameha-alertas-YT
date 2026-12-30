@@ -1,8 +1,5 @@
 {
   "alertados": [
-    "8308R0_23K4",
-    "JJ7pSmnrKak",
-    "TCAjHowOC-Q",
     "Y4OjZE0AbaA",
     "uDYxnby5x5Q",
     "sy-9Lz1q420",
@@ -799,7 +796,10 @@
     "P5BvfNUjhFk",
     "6qqkZKsJ7uY",
     "R5mv0z0Gao4",
-    "MEWF9AALuRg"
+    "MEWF9AALuRg",
+    "DfkCC05CzEM",
+    "BSMJtmdoUpY",
+    "NwA6BPdmYYc"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,21 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-17T17:25:21.768221+00:00",
-      "n": "kletka gastronom dlc launch trailer ps5 ps4 games"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-17T17:25:21.768221+00:00",
-      "n": "jumanji open world final trailer playstation"
-    },
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-17T18:20:24.430253+00:00",
-      "n": "upcoming games in 2027 ps5 games"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-17T18:20:24.430253+00:00",
@@ -1606,6 +1591,21 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-30T15:40:43.827589+00:00",
       "n": "babel official gameplay teaser trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-30T17:20:30.401990+00:00",
+      "n": "midgardr official release date trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-30T17:20:30.401990+00:00",
+      "n": "house of elites official reveal trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-30T17:20:30.401990+00:00",
+      "n": "ridgeway night shift official announcement trailer"
     }
   ]
 }

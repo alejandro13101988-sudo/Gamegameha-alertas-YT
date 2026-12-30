@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "futsALZZDDQ",
     "xOAqZbSEy-k",
     "MdlB10UoyEw",
     "4_kpXJJolk4",
@@ -799,7 +798,8 @@
     "iecoaLrA6ng",
     "zBLOjpOeYH8",
     "GFn0PssYEac",
-    "jwMc-g7ZZkY"
+    "jwMc-g7ZZkY",
+    "PksU3KZd6hk"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-17T15:15:23.337736+00:00",
-      "n": "toxic crusaders official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T15:50:24.726654+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2026-12-30T12:15:28.391387+00:00",
       "n": "metalmercs official release date trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2026-12-30T12:40:33.678814+00:00",
+      "n": "dock king official demo announcement trailer"
     }
   ]
 }

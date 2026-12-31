@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "Lol3sHF8nnE",
     "7oJBgHfW9JA",
     "4EvvZTojW2c",
     "6B36qGEak2U",
@@ -799,7 +798,8 @@
     "Ag1pn7jZ254",
     "RZbzGbRr0kI",
     "lPp3QBUK5iU",
-    "dx-99QjYlgI"
+    "dx-99QjYlgI",
+    "Y1YrQYmuocA"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-17T19:10:30.027607+00:00",
-      "n": "stars of icarus official release date trailer"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-17T19:35:28.301748+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "IGN",
       "fecha": "2026-12-31T14:25:32.994963+00:00",
       "n": "can final fantasy 7 revelation do the greatest rpg story justice"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-31T18:00:37.294001+00:00",
+      "n": "the pines official christmas teaser trailer"
     }
   ]
 }

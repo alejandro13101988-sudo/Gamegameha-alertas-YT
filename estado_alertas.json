@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "7oJBgHfW9JA",
-    "4EvvZTojW2c",
     "6B36qGEak2U",
     "3PX0Hq_dbOo",
     "-qNGhaD5svA",
@@ -799,7 +797,9 @@
     "RZbzGbRr0kI",
     "lPp3QBUK5iU",
     "dx-99QjYlgI",
-    "Y1YrQYmuocA"
+    "Y1YrQYmuocA",
+    "Hf4011vyiOk",
+    "TP4fxo9A4gU"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,16 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "Indie Games Hub",
-      "fecha": "2026-12-17T19:35:28.301748+00:00",
-      "n": "the watchtower official announcement trailer"
-    },
-    {
-      "canal": "Nintendo of America",
-      "fecha": "2026-12-17T20:10:32.868546+00:00",
-      "n": "tiny bookshop arts crafts expansion launch trailer nintendo switch"
-    },
     {
       "canal": "GameTrailers",
       "fecha": "2026-12-17T22:50:41.881859+00:00",
@@ -1606,6 +1596,16 @@
       "canal": "GameTrailers",
       "fecha": "2026-12-31T18:00:37.294001+00:00",
       "n": "the pines official christmas teaser trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-31T20:30:35.651820+00:00",
+      "n": "wizordum official first expansion teaser trailer"
+    },
+    {
+      "canal": "GameTrailers",
+      "fecha": "2026-12-31T20:30:35.651820+00:00",
+      "n": "long after the stars official announcement trailer"
     }
   ]
 }

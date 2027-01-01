@@ -1,6 +1,5 @@
 {
   "alertados": [
-    "3PX0Hq_dbOo",
     "-qNGhaD5svA",
     "iVExYvRlyNs",
     "mQjPchjF4nI",
@@ -799,7 +798,8 @@
     "Y1YrQYmuocA",
     "Hf4011vyiOk",
     "TP4fxo9A4gU",
-    "oM1GwNBUTug"
+    "oM1GwNBUTug",
+    "78nJr-JLbyw"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "XBOX",
-      "fecha": "2026-12-18T00:05:22.046488+00:00",
-      "n": "ace combat 8 wings of theve demo trailer"
-    },
     {
       "canal": "XBOX",
       "fecha": "2026-12-18T00:10:51.302464+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "Indie Games Hub",
       "fecha": "2027-01-01T15:20:26.942209+00:00",
       "n": "squat squat fever official announcement trailer"
+    },
+    {
+      "canal": "Ubisoft",
+      "fecha": "2027-01-01T16:00:49.279231+00:00",
+      "n": "trackmania winter 2027"
     }
   ]
 }

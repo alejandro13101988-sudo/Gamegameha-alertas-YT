@@ -1,7 +1,5 @@
 {
   "alertados": [
-    "mQjPchjF4nI",
-    "xvcTY2k7KY8",
     "RZKVRVLAHeE",
     "JTAmpB2yvh0",
     "ZPJQXqEncsc",
@@ -799,7 +797,9 @@
     "oM1GwNBUTug",
     "78nJr-JLbyw",
     "gi5VvojpaKk",
-    "b6NT1cjJ5as"
+    "b6NT1cjJ5as",
+    "RmYLkaQrDAk",
+    "EGIp6oUw0NI"
   ],
   "canales": {
     "@2K": "UCQGOhje9D86u2IGc4UMLPgA",
@@ -857,11 +857,6 @@
     "@summergamefest"
   ],
   "titulos": [
-    {
-      "canal": "PlayStation",
-      "fecha": "2026-12-18T05:10:28.266138+00:00",
-      "n": "echoes of aincrad genesis maidens launch trailer ps5 games"
-    },
     {
       "canal": "Indie Games Hub",
       "fecha": "2026-12-18T12:10:26.894714+00:00",
@@ -1606,6 +1601,11 @@
       "canal": "GameTrailers",
       "fecha": "2027-01-02T14:10:23.345521+00:00",
       "n": "la malavita dirty riviera official announcement trailer"
+    },
+    {
+      "canal": "Indie Games Hub",
+      "fecha": "2027-01-02T14:20:39.807805+00:00",
+      "n": "orkastle official announcement trailer"
     }
   ]
 }
